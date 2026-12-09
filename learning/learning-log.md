@@ -253,3 +253,11 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Sai's reaction:** *(pending)*
 **Sai's reaction to Test 02 (9 Dec):** "Why is falling crude slowing growth? Nominal may increase but the deflator increases too, slowing real growth, since real is derived?" Clarified: yes, real = nominal ÷ deflator, which is exactly why lower crude *flatters* real growth while nominal (rupee sales, taxes) slows; FY16 is the precedent (real 8.0%, nominal 10.5%). The message was reworded to "real headline looks good, nominal slows".
 **Lesson 41 (provisional):** Always say which growth you mean. "Growth slows" is ambiguous in a year when real and nominal move in opposite directions; for earnings, nominal is the one that counts.
+
+## 9 Dec 2026: Test 03, the margin cycle (3a)
+**Sai's call:** park Test 02 ("not seeing its relevance") and run 3a.
+**Data:** RBI DBIE sector-wise results for listed private companies, 50 quarters (Jun 2014 to Sep 2026), manufacturing with IT as the control. Pulled by running the DBIE report once per half-year.
+**Result:** the premise was wrong. The manufacturing margin is **14.1%, at its 12-year median**, even though raw materials are at a **12-year high share of sales (58.9%)**: companies passed costs on and staff/sales fell. Past recoveries (2014, 2022) started 2–3pp *below* normal; today there's no gap to close. The usual link is −0.3pp of margin per +10% crude a quarter later (R² 53%), but IT shows half of that with no oil costs. FY28 +80bp needs Brent ≈ $76 (generous) or ≈ $51 (oil-cost part only). The line says Q3 FY27 should be about −1.5pp vs consensus +36bp. Card: [test-03-card.md](outlook-2027/tests/test-03-margin-cycle/test-03-card.md).
+**Lesson 42 (provisional):** Check the premise before testing the forecast. "Margins will recover" assumes they fell; one chart of the level against its own history can make the whole debate moot.
+**Lesson 43 (provisional):** Use a control group. A sector that shouldn't respond to the driver (IT for crude) tells you how much of a correlation is the cycle rather than the cause.
+**Sai's reaction:** *(pending)*

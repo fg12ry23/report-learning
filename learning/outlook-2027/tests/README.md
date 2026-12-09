@@ -24,8 +24,8 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 | # | Test | Pillar | Status | Folder |
 |---|---|---|---|---|
 | 01 | Who absorbed the 2026 oil shock, and who gets the benefit if crude falls? | 4 → 6, 5, 2 | **Done, reviewed by Sai** | [test-01-oil-shock-absorption](test-01-oil-shock-absorption/) |
-| 02 | If crude falls, does nominal growth (and so company sales) slow? | 5 → 3, 2, 6 | **Done, waiting for Sai** | [test-02-crude-and-nominal-growth](test-02-crude-and-nominal-growth/) |
-| 03 | Where does today's margin low sit in the long cycle? (RBI listed-company data) | 3 → 2 | Planned (card below) | |
+| 02 | If crude falls, does nominal growth (and so company sales) slow? | 5 → 3, 2, 6 | **Parked by Sai (9 Dec): relevance unclear** | [test-02-crude-and-nominal-growth](test-02-crude-and-nominal-growth/) |
+| 03 | Are manufacturing margins low, and what does falling crude do to them? (RBI listed-company data) | 3 → 2 | **Done 9 Dec**, awaiting Sai's review | [test-03-margin-cycle](test-03-margin-cycle/) |
 
 Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
 
