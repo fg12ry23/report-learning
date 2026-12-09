@@ -235,4 +235,11 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 
 **Lesson 38 (provisional):** No terminal is a constraint on data, not on ideas. The best free analyses are the ones that test a claim everyone repeats (base rates after buying bursts, who absorbed the oil shock), because the result can go either way.
 
-**Sai's picks:** *(pending)*
+**Sai's picks:** the crude chain first (see below).
+
+**Picks (9 Dec, Sai):** run the crude chain first (4a → 5a → 3a), slowly, one test at a time. **New working rule (Sai):** before any test, be clear on what we're testing, what data, why that data, then results and data notes. All tests live in a separate folder: [outlook-2027/tests/](outlook-2027/tests/README.md), one folder per test with a test card and a workbook.
+
+## 9 Dec 2026: Test 01, who absorbed the oil shock?
+**Result:** of the 2026 rise in fuel cost, consumers paid ~10–20% (one ~Rs7.5 pump hike in May), the centre ~25–35% (Rs10 excise cut, ~Rs1.8tn/yr) and the oil companies ~45–70%. States gained from ad valorem VAT. **In reverse:** at $77 crude, ~Rs1.6tn a year is freed up, not quite enough to restore the full excise; break-even is ~$75. Pump prices only return to pre-war levels below ~$64. So falling crude helps the budget and the oil companies first, and consumers and CPI only if it falls much further. Card: [test-01-card.md](outlook-2027/tests/test-01-oil-shock-absorption/test-01-card.md).
+**Lesson 39 (provisional):** Follow the money through each layer before saying "X is good for India". A price shock is split between payers, and the reversal goes back to them in roughly the reverse order, so the first beneficiary is rarely the one the headline names.
+**Sai's reaction:** *(pending)*

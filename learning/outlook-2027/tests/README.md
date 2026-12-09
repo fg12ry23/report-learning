@@ -1,0 +1,44 @@
+# Tests folder (Jan 2027 outlook)
+
+*Started 9 Dec 2026. Each analysis we run lives here as one folder. The test card (the .md file) comes first and is written **before** any data is pulled. Results are added only after the run.*
+
+## The rule (Sai, 9 Dec 2026)
+Go slowly. Before starting a test, be clear on: **what we want to test, what data we use, why that data, then the results and notes on the data.** One test at a time. Sai reacts before we move to the next one.
+
+## Test card template
+1. **Question**: one sentence, and which pillar and cross-link it serves
+2. **The claim being tested**: what most people assume, and what would prove it wrong
+3. **Data**: each series with source, frequency, units and the date it was checked
+4. **Why this data**: why it answers the question, and what better data we don't have
+5. **Method**: steps simple enough to redo by hand
+6. **Results**: numbers first, then what they say
+7. **Data notes and caveats**: anything that could bend the result
+8. **What it means for the outlook**: which pillars move, and which way it pushes the hook
+9. **Open questions / next test**
+10. **Sai's reaction**: in Sai's words
+
+## Index
+
+| # | Test | Pillar | Status | Folder |
+|---|---|---|---|---|
+| 01 | Who absorbed the 2026 oil shock, and who gets the benefit if crude falls? | 4 → 6, 5, 2 | **Done, waiting for Sai** | [test-01-oil-shock-absorption](test-01-oil-shock-absorption/) |
+| 02 | Falling crude: good for margins, bad for nominal growth? | 5 → 3, 2 | Planned (card below) | |
+| 03 | Where does today's margin low sit in the long cycle? (RBI listed-company data) | 3 → 2 | Planned (card below) | |
+
+Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
+
+---
+
+## Draft cards for the next two (to confirm before running)
+
+**Test 02: Falling crude, nominal growth and sales.**
+- *Question:* if crude falls to $77, how much does the GDP deflator fall, and so how much does nominal GDP growth (what company sales track) slow, even if real growth holds?
+- *Claim tested:* "lower crude is good news for earnings". It is for margins, but it may slow the topline.
+- *Data:* MOSPI quarterly GDP and deflator (real and nominal), WPI and CPI fuel and core (Office of the Economic Adviser, MOSPI), Indian crude basket (PPAC). Test 01's result that pump prices barely move matters here: the CPI channel is weak, so the WPI/deflator channel carries most of it.
+- *Method:* regress the quarterly deflator on crude in rupees and core WPI (2012–2026); plug in $77 / $86 / $95.
+
+**Test 03: The long margin cycle.**
+- *Question:* is today's "four-year-low" core margin low by long-run standards, and how fast did margins recover after past cost shocks (2008, 2014, 2022)?
+- *Claim tested:* consensus assumes +80bp of margin in FY28. Has that happened before at this stage of a cost cycle?
+- *Data:* RBI Bulletin, "Performance of private corporate business sector" (quarterly, ~3,000 listed non-financial firms): sales, raw-material cost, staff cost, operating profit.
+- *Method:* operating margin series, marked with crude episodes; measure margin change in the 4 quarters after crude peaked.

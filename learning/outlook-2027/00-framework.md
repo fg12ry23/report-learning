@@ -67,7 +67,7 @@ Every time something in one pillar matters for another, add a row. This is the m
 | X6 | 7 Dec 2026 | 1 → 3 | If foreign buyers come back, they buy where earnings are topline-led and visible, not margin-led | Hypothesis only | To test (pillar 3) |
 | X7 | 8 Dec 2026 | 4 → 1, 2, 3, 5, 6 | **Crude is the master variable for 2027**: CPI and RBI, margins, consensus, CAD/INR/flows, excise and subsidies | Brent ~$124 (Oct avg) → ~$95 (2 Dec); 2027 forecasts $77–86 | Baseline |
 | X8 | 8 Dec 2026 | 5 → 1, target | RBI hiking cycle (+75bp to 6.0%) compresses the multiple, slows credit, supports INR | RBI 4 Dec 2026 | Baseline |
-| X9 | 8 Dec 2026 | 4 → 6 | Oil shock partly absorbed by the budget (excise −21% Apr–Oct) | CGA data; cause to check | To check |
+| X9 | 8 Dec 2026 | 4 → 6 | Oil shock partly absorbed by the budget (excise −21% Apr–Oct). **Runs in reverse:** at ~$75–77 crude the Rs10 excise cut (~Rs1.8tn/yr) can be taken back, and pump prices don't fall until crude is below ~$64 | [Test 01](tests/test-01-oil-shock-absorption/test-01-card.md), 9 Dec: of the cost rise, consumers paid ~10–20%, the centre ~25–35%, oil companies ~45–70% | **Confirmed** (collections puzzle still open) |
 | X10 | 8 Dec 2026 | 6 → 5, 3 | 8th Pay Commission: FY28 consumption boost (₹1.6–1.9tn) and a reason for RBI to stay tight | Motilal Oswal, Nov 2026 | Baseline |
 | X11 | 8 Dec 2026 | 2 → 1 | Nov FPI return credited to earnings, but 65% of the Q2 beat was oil and gas; core beat only 2–5% | Nomura Q2 FY27 review | To test |
 | X12 | 8 Dec 2026 | 6 → 1 | Budget decision on scrapping the 12.5% LTCG tax for FPIs (backed by SEBI, ~1 Nov) is a 1 Feb binary for flows | Reuters via multiple outlets; coincides with start of Nov buying | To watch |
