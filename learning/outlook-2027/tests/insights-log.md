@@ -20,6 +20,9 @@
 | I10 | Manufacturing margins aren't depressed | 03 | High | Reviewed (keep: the margin-level chart) |
 | I11 | ~~Consensus +80bp FY28 margin gain needs crude ≈ $76~~ | 03 | – | Dropped (Sai: prediction not sound) |
 | I12 | ~~H2 FY27 margins carry a downside risk consensus isn't pricing~~ | 03 | – | Dropped (Sai: prediction not sound) |
+| I13 | Nov 2026 is the biggest buying burst after a selling spell in 20 years | 04 | High | New |
+| I14 | After past bursts, foreigners kept buying (6 of 6 over the next year) | 04 | Medium (6 cases) | New |
+| I15 | But a burst says nothing about returns: India beat EM in only 3 of 6 | 04 | Medium (6 cases) | New |
 
 ---
 
@@ -114,6 +117,29 @@ The usual pattern says ~−1.5pp for Q3 FY27, against consensus +36bp. FY27 so f
 - *Confidence:* Medium-low, because pass-through may have changed for good
 - *Pillars:* 2, 3
 - *Status:* Dropped
+
+## Test 04: what follows a burst of foreign buying?
+
+**I13. November 2026 is the biggest burst of foreign buying after a selling spell in 20 years.**
+$16.8bn, 3.7× the usual monthly swing, after $10.9bn of net selling over May–Oct. The previous record was 3.1× (Mar 2017).
+- *Backed by:* Test 04, chart 1
+- *Confidence:* High
+- *Pillars:* 1
+- *Status:* New; awaiting Sai
+
+**I14. After past bursts, foreigners stayed net buyers for the next year: 6 of 6 times, median $13bn against $8.5bn in an ordinary year.**
+In half the cases (2016, 2017, 2019) the buying was no bigger than normal.
+- *Backed by:* Test 04, chart 2
+- *Confidence:* Medium (only 6 cases)
+- *Pillars:* 1, 7
+- *Status:* New; awaiting Sai
+
+**I15. A burst says nothing about returns.**
+Twelve months on, the Sensex in dollars ranged from −30% to +48%, and India beat EM in only 3 of 6, which is no better than an ordinary year. Whether foreigners are rewarded in 2027 depends on earnings (pillar 2), not on the size of November's buying.
+- *Backed by:* Test 04, chart 3
+- *Confidence:* Medium (only 6 cases; 2019 was hit by Covid)
+- *Pillars:* 1, 2
+- *Status:* New; awaiting Sai
 
 ---
 

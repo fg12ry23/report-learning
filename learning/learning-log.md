@@ -264,3 +264,9 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Sai's reaction to Tests 02–03 (9 Dec):** "Not seeing the use of tests 2 and 3. Maybe the margin-at-what-level chart, but the predictions are not sound." Kept I10 (margin level vs history). Dropped I11–I12 (the crude-to-margin sensitivity and scenarios). Test 02 stays parked. Next: 1a (what follows foreign buying bursts).
 **Lesson 44 (provisional, from Sai's call):** A level-vs-history chart is robust. A regression-based forecast built on two episodes isn't. Prefer descriptive facts that can't be argued with over sensitivities that need many assumptions.
 **Working rule (Sai, 9 Dec):** after each test, update every relevant doc: the brief, insights log, tests README, card and learning log.
+
+## 9 Dec 2026: Test 04, what follows a burst of foreign buying? (1a)
+**Data:** NSDL monthly FPI equity flows 2002–2026, Sensex, rupee, EM ETF (EEM). A burst = more than 2× the usual monthly swing (36-month standard deviation) after 6 months of net selling.
+**Result:** Nov 2026 is the biggest burst in 20 years (3.7×). After the 6 past bursts (2009, 2012, 2016, 2017, 2019, 2020), foreigners stayed net buyers over the next 12 months every time (median $13bn vs $8.5bn normally), but returns were a coin toss: the Sensex in US$ ran from −30% to +48%, and India beat EM in only 3 of 6. Card: [test-04-card.md](outlook-2027/tests/test-04-fpi-buying-bursts/test-04-card.md).
+**Lesson 45 (provisional):** Separate "will the money keep coming?" from "will it be rewarded?". Flows have momentum. Returns depend on why the money came.
+**Sai's reaction:** *(pending)*

@@ -72,6 +72,7 @@ Every time something in one pillar matters for another, add a row. This is the m
 | X9 | 8 Dec 2026 | 4 → 6 | Oil shock partly absorbed by the budget (excise −21% Apr–Oct). **Runs in reverse:** at ~$75–77 crude the Rs10 excise cut (~Rs1.8tn/yr) can be taken back, and pump prices don't fall until crude is below ~$64 | [Test 01](tests/test-01-oil-shock-absorption/test-01-card.md), 9 Dec: of the cost rise, consumers paid ~10–20%, the centre ~25–35%, oil companies ~45–70% | **Confirmed** (collections puzzle still open) |
 | X10 | 8 Dec 2026 | 6 → 5, 3 | 8th Pay Commission: FY28 consumption boost (₹1.6–1.9tn) and a reason for RBI to stay tight | Motilal Oswal, Nov 2026 | Baseline |
 | X11 | 8 Dec 2026 | 2 → 1 | Nov FPI return credited to earnings, but 65% of the Q2 beat was oil and gas; core beat only 2–5% | Nomura Q2 FY27 review | To test |
+| X13 | 9 Dec 2026 | 1 → 2, hook | A burst of FPI buying predicts more buying, not better returns: after 6 past bursts, flows stayed positive 6/6 but India beat EM only 3/6 | [Test 04](tests/test-04-fpi-buying-bursts/test-04-card.md) | Confirmed (base rate, 6 cases) |
 | X12 | 8 Dec 2026 | 6 → 1 | Budget decision on scrapping the 12.5% LTCG tax for FPIs (backed by SEBI, ~1 Nov) is a 1 Feb binary for flows | Reuters via multiple outlets; coincides with start of Nov buying | To watch |
 
 ---

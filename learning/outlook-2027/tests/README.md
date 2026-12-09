@@ -26,7 +26,7 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 | 01 | Who absorbed the 2026 oil shock, and who gets the benefit if crude falls? | 4 → 6, 5, 2 | **Done, reviewed by Sai** | [test-01-oil-shock-absorption](test-01-oil-shock-absorption/) |
 | 02 | If crude falls, does nominal growth (and so company sales) slow? | 5 → 3, 2, 6 | **Parked by Sai (9 Dec): relevance unclear** | [test-02-crude-and-nominal-growth](test-02-crude-and-nominal-growth/) |
 | 03 | Are manufacturing margins low, and what does falling crude do to them? (RBI listed-company data) | 3 → 2 | **Done 9 Dec.** Sai: keep only the margin-level finding (chart 1); predictions dropped | [test-03-margin-cycle](test-03-margin-cycle/) |
-| 04 | After past bursts of foreign buying (like Nov 2026), what usually happened next? (NSDL, Nifty) | 1 → hook | **Card written, running** | [test-04-fpi-buying-bursts](test-04-fpi-buying-bursts/) |
+| 04 | After past bursts of foreign buying (like Nov 2026), what usually happened next? (NSDL, Nifty) | 1 → hook | **Done 9 Dec**, awaiting Sai's review | [test-04-fpi-buying-bursts](test-04-fpi-buying-bursts/) |
 
 Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
 
