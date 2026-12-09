@@ -17,7 +17,7 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 9. **Open questions / next test**
 10. **Sai's reaction**: in Sai's words
 
-**Conclusions from all tests are collected in [insights-log.md](insights-log.md).**
+**Conclusions from all tests are collected in [insights-log.md](insights-log.md). One-page summary of the crude chain: [summary-crude-chain.md](summary-crude-chain.md) / [.pdf](summary-crude-chain.pdf).**
 
 ## Index
 
