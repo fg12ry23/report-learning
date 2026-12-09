@@ -261,3 +261,6 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Lesson 42 (provisional):** Check the premise before testing the forecast. "Margins will recover" assumes they fell; one chart of the level against its own history can make the whole debate moot.
 **Lesson 43 (provisional):** Use a control group. A sector that shouldn't respond to the driver (IT for crude) tells you how much of a correlation is the cycle rather than the cause.
 **Sai's reaction:** *(pending)*
+**Sai's reaction to Tests 02–03 (9 Dec):** "Not seeing the use of tests 2 and 3. Maybe the margin-at-what-level chart, but the predictions are not sound." Kept I10 (margin level vs history). Dropped I11–I12 (the crude-to-margin sensitivity and scenarios). Test 02 stays parked. Next: 1a (what follows foreign buying bursts).
+**Lesson 44 (provisional, from Sai's call):** A level-vs-history chart is robust. A regression-based forecast built on two episodes isn't. Prefer descriptive facts that can't be argued with over sensitivities that need many assumptions.
+**Working rule (Sai, 9 Dec):** after each test, update every relevant doc: the brief, insights log, tests README, card and learning log.

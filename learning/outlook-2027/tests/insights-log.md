@@ -15,11 +15,11 @@
 | I5 | Gains from cheaper crude show up first at oil companies | 01 | Medium | Open |
 | I6 | The GDP deflator follows wholesale prices, which follow crude | 02 | High | Parked |
 | I7 | FY28: real growth looks good, nominal growth slows | 02 | Medium | Parked |
-| I8 | FY28 consensus is a crude bet twice over | 01–02 | Medium | Parked (margin side answered by I11) |
+| I8 | FY28 consensus is a crude bet twice over | 01–02 | Medium | Parked |
 | I9 | Tax and excise maths pull in opposite directions with crude | 01–02 | Medium | Parked |
-| I10 | Manufacturing margins aren't depressed | 03 | High | New |
-| I11 | Consensus +80bp FY28 margin gain needs crude ≈ $76 | 03 | Medium | New |
-| I12 | H2 FY27 margins carry a downside risk consensus isn't pricing | 03 | Medium-low | New, score ~Mar 2027 |
+| I10 | Manufacturing margins aren't depressed | 03 | High | Reviewed (keep: the margin-level chart) |
+| I11 | ~~Consensus +80bp FY28 margin gain needs crude ≈ $76~~ | 03 | – | Dropped (Sai: prediction not sound) |
+| I12 | ~~H2 FY27 margins carry a downside risk consensus isn't pricing~~ | 03 | – | Dropped (Sai: prediction not sound) |
 
 ---
 
@@ -81,7 +81,7 @@ It needs crude low enough to help margins, but the same fall slows the topline.
 - *Backed by:* Tests 01–02 and the baseline
 - *Confidence:* Medium
 - *Pillars:* 2, 3
-- *Status:* Parked; the margin side is answered by I11
+- *Status:* Parked
 
 **I9. The budget's tax maths and its excise maths pull in opposite directions with crude.**
 Lower crude slows nominal GDP, so tax growth weakens, but it lets the excise cut be reversed.
@@ -97,21 +97,23 @@ Listed manufacturers' margin is 14.1%, at its 12-year median of 14.2%. That's de
 - *Backed by:* Test 03, chart 1
 - *Confidence:* High (RBI data, ~1,800 companies, 50 quarters)
 - *Pillars:* 3, 2
-- *Status:* New; awaiting Sai
+- *Status:* Sai reviewed (9 Dec). Keep, with chart 1 (margin level vs history).
+
+*Dropped 9 Dec: Sai judged the crude-to-margin predictions not sound (the line is loose, and 2026 already broke it). Kept here for the record only.*
 
 **I11. Consensus's +80bp FY28 margin gain is a crude call in disguise.**
 It needs Brent at about $76 using the full historical link (−0.3pp of margin per +10% crude). Strip out the business-cycle part and it needs about $51: IT, which buys no oil, shows half the effect.
 - *Backed by:* Test 03, chart 3
 - *Confidence:* Medium. There are only 2 big episodes, and the lag and pass-through could differ this time.
 - *Pillars:* 2, 3, 4
-- *Status:* New; awaiting Sai
+- *Status:* Dropped
 
 **I12. H2 FY27 margins carry a downside risk consensus isn't pricing.**
 The usual pattern says ~−1.5pp for Q3 FY27, against consensus +36bp. FY27 so far is an outlier: crude was up 68% and margins were flat. Either the hit is delayed, or companies passed costs through, in which case they will also give the gains back when crude falls.
 - *Backed by:* Test 03, chart 2
 - *Confidence:* Medium-low, because pass-through may have changed for good
 - *Pillars:* 2, 3
-- *Status:* New; score when Q3 FY27 results come out (RBI, ~Mar 2027)
+- *Status:* Dropped
 
 ---
 

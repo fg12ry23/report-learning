@@ -2,6 +2,8 @@
 
 *Card written 9 Dec 2026 before any data was pulled (sections 1–5); run on 9 Dec (sections 6–9). Pillar 3 (topline vs margin) → Pillar 2 (earnings). Follows Test 01. Test 02 is parked.*
 
+> **Status after Sai's review (9 Dec):** only the margin-level finding (chart 1) is kept. The crude-to-margin predictions (sections 6d–f, charts 2–3) are dropped as not sound.
+
 **Files:** [test-03-data.xlsx](test-03-data.xlsx) (explained workbook) · [build-test-03.py](build-test-03.py) · [build-charts-test-03.py](build-charts-test-03.py) · [raw/rbi_sectorwise_q.csv](raw/rbi_sectorwise_q.csv) · [charts/](charts/)
 
 ---
@@ -111,4 +113,5 @@ Break-even for +80bp: **Brent ≈ $76** on the full link, **≈ $51** on the oil
 **Predictions to score:** (P-T03a) Q3 FY27 like-for-like manufacturing margin change is below 0 (line: −1.5pp). (P-T03b) Consensus FY28 margin assumption is cut by mid-2027 unless Brent averages under $80.
 
 ## 10. Sai's reaction
-*(to fill in)*
+**9 Dec 2026:** "Not seeing the use of tests 2 and 3. Maybe the margin-at-what-level chart, but the predictions are not sound."
+**Outcome:** keep result (a) and chart 1 (margins at their 12-year median while raw materials are at a 12-year high share of sales, I10). The sensitivity, FY27 check and FY28 scenarios (results d–f, charts 2–3, I11–I12) are dropped.
