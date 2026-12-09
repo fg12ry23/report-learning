@@ -27,6 +27,7 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 | 02 | If crude falls, does nominal growth (and so company sales) slow? | 5 → 3, 2, 6 | **Parked by Sai (9 Dec): relevance unclear** | [test-02-crude-and-nominal-growth](test-02-crude-and-nominal-growth/) |
 | 03 | Are manufacturing margins low, and what does falling crude do to them? (RBI listed-company data) | 3 → 2 | **Done 9 Dec.** Sai: keep only the margin-level finding (chart 1); predictions dropped | [test-03-margin-cycle](test-03-margin-cycle/) |
 | 04 | After past bursts of foreign buying (like Nov 2026), what usually happened next? (NSDL, Nifty). **Follow-up §11:** primary vs secondary split | 1 → hook | **Done 9 Dec**, split added 9 Dec; awaiting Sai's review | [test-04-fpi-buying-bursts](test-04-fpi-buying-bursts/) |
+| 05 | Is 16–18% FY28 EPS growth a stretch? Base rate of 16%+ Nifty EPS growth (P/E route), EPS vs nominal GDP, profit share of GDP | 2 → 5, 3 | **Done 9 Dec**; awaiting Sai's review | [test-05-eps-growth-base-rate](test-05-eps-growth-base-rate/) |
 
 Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
 

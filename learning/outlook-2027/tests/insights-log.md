@@ -23,6 +23,11 @@
 | I13 | Nov 2026 is the biggest buying burst after a selling spell in 20 years | 04 | High | New |
 | I14 | After past bursts, foreigners kept buying (6 of 6 over the next year) | 04 | Medium (6 cases) | New |
 | I15 | But a burst says nothing about returns: India beat EM in only 3 of 6 | 04 | Medium (6 cases) | New |
+| I16 | November's burst was real exchange buying, not an IPO/QIP rush | 04 | High | New |
+| I17 | Since 2021 foreigners buy new paper and sell old | 04 | High | New |
+| I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
+| I19 | Over 26 years Nifty EPS grew no faster than nominal GDP | 05 | High | New |
+| I20 | Profits are a record ~5% of GDP; FY28 consensus needs ~5.6% | 05 | Medium-high | New |
 
 ---
 
@@ -154,6 +159,29 @@ Primary buying has been positive every year since 2021, while exchange flows wer
 - *Backed by:* Test 04 follow-up, Split_data sheet
 - *Confidence:* High (descriptive)
 - *Pillars:* 1 (and the supply side of the market: issuance absorbs foreign money)
+- *Status:* New; awaiting Sai
+
+## Test 05: is 16–18% FY28 EPS growth a stretch?
+
+**I18. 16–18% EPS growth in a year that follows a normal year is a boom-only event.**
+Nifty EPS grew 16%+ in 6 of 26 years, but outside rebounds only in 2003–07 and once in 2014 (16.1%). Since 2008, none of the 9 years that followed a 10%+ year reached 16% (near misses: 15.4% in 2022, 15.7% in 2024). Median growth outside rebounds: 7.1%.
+- *Backed by:* Test 05, chart 1
+- *Confidence:* Medium-high (26 years; trailing December EPS, not fiscal-year)
+- *Pillars:* 2
+- *Status:* New; awaiting Sai
+
+**I19. Over 26 years, Nifty EPS grew no faster than the economy.**
+11.9% a year vs nominal GDP 11.8% (1999–2025). EPS beat GDP only in 1999–2004 and 2019–25, by +7–8pp; FY28 consensus with ~10% nominal GDP asks for the same gap again.
+- *Backed by:* Test 05, chart 2
+- *Confidence:* High
+- *Pillars:* 2, 5
+- *Status:* New; awaiting Sai
+
+**I20. Profits are already a record ~5% of GDP; FY28 consensus needs ~5.6%.**
+Nifty 500 profit was 5.0% of GDP in FY26 (5.2% on the new GDP base), up from 2.4% in FY20. Fast EPS growth only ever came with a rising share (FY00–10, FY20–26); when it fell (FY10–20), EPS grew 6.7% a year. Consensus means a 7th year of profits taking share, and Test 03 says it can't come from margin repair.
+- *Backed by:* Test 05, chart 3; Motilal Oswal cross-check
+- *Confidence:* Medium-high (only 6 NSE data points; FY28 figure is arithmetic, not a forecast)
+- *Pillars:* 2, 3, 5
 - *Status:* New; awaiting Sai
 
 ---

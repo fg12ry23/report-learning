@@ -274,3 +274,11 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Result:** Nov 2026 was 93% exchange buying (3.5× the usual swing on that alone), so it is genuine. Aug 2020 was the real IPO/QIP rush (61% primary). But on the exchange alone, buying kept going after only 3 of 5 past bursts: after 2017 and 2019 foreigners sold on the exchange and only new-issue buying kept the total positive. So the "flows persist" finding (I14) is weaker than it looked; I16 and I17 added.
 **Lesson 46 (provisional):** Before reading a flow number, ask what it's made of. A headline total can mix demand for the market with take-up of new supply, and the two can point in opposite directions.
 **Follow-up (9 Dec), Sai:** "The returns chart has to be on Nifty, not Sensex, when comparing to EM." Chart 3 and the card's return tables now use Nifty 50 in US$. Same conclusion: India beat EM in 3 of 6 (median +0pp vs +4pp in an ordinary year).
+
+## 9 Dec 2026: Test 05, is 16–18% FY28 EPS growth a stretch? (2a, 2b + profit share)
+**Sai's ask:** "Let's do both 2a and 2b, along with profit share of GDP and its trends wrt EPS growth."
+**Data:** Nifty 50 P/E and level each December 1999–2025 (EPS = level ÷ P/E), MOSPI nominal GDP FY00–FY26 (2011-12 base), Nifty 500 total profit from NSE's "Corporate India's Evolution" (6 years), Motilal Oswal's published profit/GDP as a cross-check.
+**Result:** 16%+ EPS growth happened in 6 of 26 years, but outside rebounds only in the 2003–07 boom and once (2014, 16.1%). Since 2008, none of the 9 years that followed a 10%+ year reached 16%. Over 26 years EPS grew no faster than nominal GDP (11.9% vs 11.8%). Nifty 500 profits are a record ~5.0% of GDP (5.2% on the new base); fast EPS growth always came with a rising share, and FY28 consensus needs it to reach ~5.6%. Card: [test-05-card.md](outlook-2027/tests/test-05-eps-growth-base-rate/test-05-card.md).
+**Lesson 47 (provisional):** A base rate puts a number on "high bar" without needing a model: count how often it has happened, then narrow to years that look like this one (no easy base).
+**Lesson 48 (provisional):** Profits can't outgrow the economy for ever. When EPS growth beats GDP, ask what share of GDP profits already are, and what the forecast implies for it.
+**Sai's reaction:** *(pending)*
