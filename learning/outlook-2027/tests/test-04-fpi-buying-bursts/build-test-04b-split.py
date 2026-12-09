@@ -72,8 +72,8 @@ box(bs,['WHAT THIS SHEET DOES',
  '"Still a burst" uses the same yardstick as Test 04: secondary buying above 2x the usual swing of total flows, after 6 months of net selling. May 2009 has no split (NSDL starts it in Dec 2009).'],12)
 explain(bs,5,['Burst month','= total flow, US$ m (Monthly_data F)','= secondary, US$ m (Split_data H)','= primary, US$ m (Split_data I)','= primary / total',
  '= secondary / usual swing of total flows (Split_data L)','= Yes if col F > 2 and the 6 months before were net selling','= next 12m TOTAL flows (Test 04 result)','= next 12m SECONDARY flows (Split_data Q)',
- '= India minus EM, next 12m, pp (Test 04)','What the primary money was (context, from news reports)'],100)
-header(bs,6,['Month','Total, US$ m','Secondary, US$ m','Primary, US$ m','Primary share','Secondary vs usual swing (x)','Still a burst on secondary alone?','Next 12m total flows, US$ m','Next 12m secondary flows, US$ m','India - EM next 12m, pp','Context'])
+ '= Nifty minus EM, next 12m, pp (Test 04)','What the primary money was (context, from news reports)'],100)
+header(bs,6,['Month','Total, US$ m','Secondary, US$ m','Primary, US$ m','Primary share','Secondary vs usual swing (x)','Still a burst on secondary alone?','Next 12m total flows, US$ m','Next 12m secondary flows, US$ m','Nifty - EM next 12m, pp','Context'])
 bursts=['2009-05','2012-02','2016-03','2017-03','2019-03','2020-08','2026-11']
 ctx={'2009-05':'No split available (before Dec 2009).',
  '2012-02':'Almost all secondary.','2016-03':'Almost all secondary. Just under 2x (1.97x): borderline.',
@@ -95,7 +95,7 @@ for i,m in enumerate(bursts):
     else:
         for j in (3,4,5,6,7,9): bs.cell(r,j,'n/a')
     if m!='2026-11':
-        bs.cell(r,8,f'=INDEX(Monthly_data!$L$8:$L$400,{mdr})'); bs.cell(r,10,f'=INDEX(Monthly_data!$Q$8:$Q$400,{mdr})')
+        bs.cell(r,8,f'=INDEX(Monthly_data!$L$8:$L$400,{mdr})'); bs.cell(r,10,f'=INDEX(Monthly_data!$W$8:$W$400,{mdr})')
     else: bs.cell(r,8,'not yet'); bs.cell(r,10,'not yet')
     bs.cell(r,11,ctx[m]).alignment=WRAP; bs.row_dimensions[r].height=45
     for j,fmt in [(2,'#,##0'),(3,'#,##0'),(4,'#,##0'),(5,'0%'),(6,'0.0'),(8,'#,##0'),(9,'#,##0'),(10,'0.0')]: bs.cell(r,j).number_format=fmt

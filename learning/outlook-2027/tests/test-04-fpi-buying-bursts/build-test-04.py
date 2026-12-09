@@ -34,7 +34,7 @@ lines=[('Test 04: After past bursts of foreign buying, what usually happened nex
 ('In Nov 2026 foreign investors (FPIs) bought a record ~$17bn of Indian shares after months of selling. We look for every earlier month that looked like this (unusually big buying straight after a selling spell) and record what happened over the next 6 and 12 months: did foreigners keep buying, did the Indian market rise in dollars, and did it beat other emerging markets? Then we compare with an ordinary month, so we know whether a burst tells us anything special.',0),
 ('',0),('SHEETS, IN ORDER',1),
 ('1. Assumptions: what counts as a "burst" (change the orange cells and the burst list updates).',0),
-('2. Monthly_data: one row per month, Dec 2001 to Nov 2026: flows, rupee, Sensex, EM index, and every calculation.',0),
+('2. Monthly_data: one row per month, Dec 2001 to Nov 2026: flows, rupee, Nifty, Sensex, EM index, and every calculation.',0),
 ('3. Bursts: the burst months found, and what followed each one.',0),
 ('4. Summary: bursts vs an ordinary month (averages, medians, hit rates).',0),
 ('5. Worked_example: the Nov 2026 test done by hand.',0),
@@ -43,8 +43,8 @@ lines=[('Test 04: After past bursts of foreign buying, what usually happened nex
 ('a) Flows are converted to US dollars at the month\'s rupee rate, so 2003 and 2026 can be compared.',0),
 ('b) "Unusually big" is judged against the previous 3 years, not in absolute terms: a month counts if buying is more than 2 x the usual monthly swing (standard deviation) of the previous 36 months. This stops recent years always looking biggest just because the market is bigger.',0),
 ('c) "After a selling spell" = the 6 months before added up to net selling.',0),
-('d) Market return = Sensex in US dollars (Sensex / INR), month-end to month-end, because Sensex history goes back to 2002. Nifty 50 is shown alongside from Oct 2007 (all bursts are after 2009, so both cover every case); the results are within ~2pp of each other. Price return, no dividends.',0),
-('e) Emerging markets = the iShares MSCI Emerging Markets ETF (EEM) price in USD, from May 2003. "India vs EM" = Sensex USD return minus EEM return.',0),
+('d) Market return = Nifty 50 in US dollars (Nifty / INR), month-end to month-end (Sai, 9 Dec: compare with EM on Nifty). Nifty history starts Oct 2007, which covers every burst (all after 2009). Sensex is kept as a cross-check; the two are within ~2pp. Price return, no dividends.',0),
+('e) Emerging markets = the iShares MSCI Emerging Markets ETF (EEM) price in USD, from May 2003. "India vs EM" = Nifty USD return minus EEM return.',0),
 ('f) "Ordinary month" = the average or median over all months from Jan 2009 to Nov 2025 (all past bursts fall after 2009, and a full 12-month outcome needs to be known).',0),
 ('g) Only 6 past bursts: a base rate, not a law. Read the table, not just the averages.',0)]
 for i,(t,b) in enumerate(lines,1):
@@ -117,13 +117,13 @@ bs=wb.create_sheet('Bursts')
 box(bs,['WHAT THIS SHEET DOES','Every month that passes the burst test (Monthly_data column J = 1) at the default settings, and what followed. Values are pulled from Monthly_data with INDEX/MATCH.',
  'If you change the Assumptions, check column J on Monthly_data for the new list (this sheet lists the default 2x / 6-month result).'],12)
 bs.cell(5,1,'Count of bursts found by the live test (all months, incl. Nov 2026):'); bs.cell(5,6,f'=SUM(Monthly_data!J{R0}:J{RL})').fill=KEY
-explain(bs,6,['Burst month','= flow that month, US$ m','= size vs usual swing (x)','= prior 6 months flows, US$ m','= next 6m flows','= next 12m flows','= Sensex US$ return, next 6m','= next 12m','= India - EM, next 6m','= India - EM, next 12m','= Nifty US$ return, next 12m','= Nifty - EM, next 12m','What was going on (context)'],80)
-header(bs,7,['Month','Flow, US$ m','Size (x usual)','Prior 6m, US$ m','Next 6m flows, US$ m','Next 12m flows, US$ m','Return next 6m, %','Return next 12m, %','India - EM next 6m, pp','India - EM next 12m, pp','Nifty return next 12m, %','Nifty - EM next 12m, pp','Context'])
+explain(bs,6,['Burst month','= flow that month, US$ m','= size vs usual swing (x)','= prior 6 months flows, US$ m','= next 6m flows','= next 12m flows','= Nifty US$ return, next 6m','= Nifty US$ return, next 12m','= Nifty - EM, next 6m','= Nifty - EM, next 12m','= cross-check: Sensex US$ return, next 12m','= cross-check: Sensex - EM, next 12m','What was going on (context)'],80)
+header(bs,7,['Month','Flow, US$ m','Size (x usual)','Prior 6m, US$ m','Next 6m flows, US$ m','Next 12m flows, US$ m','Nifty return next 6m, % (US$)','Nifty return next 12m, % (US$)','Nifty - EM next 6m, pp','Nifty - EM next 12m, pp','Sensex return next 12m, % (check)','Sensex - EM next 12m, pp (check)','Context'])
 ctx={'2009-05':'Post-Lehman recovery; general election result (stable majority)','2012-02':'Euro-crisis relief (ECB LTRO); then 2012 policy paralysis and the 2013 taper tantrum','2016-03':'Recovery after the China/commodity sell-off of early 2016','2017-03':'UP state election win; rally continued but EM did better','2019-03':'Pre-election rally; 12 months later = Covid crash (Mar 2020)','2020-08':'Post-Covid liquidity wave; India and EM both soared','2026-11':'Record buying after the 2026 AI-trade outflow. Outcome unknown.'}
 look=lambda col,mo:f'=INDEX(Monthly_data!${col}${R0}:${col}${RL},MATCH("{mo}",Monthly_data!$A${R0}:$A${RL},0))'
 for i,mo in enumerate(bursts):
     r=8+i; bs.cell(r,1,mo)
-    for j,col in enumerate(['F','H','I','K','L','N','O','S','Q','V','W'],2):
+    for j,col in enumerate(['F','H','I','K','L','X','V','Y','W','O','Q'],2):
         c=bs.cell(r,j,look(col,mo) if (mo!='2026-11' or j<5) else 'not yet'); c.number_format='#,##0' if j in (2,4,5,6) else '0.0'
     bs.cell(r,13,ctx[mo]).alignment=WRAP
     if mo=='2026-11':
@@ -136,7 +136,7 @@ box(su,['WHAT THIS SHEET DOES','Compares what followed the 6 past bursts with wh
  'Hit rate = share of cases where the number was above zero. Medians are shown because with 6 cases one extreme (2020) moves the average a lot.'],5)
 explain(su,4,['Measure','= average over the 6 past bursts (Bursts rows 8-13)','= median over the 6 past bursts','= share of the 6 bursts above zero','= average over all months 2009-Nov 2025 (Monthly_data)','= median over those months','= share of those months above zero'],70)
 header(su,5,['Measure','Bursts: average','Bursts: median','Bursts: hit rate','Ordinary month: average','Ordinary month: median','Ordinary month: hit rate'])
-meas=[('Foreign flows, next 6 months (US$ m)','E','K','#,##0'),('Foreign flows, next 12 months (US$ m)','F','L','#,##0'),('Sensex in US$, next 6 months (%)','G','N','0.0'),('Sensex in US$, next 12 months (%)','H','O','0.0'),('India minus EM, next 6 months (pp)','I','S','0.0'),('India minus EM, next 12 months (pp)','J','Q','0.0'),('Nifty in US$, next 12 months (%)','K','V','0.0'),('Nifty minus EM, next 12 months (pp)','L','W','0.0')]
+meas=[('Foreign flows, next 6 months (US$ m)','E','K','#,##0'),('Foreign flows, next 12 months (US$ m)','F','L','#,##0'),('Nifty in US$, next 6 months (%)','G','X','0.0'),('Nifty in US$, next 12 months (%)','H','V','0.0'),('Nifty minus EM, next 6 months (pp)','I','Y','0.0'),('Nifty minus EM, next 12 months (pp)','J','W','0.0'),('Cross-check: Sensex in US$, next 12 months (%)','K','O','0.0'),('Cross-check: Sensex minus EM, next 12 months (pp)','L','Q','0.0')]
 cond=f'Monthly_data!$A${R0}:$A${RL},">="&{A["Y0"]}&"-01",Monthly_data!$A${R0}:$A${RL},"<=2025-11"'
 for i,(lab,bc,mc,fmt) in enumerate(meas):
     r=6+i; su.cell(r,1,lab)
@@ -153,7 +153,7 @@ for r in (7,9,11):
     for j in (3,4,6,7): su.cell(r,j).fill=KEY
 su.cell(14,1,'Note: the median and hit rate for ordinary months use the fixed block Jan 2009 to Nov 2025 (changing the start year on Assumptions only moves the averages).').font=Font(italic=True,size=9)
 su.cell(16,1,'Reading').font=B
-su.cell(17,1,'Foreigners kept buying after every past burst (6 of 6 positive over the next 12 months, and about 1.5x a normal year). But the market did not reliably do better than usual: dollar returns ranged from -30% to +48%, and India beat EM in only 3 of 6. Flows persist; outperformance is not promised.')
+su.cell(17,1,'Foreigners kept buying after every past burst (6 of 6 positive over the next 12 months, and about 1.5x a normal year). But the market did not reliably do better than usual: Nifty dollar returns ranged from -32% to +50%, and the Nifty beat EM in only 3 of 6. Flows persist; outperformance is not promised.')
 su.cell(17,1).alignment=WRAP; su.merge_cells('A17:G17'); su.row_dimensions[17].height=45
 su.column_dimensions['A'].width=42
 for c_ in 'BCDEFG': su.column_dimensions[c_].width=15
@@ -178,7 +178,7 @@ so=wb.create_sheet('Sources')
 header(so,1,['Source','Detail'])
 src=[('NSDL','FPI Monitor > Reports > FPI Net Investment Details (Calendar Year), monthly, equity column (Rs crore), 2002 to 8 Dec 2026. fpi.nsdl.co.in. Equity includes primary-market purchases (IPOs, QIPs).'),
 ('Sensex, EEM, INR','Yahoo Finance monthly closes (^BSESN, EEM, INR=X). INR before Dec 2003 from FRED EXINUS monthly averages (rupee was stable then).'),
-('Sensex and Nifty','Sensex (Yahoo ^BSESN) is the main series because it goes back to 1997. Nifty 50 (Yahoo ^NSEI) is added from Oct 2007, which covers every burst (all after 2009).'),
+('Nifty and Sensex','Nifty 50 (Yahoo ^NSEI) is the main series for returns (from Oct 2007, covers every burst). Sensex (Yahoo ^BSESN) goes back to 1997 and is kept as a cross-check.'),
 ('Pulled','9 Dec 2026. Dec 2026 (partial month: +Rs15,780 crore to 8 Dec) is not used in the calculations.')]
 for i,(x,y) in enumerate(src,2):
     so.cell(i,1,x); c=so.cell(i,2,y); c.alignment=WRAP
