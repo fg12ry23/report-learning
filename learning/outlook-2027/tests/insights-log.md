@@ -1,25 +1,119 @@
 # Insights log: what the tests have taught us
 
-*Started 9 Dec 2026, at Sai's request. One entry per insight, newest at the bottom. Each one is something we could say in the outlook, with the test that backs it and how confident we are. The learning log ([../../learning-log.md](../../learning-log.md)) keeps the process and lessons; this file keeps only the **conclusions**.*
+*Started 9 Dec 2026, at Sai's request. Each entry is a conclusion we could use in the outlook, with the test behind it and how confident we are. The process and the lessons live in the [learning log](../../learning-log.md); this file keeps only the conclusions.*
 
-**Confidence:** High = the data says it clearly and a cross-check agrees. Medium = clear direction, but the size depends on assumptions. Low = suggestive only.
+**Confidence:** High = the data says it clearly and a cross-check agrees. Medium = the direction is clear, but the size depends on assumptions. Low = suggestive only.
 
-| # | Date | Insight (one line we could put in the outlook) | Backed by | Confidence | Pillars it moves | Status |
-|---|---|---|---|---|---|---|
-| I1 | 9 Dec | **Consumers paid the least for the 2026 oil shock.** Of the rise in fuel cost, consumers paid ~10–20%, the centre ~25–35% (Rs10 excise cut, ~Rs1.8tn a year), the oil companies ~45–70%. | Test 01, chart 2 | High on the ranking, medium on the exact shares (our oil-company loss is an upper bound vs ICRA) | 4, 6, 2 | Sai reviewed |
-| I2 | 9 Dec | **Cheaper crude in 2027 is a gift to the budget, not the consumer.** At ~$77, ~Rs1.6tn a year is freed up, just short of the ~Rs1.8tn excise given up. Full, painless excise restoration needs crude at ~$75 or below; pump prices only fall below ~$64. | Test 01, chart 3 | Medium (depends on refining margins returning to pre-war and INR 93) | 6, 5, 7, 2 | Sai reviewed; chosen as the chart to use |
-| I3 | 9 Dec | **Don't expect fuel prices to bring CPI down in 2027.** Pump prices are sticky downward until crude is in the low $60s, so crude helps inflation only indirectly (freight, industrial inputs). | Test 01 (implied); to be tested in Test 02 | Medium | 5, 7 | Open |
-| I4 | 9 Dec | **The budget's FY28 excise assumption is effectively a crude call.** Up to ~0.4% of GDP of room if crude is ~$75, enough to fund a large part of the pay commission. | Test 01 | Medium | 6 | Open: reconcile with CGA excise collections |
-| I5 | 9 Dec | **Any gain from cheaper crude shows up first in oil marketing company earnings**, which makes for another "low-quality" headline beat (as in Q2, when 65% of the beat was oil and gas). | Test 01 + baseline (Nomura Q2 review) | Medium | 2, 3 | Open |
+## At a glance
 
-| I6 | 9 Dec | **India's economy-wide price growth (GDP deflator) follows wholesale prices, not consumer prices**, and wholesale prices follow crude in rupees closely (+10% crude → +1.1pp WPI). | Test 02, charts 1–2 | High (R-squared 58% and 80% over 54 quarters) | 5, 3 | Parked with Test 02 |
-| I7 | 9 Dec | **FY28: the real growth headline will look good while nominal growth (sales, earnings, taxes) loses ~2.5–3.5pp from crude alone, even if crude stays at $95**, because FY27 had a +52% jump in crude in rupees. Real is nominal ÷ deflator, so a falling deflator flatters real growth (as in FY16: real 8.0%, nominal 10.5%). | Test 02, chart 3 | Medium on size (depends on the non-crude deflator and lags), high on direction | 3, 2, 6, 5 | Parked with Test 02 |
-| I8 | 9 Dec | **FY28 consensus (16–18% EPS) is a crude bet twice over:** it needs crude low enough for margins, but that same fall slows the topline. | Tests 01 + 02 + baseline | Medium | 2, 3 | Parked with Test 02. Test 03 answered the margin side: see I11 |
-| I9 | 9 Dec | **The budget's tax maths and its excise maths pull in opposite directions with crude.** Lower crude slows nominal GDP (weaker tax growth) but lets excise be restored (Test 01). | Tests 01 + 02 | Medium | 6 | Parked with Test 02 |
+| # | Insight | Test | Confidence | Status |
+|---|---|---|---|---|
+| I1 | Consumers paid the least for the 2026 oil shock | 01 | High | Reviewed |
+| I2 | Cheaper crude in 2027 helps the budget, not the consumer | 01 | Medium | Reviewed (the chart to use) |
+| I3 | Fuel prices won't bring CPI down in 2027 | 01 | Medium | Open |
+| I4 | The FY28 excise assumption is a crude call | 01 | Medium | Open |
+| I5 | Gains from cheaper crude show up first at oil companies | 01 | Medium | Open |
+| I6 | The GDP deflator follows wholesale prices, which follow crude | 02 | High | Parked |
+| I7 | FY28: real growth looks good, nominal growth slows | 02 | Medium | Parked |
+| I8 | FY28 consensus is a crude bet twice over | 01–02 | Medium | Parked (margin side answered by I11) |
+| I9 | Tax and excise maths pull in opposite directions with crude | 01–02 | Medium | Parked |
+| I10 | Manufacturing margins aren't depressed | 03 | High | New |
+| I11 | Consensus +80bp FY28 margin gain needs crude ≈ $76 | 03 | Medium | New |
+| I12 | H2 FY27 margins carry a downside risk consensus isn't pricing | 03 | Medium-low | New, score ~Mar 2027 |
 
-| I10 | 9 Dec | **Manufacturing margins aren't depressed, so there's no "recovery" to bank.** Listed manufacturers' margin is 14.1%, at its 12-year median (14.2%), even though raw materials are at a 12-year high share of sales (58.9%). Companies passed costs on, and staff/sales fell. | Test 03, chart 1 | High (RBI, ~1,800 companies, 50 quarters) | 3, 2 | New: awaiting Sai |
-| I11 | 9 Dec | **Consensus +80bp FY28 margin gain is a crude call in disguise.** It needs Brent ≈ $76 on the full historical link (−0.3pp per +10% crude), and ≈ $51 if you strip out the business-cycle part (IT, with no oil costs, shows half the effect). | Test 03, chart 3 | Medium (only 2 big episodes; lag and pass-through could differ) | 2, 3, 4 | New: awaiting Sai |
-| I12 | 9 Dec | **H2 FY27 margins carry a downside risk consensus isn't pricing.** The usual pattern says ~−1.5pp for Q3 FY27 (crude in Rs +53% a quarter earlier); consensus has +36bp. FY27 so far is an outlier: crude +68% and margins flat, either a delayed hit or pass-through (which would also be given back when crude falls). | Test 03, chart 2 | Medium-low (could be a regime change in pass-through) | 2, 3 | New: score at Q3 FY27 results (RBI ~Mar 2027) |
+---
+
+## Test 01: who absorbed the oil shock?
+
+**I1. Consumers paid the least for the 2026 oil shock.**
+Of the rise in fuel cost, consumers paid ~10–20%, the centre ~25–35% (the ₹10 excise cut, ~₹1.8tn a year) and the oil companies ~45–70%.
+- *Backed by:* Test 01, chart 2
+- *Confidence:* High on the ranking. Medium on the exact shares, because our oil-company loss is an upper bound compared with ICRA's.
+- *Pillars:* 4, 6, 2
+- *Status:* Sai reviewed
+
+**I2. Cheaper crude in 2027 helps the budget, not the consumer.**
+At ~$77, ~₹1.6tn a year is freed up, just short of the ~₹1.8tn of excise given up. Restoring the excise in full without anyone else paying needs crude at ~$75 or below. Pump prices only fall once crude is below ~$64.
+- *Backed by:* Test 01, chart 3
+- *Confidence:* Medium. It depends on refining margins returning to pre-war levels and on INR 93.
+- *Pillars:* 6, 5, 7, 2
+- *Status:* Sai reviewed; this is the chart to use
+
+**I3. Fuel prices won't bring CPI down in 2027.**
+Pump prices don't come down until crude is in the low $60s. So crude helps inflation only indirectly, through freight and industrial inputs.
+- *Backed by:* Test 01 (implied)
+- *Confidence:* Medium
+- *Pillars:* 5, 7
+- *Status:* Open
+
+**I4. The budget's FY28 excise assumption is effectively a crude call.**
+If crude is ~$75 there is up to ~0.4% of GDP of room. That's enough to fund a large part of the pay commission.
+- *Backed by:* Test 01
+- *Confidence:* Medium
+- *Pillars:* 6
+- *Status:* Open; reconcile with CGA excise collections
+
+**I5. Any gain from cheaper crude shows up first in oil marketing company earnings.**
+That makes another "low-quality" headline beat likely, as in Q2, when 65% of the beat came from oil and gas.
+- *Backed by:* Test 01 and the baseline (Nomura Q2 review)
+- *Confidence:* Medium
+- *Pillars:* 2, 3
+- *Status:* Open
+
+## Test 02: does falling crude slow nominal growth? *(parked by Sai, 9 Dec)*
+
+**I6. Economy-wide prices (the GDP deflator) follow wholesale prices, not consumer prices, and wholesale prices follow crude in rupees.**
+A +10% move in crude adds ~1.1pp to wholesale inflation.
+- *Backed by:* Test 02, charts 1–2
+- *Confidence:* High (R² of 58% and 80% over 54 quarters)
+- *Pillars:* 5, 3
+- *Status:* Parked
+
+**I7. In FY28, the real growth headline will look good while nominal growth (sales, earnings, taxes) loses ~2.5–3.5pp from crude alone, even if crude stays at $95.**
+This is because crude in rupees jumped 52% in FY27. Real growth is nominal growth divided by the deflator, so a falling deflator flatters real growth. FY16 is the precedent: real growth 8.0%, nominal 10.5%.
+- *Backed by:* Test 02, chart 3
+- *Confidence:* Medium on the size, high on the direction
+- *Pillars:* 3, 2, 6, 5
+- *Status:* Parked
+
+**I8. FY28 consensus (16–18% EPS growth) is a crude bet twice over.**
+It needs crude low enough to help margins, but the same fall slows the topline.
+- *Backed by:* Tests 01–02 and the baseline
+- *Confidence:* Medium
+- *Pillars:* 2, 3
+- *Status:* Parked; the margin side is answered by I11
+
+**I9. The budget's tax maths and its excise maths pull in opposite directions with crude.**
+Lower crude slows nominal GDP, so tax growth weakens, but it lets the excise cut be reversed.
+- *Backed by:* Tests 01–02
+- *Confidence:* Medium
+- *Pillars:* 6
+- *Status:* Parked
+
+## Test 03: are manufacturing margins low?
+
+**I10. Manufacturing margins aren't depressed, so there is no "recovery" to bank.**
+Listed manufacturers' margin is 14.1%, at its 12-year median of 14.2%. That's despite raw materials taking a 12-year-high share of sales (58.9%). Companies passed the costs on, and staff costs fell as a share of sales.
+- *Backed by:* Test 03, chart 1
+- *Confidence:* High (RBI data, ~1,800 companies, 50 quarters)
+- *Pillars:* 3, 2
+- *Status:* New; awaiting Sai
+
+**I11. Consensus's +80bp FY28 margin gain is a crude call in disguise.**
+It needs Brent at about $76 using the full historical link (−0.3pp of margin per +10% crude). Strip out the business-cycle part and it needs about $51: IT, which buys no oil, shows half the effect.
+- *Backed by:* Test 03, chart 3
+- *Confidence:* Medium. There are only 2 big episodes, and the lag and pass-through could differ this time.
+- *Pillars:* 2, 3, 4
+- *Status:* New; awaiting Sai
+
+**I12. H2 FY27 margins carry a downside risk consensus isn't pricing.**
+The usual pattern says ~−1.5pp for Q3 FY27, against consensus +36bp. FY27 so far is an outlier: crude was up 68% and margins were flat. Either the hit is delayed, or companies passed costs through, in which case they will also give the gains back when crude falls.
+- *Backed by:* Test 03, chart 2
+- *Confidence:* Medium-low, because pass-through may have changed for good
+- *Pillars:* 2, 3
+- *Status:* New; score when Q3 FY27 results come out (RBI, ~Mar 2027)
+
+---
 
 ## Robustness notes
-- Delhi prices are fine for the split between the centre and the oil companies (excise is a flat Rs/litre and the base price is near-uniform). Only VAT, and so the consumer's total and the states' windfall, varies by state. A four-metro check is available if needed.
+- Delhi prices are fine for the split between the centre and the oil companies, because excise is a flat ₹/litre and the base price is near-uniform. Only VAT varies by state, which affects the consumer's total and the states' windfall. A four-metro check is available if needed.

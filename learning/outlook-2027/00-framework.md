@@ -2,6 +2,8 @@
 
 *Started 7 Dec 2026. This is the hub. Each pillar has its own file. The cross-link register and the running thesis below are shared by all pillars and get updated every time we finish one, so nothing is learned in a silo.*
 
+**Short version for anyone who asks:** [00-brief.md](00-brief.md) (one page: what, why, what I think so far).
+
 **The hook (Sai, 7 Dec 2026):** 2027 is the year that decides the India story.
 
 **The team's draft framing (8 Dec 2026):** the cyclical trio (8% GDP, earnings improving for 2–3 quarters, FIIs from heavy sellers to massive buyers) would normally mean a mammoth year, but these could reverse sharply, and beneath the surface structural shifts that will rewrite how India is viewed within a decade start to show in 2027. So the outlook has two axes: **does the cyclical revival hold?** (pillars 1, 2, 5, tested by 3, 4, 7) and **which structural shifts start in 2027?** (to be named).
