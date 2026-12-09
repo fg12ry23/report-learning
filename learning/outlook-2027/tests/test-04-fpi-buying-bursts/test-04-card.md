@@ -11,11 +11,11 @@
 **Follow-up (§11): November was real exchange buying (93% secondary), not an IPO/QIP rush. But on the exchange alone, buying carried on after only 3 of 5 past bursts, so "flows persist" is weaker than it first looked.**
 
 ## What we did, step by step (plain English)
-1. **Data.** We took NSDL's monthly record of foreign (FPI) buying and selling of Indian shares since 2002, the Sensex, the rupee, and an emerging-markets index (the EEM fund). All are free.
+1. **Data.** We took NSDL's monthly record of foreign (FPI) buying and selling of Indian shares since 2002, the Nifty 50 (Sensex as a cross-check), the rupee, and an emerging-markets index (the EEM fund). All are free.
 2. **Dollars.** We converted flows into dollars so 2009 and 2026 can be compared.
 3. **What "unusually big" means.** We compared each month with the usual swing in flows over the 3 years before it. A month counts as a **burst** if it is more than 2× the usual swing **and** the 6 months before were net selling. That is the November 2026 pattern.
 4. **Found the bursts.** Six past bursts qualify: May 2009, Feb 2012, Mar 2016, Mar 2017, Mar 2019 and Aug 2020. November 2026 qualifies too, and is the biggest of all (3.7× the usual swing).
-5. **What happened next.** For each burst we looked at the next 6 and 12 months: foreign flows, the Sensex in dollars, and India minus EM.
+5. **What happened next.** For each burst we looked at the next 6 and 12 months: foreign flows, the Nifty in dollars, and Nifty minus EM.
 6. **Compared with normal.** We set those against an ordinary 12 months (every month from 2009 to 2025), so we know whether a burst means anything special.
 
 ## Charts that justify the claim
@@ -24,7 +24,7 @@
 |---|---|---|
 | [chart1-bursts-since-2005.png](charts/chart1-bursts-since-2005.png) | Every month's buying relative to normal, bursts coloured | Nov 2026 is the biggest buying burst after a selling spell in 20 years. It is unusual, not just big because the market is bigger. |
 | [chart2-flows-after-bursts.png](charts/chart2-flows-after-bursts.png) | Foreign flows in the 12 months after each burst vs an ordinary year | Foreigners stayed net buyers after all 6, but only half the time by more than usual. |
-| [chart3-returns-after-bursts.png](charts/chart3-returns-after-bursts.png) | Sensex in US$ and India minus EM, 12 months after each burst | Returns were a coin toss: from −30% to +48%. India beat EM in 3 of 6, which is no better than a normal year. |
+| [chart3-returns-after-bursts.png](charts/chart3-returns-after-bursts.png) | Nifty in US$ and Nifty minus EM, 12 months after each burst | Returns were a coin toss: Nifty in US$ from −32% to +50%. India beat EM in 3 of 6, which is no better than a normal year. |
 | [chart4-primary-vs-secondary.png](charts/chart4-primary-vs-secondary.png) | Each burst split into exchange buying and new issues | Nov 2026 is 93% exchange buying. Aug 2020 was the IPO/QIP rush (61% primary). |
 | [chart5-flows-after-bursts-secondary.png](charts/chart5-flows-after-bursts-secondary.png) | Next-12-month flows, all vs exchange only | On the exchange, buying continued after 3 of 5 bursts. In 2017 and 2019 only new-issue buying kept the total positive. |
 
@@ -63,29 +63,31 @@ In November 2026 foreigners (FPIs) bought a record ~₹1.56tn of Indian equities
 
 **b) What followed the 6 past bursts:**
 
-| Burst | Flow (US$ bn) | Next 12m flows (US$ bn) | Sensex US$ next 12m | India − EM next 12m |
+| Burst | Flow (US$ bn) | Next 12m flows (US$ bn) | Nifty US$ next 12m | Nifty − EM next 12m |
 |---|---|---|---|---|
-| May 2009 | 4.3 | +18.0 | +18% | +3pp |
-| Feb 2012 | 5.1 | +25.8 | −3% | −1pp |
-| Mar 2016 | 3.2 | +8.6 | +20% | +5pp |
-| Mar 2017 | 4.8 | +4.0 | +11% | −12pp |
-| Mar 2019 | 4.9 | +1.4 | −30% (Covid) | −9pp |
-| Aug 2020 | 6.4 | +25.2 | +48% | +31pp |
+| May 2009 | 4.3 | +18.0 | +16% | +2pp |
+| Feb 2012 | 5.1 | +25.8 | −4% | −1pp |
+| Mar 2016 | 3.2 | +8.6 | +21% | +6pp |
+| Mar 2017 | 4.8 | +4.0 | +10% | −13pp |
+| Mar 2019 | 4.9 | +1.4 | −32% (Covid) | −11pp |
+| Aug 2020 | 6.4 | +25.2 | +50% | +32pp |
+
+*Returns are on the Nifty 50 (Sai, 9 Dec: compare with EM on Nifty, not Sensex). Sensex gives the same picture within 2pp.*
 
 **c) Bursts vs an ordinary 12 months (2009–2025):**
 
 | | After a burst (median) | Hit rate | Ordinary 12 months (median) | Hit rate |
 |---|---|---|---|---|
 | Foreign flows, next 12m | **+$13.3bn** | **6 of 6 positive** | +$8.5bn | 73% |
-| Sensex in US$, next 12m | +14% | 4 of 6 | +6% | 66% |
-| India − EM, next 12m | +1pp | **3 of 6** | +4pp | 58% |
+| Nifty in US$, next 12m | +13% | 4 of 6 | +6% | 65% |
+| Nifty − EM, next 12m | +0pp | **3 of 6** | +4pp | 60% |
 
 The flows persist. The returns are all over the place, and India's edge over EM after a burst is, if anything, *smaller* than usual.
 
 ## 7. Data notes and caveats
 - **Only 6 cases.** This is a base rate, not a law. 2020 alone (post-Covid liquidity) drives the averages, so look at the medians and the hit rates.
 - NSDL "equity" includes primary-market buying (IPOs, QIPs). Part of Nov 2026 may be big issues and index events (the LIC MSCI inclusion). The CDSL split in our active/passive file could check this.
-- Sensex instead of Nifty: the free Nifty history starts only in 2007, and the two move almost identically. **Checked 9 Dec (Sai asked):** with Nifty, the 12-month US$ returns after the 6 bursts are +16, −4, +21, +10, −32 and +50% (Sensex: +18, −3, +20, +11, −30, +48). India − EM is +2, −1, +6, −13, −11 and +32pp. The gaps are within 2pp, and it's still 3 of 6 beating EM. Flows don't depend on the index. Conclusion unchanged. Nifty columns are now in the workbook (Monthly_data T–Y, Bursts K–L, Summary rows 12–13). These are price returns, with no dividends, for both India and the EEM fund.
+- Index: returns vs EM now use the Nifty 50 (Sai, 9 Dec). Sensex is kept in the workbook as a cross-check. **Checked 9 Dec (Sai asked):** with Nifty, the 12-month US$ returns after the 6 bursts are +16, −4, +21, +10, −32 and +50% (Sensex: +18, −3, +20, +11, −30, +48). India − EM is +2, −1, +6, −13, −11 and +32pp. The gaps are within 2pp, and it's still 3 of 6 beating EM. Flows don't depend on the index. Conclusion unchanged. Nifty columns are now in the workbook (Monthly_data T–Y, Bursts K–L, Summary rows 12–13). These are price returns, with no dividends, for both India and the EEM fund.
 - Before Dec 2003 the rupee is FRED's monthly average, not month-end. It doesn't matter: there are no bursts before 2009.
 - The threshold (2×, 6 months) is a choice. At 1.5× two more cases appear (Nov 2017, Aug 2022): flows were positive in 1 of the 2, and the conclusion doesn't change.
 - 2019's −30% is the Covid crash, which has nothing to do with the burst. Without it the return picture is better, but India − EM is still only 3 of 5.

@@ -136,7 +136,7 @@ In half the cases (2016, 2017, 2019) the buying was no bigger than normal.
 - *Status:* New; awaiting Sai
 
 **I15. A burst says nothing about returns.**
-Twelve months on, the Sensex in dollars ranged from −30% to +48%, and India beat EM in only 3 of 6, which is no better than an ordinary year. Whether foreigners are rewarded in 2027 depends on earnings (pillar 2), not on the size of November's buying.
+Twelve months on, the Nifty in dollars ranged from −32% to +50%, and India (Nifty) beat EM in only 3 of 6, which is no better than an ordinary year. Whether foreigners are rewarded in 2027 depends on earnings (pillar 2), not on the size of November's buying.
 - *Backed by:* Test 04, chart 3
 - *Confidence:* Medium (only 6 cases; 2019 was hit by Covid)
 - *Pillars:* 1, 2

@@ -26,7 +26,7 @@ fig.text(0.01,0.01,'Each bar is one month (US$ flows / standard deviation of the
 fig.tight_layout(rect=(0,0.04,1,0.93)); fig.savefig(OUT+'chart1-bursts-since-2005.png',dpi=200); plt.close(fig)
 
 bs=wb['Bursts']; su=wb['Summary']
-B=[[bs.cell(r,j).value for j in range(1,11)] for r in range(8,14)]
+B=[[bs.cell(r,j).value for j in range(1,13)] for r in range(8,14)]
 lab=[b[0][:4] for b in B]
 # chart 2: next-12m flows after each burst vs ordinary year
 fig,ax=plt.subplots(figsize=(9,4.6))
@@ -40,8 +40,8 @@ fig.tight_layout(rect=(0,0.04,1,0.93)); fig.savefig(OUT+'chart2-flows-after-burs
 # chart 3: returns: India US$ and India minus EM, next 12m
 fig,ax=plt.subplots(figsize=(9.5,4.8))
 x=np.arange(6); w=0.36
-r12=[b[7] for b in B]; rel=[b[9] for b in B]
-ax.bar(x-w/2-0.01,r12,w,color=BLUE,label='Sensex in US$, next 12 months')
+r12=[b[10] for b in B]; rel=[b[11] for b in B]   # Nifty in US$ and Nifty minus EM (Sai, 9 Dec: compare EM on Nifty)
+ax.bar(x-w/2-0.01,r12,w,color=BLUE,label='Nifty in US$, next 12 months')
 ax.bar(x+w/2+0.01,rel,w,color=AQUA,label='India minus EM, next 12 months')
 for i in range(6):
     for xx,y in [(x[i]-w/2,r12[i]),(x[i]+w/2,rel[i])]:
@@ -49,8 +49,8 @@ for i in range(6):
 ax.axhline(0,color=TXT2,lw=0.8)
 ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylabel('%, or percentage points'); style(ax); ax.set_ylim(-38,58)
 ax.legend(frameon=False,loc='upper left',fontsize=9,bbox_to_anchor=(0,1.02))
-ax.text(-0.4,-33,f"Ordinary 12 months (median): +{su['F9'].value:.0f}% in US$, India beats EM by {su['F11'].value:+.0f}pp",fontsize=8.5,color=TXT2,ha='left')
+ax.text(-0.4,-33,f"Ordinary 12 months (median): +{su['F12'].value:.0f}% in US$, India beats EM by {su['F13'].value:+.0f}pp",fontsize=8.5,color=TXT2,ha='left')
 fig.suptitle('But returns after a burst were a coin toss: India beat EM in only 3 of 6',x=0.01,ha='left',fontsize=13,color=TXT,fontweight='bold')
-fig.text(0.01,0.01,'Sensex price return in US$; EM = iShares MSCI EM ETF (EEM) price. 2019: 12 months later was the Covid crash. Source: Yahoo Finance; test-04-data.xlsx.',fontsize=7.5,color=TXT2)
+fig.text(0.01,0.01,'Nifty 50 price return in US$; EM = iShares MSCI EM ETF (EEM) price. 2019: 12 months later was the Covid crash. Source: Yahoo Finance; test-04-data.xlsx.',fontsize=7.5,color=TXT2)
 fig.tight_layout(rect=(0,0.04,1,0.93)); fig.savefig(OUT+'chart3-returns-after-bursts.png',dpi=200); plt.close(fig)
 print('ok')
