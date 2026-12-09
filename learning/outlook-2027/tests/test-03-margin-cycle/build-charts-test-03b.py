@@ -21,7 +21,7 @@ ax.set_xticks([i for i,l in enumerate(lab) if l.endswith('Q1')]); ax.set_xtickla
 ax.legend(frameon=False,loc='lower left',fontsize=9)
 ax.annotate('Oct 2026\nonly',(len(rows)-1,rows[-1][1]),xytext=(len(rows)-3.2,-14),fontsize=8.5,color=TXT2,arrowprops=dict(arrowstyle='-',color=GREY))
 title(fig,'Costs are outrunning selling prices again, as in 2021-22. This time margins have held so far',
-      'Quarterly. Orange: input prices (primary articles + fuel, WPI weights) rising faster than factory-gate prices. In 2021-23 that came with margins 2-5pp lower.')
+      'Quarterly. Orange: input prices (primary articles + fuel, official weights of each base) rising faster than factory-gate prices. In 2021-23 that came with margins 2-5pp lower.')
 fig.savefig(OUT+'chart4-price-spread-vs-margin.png',dpi=200); plt.close(fig)
 # chart 5: monthly output vs input inflation since 2019
 sm=wb['Spread_monthly']
@@ -36,6 +36,6 @@ ax.axhline(0,color=TXT2,lw=0.8); style(ax)
 ax.set_xticks([i for i,x in enumerate(m) if x[0].endswith('-01')]); ax.set_xticklabels([x[0][:4] for x in m if x[0].endswith('-01')])
 ax.legend(frameon=False,loc='upper left',fontsize=9)
 title(fig,'Factories are raising prices at ~9-10%, the fastest since 2022, but input costs are rising faster',
-      'Monthly, Jan 2019 to Oct 2026. eSankhyiki (MoSPI) WPI: 2011-12 base to Apr 2026, new 2022-23 base after.')
+      'Monthly, Jan 2019 to Oct 2026. eSankhyiki (MoSPI) WPI: 2011-12 base to Mar 2024, 2022-23 base from Apr 2024, each with its own weights.')
 fig.savefig(OUT+'chart5-output-vs-input-prices.png',dpi=200); plt.close(fig)
 print('charts done')

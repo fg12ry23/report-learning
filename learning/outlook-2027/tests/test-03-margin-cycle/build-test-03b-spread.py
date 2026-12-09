@@ -38,18 +38,19 @@ rbi={r['fq']:r for r in csv.DictReader(open(RAW+'rbi_sectorwise_q.csv')) if r['s
 # ---- Spread_monthly
 sm=wb.create_sheet('Spread_monthly')
 box(sm,['WHAT THIS SHEET DOES (follow-up 3b)','One row per month, Apr 2013 to Oct 2026: wholesale price inflation for what factories sell (manufactured products) and what they buy (primary articles, fuel and power). Blue = typed from the source in column H.',
- 'Input inflation mixes primary articles and fuel using their weights in the WPI basket (orange cells, top right). Spread = output inflation minus input inflation.',
+ 'Input inflation mixes primary articles and fuel using the official basket weights of the base that month comes from (top right). 2011-12 base to Mar 2024; the new 2022-23 base from Apr 2024, its first month with a year-ago figure (its back series starts Apr 2023). Spread = output minus input inflation.',
  'Positive spread: selling prices rising faster than costs, so margins are pushed up. Negative: costs rising faster, margins squeezed. Source: eSankhyiki (MoSPI) WPI indices; growth computed from the index.'],10)
-sm['K1']='Weight: primary articles'; sm['L1']=22.62; sm['K2']='Weight: fuel and power'; sm['L2']=13.15
-for c in ('L1','L2'): sm[c].fill=ASSUME
-sm['K3']='(WPI 2011-12 basket weights; inputs = 63% primary, 37% fuel)'
-explain(sm,6,['Month','Manufactured products, % vs a year ago (output prices)','Primary articles, % vs a year ago','Fuel and power, % vs a year ago','= (B weight x C + fuel weight x D) / total weight: input inflation, %','= B - E: spread, pp','Fiscal quarter this month belongs to','Source','WPI base year'])
+sm['K1']='2011-12 base weight: primary articles'; sm['L1']=22.62; sm['K2']='2011-12 base weight: fuel and power'; sm['L2']=13.15
+sm['K3']='2022-23 base weight: primary articles'; sm['L3']=22.7573; sm['K4']='2022-23 base weight: fuel and power'; sm['L4']=14.11433
+for c in ('L1','L2','L3','L4'): sm[c].font=IN
+sm['K5']='Official basket weights of each base (OEA). Each month uses the weights of its own base (column I).'
+explain(sm,6,['Month','Manufactured products, % vs a year ago (output prices)','Primary articles, % vs a year ago','Fuel and power, % vs a year ago','= (primary weight x C + fuel weight x D) / (sum of the two weights), using the weights of this row\'s base: input inflation, %','= B - E: spread, pp','Fiscal quarter this month belongs to','Source','WPI base year'])
 header(sm,7,['Month','Output prices (mfg), %','Primary articles, %','Fuel & power, %','Input prices, %','Spread, pp','Fiscal quarter','Source','Base'])
 for i,r in enumerate(w):
     rr=8+i; sm.cell(rr,1,r['month'])
     for j,k in ((2,'manufactured_yoy'),(3,'primary_yoy'),(4,'fuel_yoy')):
         if r[k]!='': c=sm.cell(rr,j,float(r[k])); c.font=IN; c.number_format='0.0'
-    sm.cell(rr,5,f'=IF(OR(C{rr}="",D{rr}=""),"",($L$1*C{rr}+$L$2*D{rr})/($L$1+$L$2))').number_format='0.0'
+    sm.cell(rr,5,f'=IF(OR(C{rr}="",D{rr}=""),"",IF(I{rr}="2022-23",($L$3*C{rr}+$L$4*D{rr})/($L$3+$L$4),($L$1*C{rr}+$L$2*D{rr})/($L$1+$L$2)))').number_format='0.0'
     sm.cell(rr,6,f'=IF(E{rr}="","",B{rr}-E{rr})').number_format='0.0'
     sm.cell(rr,7,fq(r['month'])); sm.cell(rr,8,r['source']); sm.cell(rr,9,r['base'])
 ML=8+len(w)-1
@@ -60,7 +61,7 @@ qs=sorted({fq(r['month']) for r in w})
 sq=wb.create_sheet('Spread_quarterly')
 box(sq,['WHAT THIS SHEET DOES','One row per fiscal quarter: the averages of the monthly rows on Spread_monthly, next to the RBI manufacturing margin from the RBI_inputs data (operating profit / sales).',
  'Margin change = margin this quarter minus the same quarter a year earlier, in percentage points (same comparison as the price data, so seasonality cancels).',
- 'Q3 FY27 has October only. From May 2026 the growth rates come from the new 2022-23 base (the old base stops at April 2026).'],10)
+ 'Q3 FY27 has October only. From Apr 2024 the growth rates come from the new 2022-23 base, with its own weights.'],10)
 explain(sq,6,['Fiscal quarter','= average of output inflation in the quarter','= average of input inflation','= B - C: spread, pp','RBI: operating margin of listed manufacturers, % (op. profit / sales)','= E - E four rows up: change vs a year ago, pp','= 1 if spread is -5pp or worse (deep squeeze)','= 1 if spread is +3pp or better (clear tailwind)','= 1 if margin fell vs a year ago'])
 header(sq,7,['Quarter','Output prices, %','Input prices, %','Spread, pp','Mfg margin, %','Margin change vs a year ago, pp','Deep squeeze? (spread <= -5)','Tailwind? (spread >= +3)','Margin fell? (1/0)'])
 rng=lambda col:f'Spread_monthly!${col}$8:${col}${ML}'
@@ -101,7 +102,7 @@ for i,(a,f) in enumerate(lr):
 ss.cell(18,1,'Plain English: in the 2021-23 cost shock, a spread this negative came with margins 2-5pp lower a year on. This time, two quarters in, margins have held (Test 03: companies passed costs on; output prices are rising 9-10%, the fastest since 2022). For FY28 margins to expand, history says the spread has to turn positive, as in FY15-16 and FY21. As of October 2026 it is moving the other way.').alignment=WRAP
 ss.merge_cells('A18:E18'); ss.row_dimensions[18].height=75
 ss.cell(20,1,'WORKED EXAMPLE (September 2026)').font=B
-ss.cell(21,1,'Output prices +9.76%. Inputs: primary +8.67%, fuel +25.85%. Input = (22.62 x 8.67 + 13.15 x 25.85) / 35.77 = 15.0%. Spread = 9.76 - 15.0 = -5.2pp: costs are rising faster than selling prices.').alignment=WRAP
+ss.cell(21,1,'Output prices +9.76% (2022-23 base). Inputs: primary +8.67%, fuel +25.85%. Input = (22.7573 x 8.67 + 14.11433 x 25.85) / 36.87 = 15.2%. Spread = 9.76 - 15.2 = -5.4pp: costs are rising faster than selling prices.').alignment=WRAP
 ss.merge_cells('A21:E21'); ss.row_dimensions[21].height=35
 widths(ss,[48,12,12,16,22])
 
@@ -109,5 +110,5 @@ widths(ss,[48,12,12,16,22])
 rd=wb['README']; r=rd.max_row+2
 rd.cell(r,1,'FOLLOW-UP 3b (9 Dec 2026): sheets Spread_monthly, Spread_quarterly, Spread_summary compare what factories charge (WPI manufactured products) with what they pay (WPI primary articles and fuel), next to the RBI margin. Descriptive only.').alignment=WRAP
 so=wb['Sources']; r=so.max_row+2
-so.cell(r,1,'WPI by group (3b)'); so.cell(r,2,'eSankhyiki (MoSPI) WPI API (api.mospi.gov.in/api/wpi/getWpiRecords), major-group indices. Base 2011-12: Apr 2012 to Apr 2026 (where that series ends). Base 2022-23: Apr 2023 to Oct 2026, used for growth rates from May 2026. Growth = index / same month a year earlier - 1. Pulled 9 Dec 2026; raw file raw/wpi_groups_monthly_index_esankhyiki.csv.')
+so.cell(r,1,'WPI by group (3b)'); so.cell(r,2,'eSankhyiki (MoSPI) WPI API (api.mospi.gov.in/api/wpi/getWpiRecords), major-group indices. Base 2011-12: Apr 2012 to Apr 2026 (where that series ends). Base 2022-23: Apr 2023 (start of its back series) to Oct 2026, used for growth rates from Apr 2024. Weights: 2011-12 base 22.62 primary / 13.15 fuel; 2022-23 base 22.7573 / 14.11433 (OEA press release, Jun 2026, Annex I); both confirmed by refitting the headline index from its groups. Growth = index / same month a year earlier - 1. Pulled 9 Dec 2026; raw file raw/wpi_groups_monthly_index_esankhyiki.csv.')
 wb.save(OUT); print('saved')

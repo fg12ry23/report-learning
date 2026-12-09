@@ -109,7 +109,7 @@ Listed manufacturers' margin is 14.1%, at its 12-year median of 14.2%. That's de
 - *Status:* Sai reviewed (9 Dec). Keep, with chart 1 (margin level vs history).
 
 **I21. Costs are outrunning factory-gate prices again, so consensus's +80bp FY28 margin gain is not showing in prices.**
-WPI manufactured products +9.5% (Oct 2026, fastest since 2022) vs inputs (primary + fuel) ~+18%: spread −8.0pp in Q1 FY27, −4.7pp in Q2 and −8.4pp in October, the most negative since 2022 (eSankhyiki WPI). Past margin gains (FY16–17, FY21) came after a clearly positive spread. Margins have held so far because companies pass costs on, which also flatters sales growth with price.
+WPI manufactured products +9.5% (Oct 2026, fastest since 2022) vs inputs (primary + fuel) ~+18%: spread −6.5pp in Q1 FY27, −5.0pp in Q2 and −8.7pp in October, the most negative since 2022 (eSankhyiki WPI, each base with its own weights). Past margin gains (FY16–17, FY21) came after a clearly positive spread. Margins have held so far because companies pass costs on, which also flatters sales growth with price.
 - *Backed by:* Test 03 follow-up (3b), charts 4–5
 - *Confidence:* Medium (official eSankhyiki series; margins moved much less than the spread in FY26–27, so the size of any squeeze is unknown)
 - *Pillars:* 3, 2, 4
