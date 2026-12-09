@@ -82,7 +82,7 @@ The flows persist. The returns are all over the place, and India's edge over EM 
 ## 7. Data notes and caveats
 - **Only 6 cases.** This is a base rate, not a law. 2020 alone (post-Covid liquidity) drives the averages, so look at the medians and the hit rates.
 - NSDL "equity" includes primary-market buying (IPOs, QIPs). Part of Nov 2026 may be big issues and index events (the LIC MSCI inclusion). The CDSL split in our active/passive file could check this.
-- Sensex instead of Nifty: the free Nifty history starts only in 2007, and the two move almost identically. These are price returns, with no dividends, for both India and the EEM fund.
+- Sensex instead of Nifty: the free Nifty history starts only in 2007, and the two move almost identically. **Checked 9 Dec (Sai asked):** with Nifty, the 12-month US$ returns after the 6 bursts are +16, −4, +21, +10, −32 and +50% (Sensex: +18, −3, +20, +11, −30, +48). India − EM is +2, −1, +6, −13, −11 and +32pp. The gaps are within 2pp, and it's still 3 of 6 beating EM. Flows don't depend on the index. Conclusion unchanged. These are price returns, with no dividends, for both India and the EEM fund.
 - Before Dec 2003 the rupee is FRED's monthly average, not month-end. It doesn't matter: there are no bursts before 2009.
 - The threshold (2×, 6 months) is a choice. At 1.5× two more cases appear (Nov 2017, Aug 2022): flows were positive in 1 of the 2, and the conclusion doesn't change.
 - 2019's −30% is the Covid crash, which has nothing to do with the burst. Without it the return picture is better, but India − EM is still only 3 of 5.
