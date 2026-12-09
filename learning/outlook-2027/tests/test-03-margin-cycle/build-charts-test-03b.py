@@ -36,6 +36,6 @@ ax.axhline(0,color=TXT2,lw=0.8); style(ax)
 ax.set_xticks([i for i,x in enumerate(m) if x[0].endswith('-01')]); ax.set_xticklabels([x[0][:4] for x in m if x[0].endswith('-01')])
 ax.legend(frameon=False,loc='upper left',fontsize=9)
 title(fig,'Factories are raising prices at ~9-10%, the fastest since 2022, but input costs are rising faster',
-      'Monthly, Jan 2019 to Oct 2026. New 2022-23 WPI base from Dec 2025. Gaps: Apr 2025, Jul 2026 inputs.')
+      'Monthly, Jan 2019 to Oct 2026. eSankhyiki (MoSPI) WPI: 2011-12 base to Apr 2026, new 2022-23 base after.')
 fig.savefig(OUT+'chart5-output-vs-input-prices.png',dpi=200); plt.close(fig)
 print('charts done')

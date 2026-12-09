@@ -37,9 +37,9 @@ rbi={r['fq']:r for r in csv.DictReader(open(RAW+'rbi_sectorwise_q.csv')) if r['s
 
 # ---- Spread_monthly
 sm=wb.create_sheet('Spread_monthly')
-box(sm,['WHAT THIS SHEET DOES (follow-up 3b)','One row per month, Apr 2012 to Oct 2026: wholesale price inflation for what factories sell (manufactured products) and what they buy (primary articles, fuel and power). Blue = typed from the source in column H.',
+box(sm,['WHAT THIS SHEET DOES (follow-up 3b)','One row per month, Apr 2013 to Oct 2026: wholesale price inflation for what factories sell (manufactured products) and what they buy (primary articles, fuel and power). Blue = typed from the source in column H.',
  'Input inflation mixes primary articles and fuel using their weights in the WPI basket (orange cells, top right). Spread = output inflation minus input inflation.',
- 'Positive spread: selling prices rising faster than costs, so margins are pushed up. Negative: costs rising faster, margins squeezed. Apr 2025 is missing (release not reachable).'],10)
+ 'Positive spread: selling prices rising faster than costs, so margins are pushed up. Negative: costs rising faster, margins squeezed. Source: eSankhyiki (MoSPI) WPI indices; growth computed from the index.'],10)
 sm['K1']='Weight: primary articles'; sm['L1']=22.62; sm['K2']='Weight: fuel and power'; sm['L2']=13.15
 for c in ('L1','L2'): sm[c].fill=ASSUME
 sm['K3']='(WPI 2011-12 basket weights; inputs = 63% primary, 37% fuel)'
@@ -60,7 +60,7 @@ qs=sorted({fq(r['month']) for r in w})
 sq=wb.create_sheet('Spread_quarterly')
 box(sq,['WHAT THIS SHEET DOES','One row per fiscal quarter: the averages of the monthly rows on Spread_monthly, next to the RBI manufacturing margin from the RBI_inputs data (operating profit / sales).',
  'Margin change = margin this quarter minus the same quarter a year earlier, in percentage points (same comparison as the price data, so seasonality cancels).',
- 'Q3 FY27 has October only. Q2 FY27 inputs rest on Aug-Sep for fuel and Sep for primary articles (July group data not found).'],10)
+ 'Q3 FY27 has October only. From May 2026 the growth rates come from the new 2022-23 base (the old base stops at April 2026).'],10)
 explain(sq,6,['Fiscal quarter','= average of output inflation in the quarter','= average of input inflation','= B - C: spread, pp','RBI: operating margin of listed manufacturers, % (op. profit / sales)','= E - E four rows up: change vs a year ago, pp','= 1 if spread is -5pp or worse (deep squeeze)','= 1 if spread is +3pp or better (clear tailwind)','= 1 if margin fell vs a year ago'])
 header(sq,7,['Quarter','Output prices, %','Input prices, %','Spread, pp','Mfg margin, %','Margin change vs a year ago, pp','Deep squeeze? (spread <= -5)','Tailwind? (spread >= +3)','Margin fell? (1/0)'])
 rng=lambda col:f'Spread_monthly!${col}$8:${col}${ML}'
@@ -109,5 +109,5 @@ widths(ss,[48,12,12,16,22])
 rd=wb['README']; r=rd.max_row+2
 rd.cell(r,1,'FOLLOW-UP 3b (9 Dec 2026): sheets Spread_monthly, Spread_quarterly, Spread_summary compare what factories charge (WPI manufactured products) with what they pay (WPI primary articles and fuel), next to the RBI margin. Descriptive only.').alignment=WRAP
 so=wb['Sources']; r=so.max_row+2
-so.cell(r,1,'WPI by group (3b)'); so.cell(r,2,'Apr 2012-Mar 2017: OEA press release 12 May 2017, Statement II. Apr 2017-Mar 2019: OEA monthly release summaries. Apr 2019-Jul 2024: computed from RBI Handbook Table 164 indices. Aug 2024-Nov 2025: OEA/PIB releases (old 2011-12 base); Jan-Mar 2025 from ICRA. Dec 2025-Oct 2026: new 2022-23 base releases (OEA Jun/Jul 2026) and news reports for Jul-Oct 2026 (ThePrint, Moneylife). Apr 2025 missing.')
+so.cell(r,1,'WPI by group (3b)'); so.cell(r,2,'eSankhyiki (MoSPI) WPI API (api.mospi.gov.in/api/wpi/getWpiRecords), major-group indices. Base 2011-12: Apr 2012 to Apr 2026 (where that series ends). Base 2022-23: Apr 2023 to Oct 2026, used for growth rates from May 2026. Growth = index / same month a year earlier - 1. Pulled 9 Dec 2026; raw file raw/wpi_groups_monthly_index_esankhyiki.csv.')
 wb.save(OUT); print('saved')
