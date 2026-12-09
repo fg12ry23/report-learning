@@ -2,6 +2,40 @@
 
 *Run 9 Dec 2026. Pillar 4 (crude) → 6 (fiscal), 5 (inflation/RBI), 2 (earnings). Tests cross-link X9. Workbook: [test-01-data.xlsx](test-01-data.xlsx) (blue = typed from source, black = formula). Build script: [build-test-01.py](build-test-01.py).*
 
+## In plain English: what we did, step by step
+
+**The idea.** Every litre of petrol or diesel you buy in Delhi is made of four slices: (1) the cost of the fuel itself, (2) what the oil company keeps, (3) central excise, (4) Delhi's VAT. When the cost of the fuel jumps, someone has to pay. Either the pump price goes up (consumers), the government cuts its tax (the budget), or the oil company eats it (the oil companies). We measured how big each slice was.
+
+**The data (all free, all public):**
+- *What the fuel costs:* the international price of petrol and diesel in dollars per barrel, every month (PPAC, the oil ministry's data cell).
+- *The exchange rate:* rupees per dollar, every month (FRED, the US Fed's database).
+- *The pump price in Delhi:* every day (PPAC).
+- *The excise tax per litre,* and the date it changed (PPAC, plus news reports of the 27 March cut).
+- *How much fuel India sells,* to turn per-litre numbers into rupees a year (PPAC).
+
+**The steps:**
+1. **Put everything in rupees per litre.** Dollar price × exchange rate ÷ 159 (litres in a barrel).
+2. **Work out what the oil company gets per litre.** Start with the pump price, remove Delhi's VAT, then remove central excise. What's left goes to the oil company (and the petrol pump dealer).
+3. **Pick a "before" point.** Jan–Feb 2026, before the war.
+4. **For each month after, compare with "before":**
+   - How much did the fuel cost go up? (the total bill)
+   - How much did the pump price go up, after VAT? (consumers' share)
+   - How much did excise fall? (the government's share, a flat Rs10)
+   - Whatever is left over was absorbed by the oil companies.
+5. **Run it backwards.** Suppose crude falls to $95, $86, $77, $70, $65 or $60. At today's pump price and today's excise, how much money per litre would be freed up? Multiply by litres sold in a year to get rupees a year. Then ask: is that enough to put the Rs10 excise back? Is anything left over to cut pump prices?
+
+**The conclusion it supports:** consumers paid the least for the shock and will get the least when crude falls. At the $77 crude that 2027 forecasts point to, the money freed up (~Rs1.6tn a year) goes first to the budget (taking back the excise cut) or to the oil companies (recovering losses). Pump prices only come down if crude falls below ~$64.
+
+## The charts (in [charts/](charts/))
+
+| Chart | What it shows | The one-line message |
+|---|---|---|
+| [chart1-cost-vs-realisation.png](charts/chart1-cost-vs-realisation.png) | Two lines per fuel: what the fuel costs vs what the oil company gets, monthly. The shaded gap is the loss. | "Fuel cost jumped; the pump price barely moved, so the oil companies took the hit." |
+| [chart2-who-paid.png](charts/chart2-who-paid.png) | One bar per fuel and period, split into consumers / central govt / oil companies. | "Consumers paid ~10–20%, the budget ~25–35%, oil companies the rest." |
+| [chart3-if-crude-falls.png](charts/chart3-if-crude-falls.png) | Money freed up per year at different crude prices, with a line for what restoring the excise needs. | "At $77, the gain isn't even enough to restore the excise, so there's nothing left for consumers." |
+
+*If only one chart goes in the outlook, use chart 3. It's the forward-looking one, and it changes how readers think about "crude falls = good for India".*
+
 ---
 
 ## 1. Question
