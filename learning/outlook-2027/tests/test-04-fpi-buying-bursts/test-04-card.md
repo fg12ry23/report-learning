@@ -2,12 +2,13 @@
 
 *Card written 9 Dec 2026 before any data was pulled (sections 1–5); run on 9 Dec (sections 6–9). Pillar 1 (India vs EM flows) → the hook. Menu item 1a.*
 
-**Files:** [test-04-data.xlsx](test-04-data.xlsx) (explained workbook) · [build-test-04.py](build-test-04.py) · [build-charts-test-04.py](build-charts-test-04.py) · [raw/](raw/) · [charts/](charts/)
+**Files:** [test-04-data.xlsx](test-04-data.xlsx) (explained workbook; split in sheets *Split_data*, *Split_bursts*) · [build-test-04.py](build-test-04.py) · [build-test-04b-split.py](build-test-04b-split.py) · [build-charts-test-04.py](build-charts-test-04.py) · [raw/](raw/) · [charts/](charts/)
 
 ---
 
 ## Takeaway (one line)
 **Past bursts like November's were followed by more foreign buying, but not by better returns. "Foreigners are back" says something about flows in 2027, and almost nothing about whether India beats EM.**
+**Follow-up (§11): November was real exchange buying (93% secondary), not an IPO/QIP rush. But on the exchange alone, buying carried on after only 3 of 5 past bursts, so "flows persist" is weaker than it first looked.**
 
 ## What we did, step by step (plain English)
 1. **Data.** We took NSDL's monthly record of foreign (FPI) buying and selling of Indian shares since 2002, the Sensex, the rupee, and an emerging-markets index (the EEM fund). All are free.
@@ -24,6 +25,8 @@
 | [chart1-bursts-since-2005.png](charts/chart1-bursts-since-2005.png) | Every month's buying relative to normal, bursts coloured | Nov 2026 is the biggest buying burst after a selling spell in 20 years. It is unusual, not just big because the market is bigger. |
 | [chart2-flows-after-bursts.png](charts/chart2-flows-after-bursts.png) | Foreign flows in the 12 months after each burst vs an ordinary year | Foreigners stayed net buyers after all 6, but only half the time by more than usual. |
 | [chart3-returns-after-bursts.png](charts/chart3-returns-after-bursts.png) | Sensex in US$ and India minus EM, 12 months after each burst | Returns were a coin toss: from −30% to +48%. India beat EM in 3 of 6, which is no better than a normal year. |
+| [chart4-primary-vs-secondary.png](charts/chart4-primary-vs-secondary.png) | Each burst split into exchange buying and new issues | Nov 2026 is 93% exchange buying. Aug 2020 was the IPO/QIP rush (61% primary). |
+| [chart5-flows-after-bursts-secondary.png](charts/chart5-flows-after-bursts-secondary.png) | Next-12-month flows, all vs exchange only | On the exchange, buying continued after 3 of 5 bursts. In 2017 and 2019 only new-issue buying kept the total positive. |
 
 ---
 
@@ -93,9 +96,81 @@ The flows persist. The returns are all over the place, and India's edge over EM 
 - **For the hook:** "the year that decides the India story" can't be answered from flows alone. The burst tells us foreigners are willing. Earnings will decide whether they're rewarded.
 
 ## 9. Open questions / next
-- Was Nov 2026 secondary-market buying or primary and index-driven? Check the CDSL fortnightly split (1–15 Dec page).
+- ~~Was Nov 2026 secondary-market buying or primary?~~ Answered in §11: secondary. Whether it was index-driven (LIC MSCI inclusion, passive money) is still open: the CDSL 1–15 Dec page and the active/passive file can check it.
 - What did the "good" bursts (2009, 2016, 2020) have that the bad ones (2017, 2019) didn't? A first guess is an earnings upgrade cycle and a weak dollar. That is pillar 2's job.
 - Track Dec 2026–Feb 2027 flows against the base rate. So far, +$1.7bn to 8 Dec.
 
 ## 10. Sai's reaction
 *(to fill in)*
+
+---
+
+## 11. Follow-up (9 Dec, Sai asked): was the burst real secondary buying, or an IPO/QIP rush?
+
+*Written before the data was pulled. An extension of Test 04, not a new test: same bursts, one more question.*
+
+**Question.** How much of each burst (Nov 2026 and the 6 past ones) was foreigners buying listed shares on the exchange (secondary), and how much was new paper from IPOs, QIPs, block allotments and similar (primary)? If we strip out the primary part, is each month still a burst, and does the "what came next" picture change?
+
+**Claim being tested.** "November was a broad return of foreign buyers." It would be wrong if most of the money went into a few large issues: then it is supply being absorbed, not demand for the market.
+
+**Data.** NSDL FPI Monitor > Archive (daily trends). For every trading day NSDL splits equity flows into *Stock Exchange* (secondary) and *Primary market & others* (IPOs, QIPs, preferential allotments, and other off-market deals). We sum the days in each month. Pulled for Jun 2009 to 8 Dec 2026.
+
+**Why this data.** It is the same NSDL source as the rest of Test 04, so the two parts add up exactly to the monthly total we already use. It is the only free official split.
+
+**Limits known in advance.** (1) Before late 2009 NSDL does not show the split, so May 2009 may have to be left out. (2) "Primary & others" is wider than IPOs: it can include buybacks/open offers and some off-market transfers. (3) A big secondary block deal (a promoter selling to foreigners on the exchange) counts as secondary even though it is new supply to the market.
+
+**Method.**
+1. Add the daily *Stock Exchange* and *Primary* rows for each month (Rs crore and US$ m, as NSDL gives them).
+2. Check the two add up to the monthly total in Test 04.
+3. For each burst: primary share of the month's buying, and the secondary-only flow as a multiple of the same "usual swing" used before. Still a burst if it is above 2×.
+4. Compare with a normal month: what share of buying is usually primary?
+
+### Results (run 9 Dec)
+
+**Data check.** NSDL's daily archive shows the split from **Dec 2009**, so May 2009 is left out. For every month from Dec 2009 to Nov 2026 the two parts add up to the monthly total used in Test 04 (within Rs 5 crore of rounding).
+
+**a) Nov 2026 was exchange buying.**
+
+| | Rs crore | US$ bn | Share |
+|---|---|---|---|
+| Secondary (stock exchange) | 146,063 | 15.7 | 93% |
+| Primary & others | 10,427 | 1.1 | 7% |
+| Total | 156,489 | 16.8 | |
+
+The primary share (7%) is *below* a normal buying month (median 16%). On exchange buying alone, November is still **3.5× the usual swing**, still the biggest burst. And the selling before it was worse than the total showed: **−$16.8bn on the exchange in May–Oct**, partly hidden by $5.9bn of primary buying in those months.
+
+**b) Past bursts, split:**
+
+| Burst | Total, US$ bn | Primary share | Exchange only vs usual swing | Still a burst? | Next 12m total, US$ bn | Next 12m exchange only, US$ bn |
+|---|---|---|---|---|---|---|
+| May 2009 | 4.3 | n/a (no split) | n/a | n/a | +18.0 | n/a |
+| Feb 2012 | 5.1 | 2% | 2.4× | Yes | +25.8 | **+21.9** |
+| Mar 2016 | 3.2 | 2% | 1.97× | Borderline | +8.6 | **+6.8** |
+| Mar 2017 | 4.8 | 5% | 3.0× | Yes | +4.0 | **−3.6** |
+| Mar 2019 | 4.9 | −18% | 3.3× | Yes | +1.4 | **−5.6** |
+| Aug 2020 | 6.4 | **61%** | **1.0×** | **No** | +25.2 | **+18.7** |
+| **Nov 2026** | **16.8** | **7%** | **3.5×** | **Yes** | not yet | not yet |
+
+- **Aug 2020 was the IPO/QIP rush.** 61% primary, mostly the large bank QIPs of that month (e.g. ICICI Bank, Axis Bank). On the exchange it was an ordinary month.
+- **2012, 2016, 2017, 2019 were real exchange buying**, like November.
+- Testing exchange buying against its own usual swing (not the total's) gives the same answer: only 2017, 2019 and Nov 2026 pass at 2×; 2016 is at 1.99×.
+
+**c) Does "flows persist" survive?** Only partly.
+
+| Next 12 months | After past bursts (5 with a split) | Ordinary 12 months (Dec 2009–Nov 2025) |
+|---|---|---|
+| Exchange-only flows, median | +$6.8bn | +$3.9bn |
+| Exchange-only flows, positive | **3 of 5** | 62% |
+| Total flows, positive (Test 04 view) | 5 of 5 | |
+
+After 2017 and 2019, foreigners were **net sellers on the exchange** over the next year. Only new-issue buying kept the total positive. So "6 of 6 stayed buyers" partly reflects foreigners taking up new paper, not buying more of the market.
+
+**Data notes.**
+- "Primary & others" is wider than IPOs and QIPs: it includes preferential allotments, open offers/buybacks (2019's negative primary) and some off-market transfers.
+- A block deal on the exchange (a promoter or PE selling to foreigners) counts as secondary, even though it is new supply. Part of November's exchange buying may be blocks. NSDL doesn't show this; the exchange bulk/block deal files would.
+- Since 2021 primary buying has been positive every year while exchange flows were mostly negative. Foreigners have been buying new paper and selling old: worth remembering when reading any headline FPI number.
+
+**What it changes.**
+- **Sai's question:** the November burst is genuine. It is not an IPO/QIP rush.
+- **I14 is weakened:** on the exchange, buying carried on after 3 of 5 bursts, not 6 of 6. The flow call for 2027 moves from "it continues" to "more likely than not, but not a given".
+- **I15 is unchanged:** returns still depend on earnings. If anything, the two bad-return cases (2017, 2019) are exactly the two where exchange buying reversed, so flows and returns move together. The burst alone doesn't tell you which you'll get.

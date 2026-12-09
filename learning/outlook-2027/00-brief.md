@@ -1,11 +1,11 @@
 # Jan 2027 India outlook: what I'm doing and why
 
-*A one-page brief to use when someone asks. Updated 9 Dec 2026, after Test 04. Detail lives in the [framework](00-framework.md), the [tests](tests/README.md) and the [insights log](tests/insights-log.md).*
+*A one-page brief to use when someone asks. Updated 9 Dec 2026, after Test 04 and its primary/secondary follow-up. Detail lives in the [framework](00-framework.md), the [tests](tests/README.md) and the [insights log](tests/insights-log.md).*
 
 ---
 
 ## 1. The 30-second version
-> "I'm framing 2027 as **the year that decides the India story**. On the surface the cycle looks great: strong growth, earnings turning up, foreign money coming back. My job is to work out whether that holds or reverses. So far, almost every road leads back to **crude**: it decides inflation and rates, margins, the rupee, flows and the budget. I'm testing the claims everyone repeats, one at a time, with public data. So far: cheaper crude helps the budget before it helps consumers, and company margins never really fell, so there isn't much 'margin recovery' left to bank. History says November's burst of foreign buying will likely carry on, but that tells you nothing about whether India beats other markets. Earnings decide that, so that's where I'm going next."
+> "I'm framing 2027 as **the year that decides the India story**. On the surface the cycle looks great: strong growth, earnings turning up, foreign money coming back. My job is to work out whether that holds or reverses. So far, almost every road leads back to **crude**: it decides inflation and rates, margins, the rupee, flows and the budget. I'm testing the claims everyone repeats, one at a time, with public data. So far: cheaper crude helps the budget before it helps consumers, and company margins never really fell, so there isn't much 'margin recovery' left to bank. November's burst of foreign buying was real buying on the exchange, not an IPO rush, and history says it more likely than not carries on, but that tells you nothing about whether India beats other markets. Earnings decide that, so that's where I'm going next."
 
 ## 2. What I'm trying to answer
 **The big question:** does India re-assert itself as a core holding in 2027, or get re-rated down to an ordinary emerging market?
@@ -24,7 +24,7 @@ I split it into two questions:
 
 | # | Pillar | The question | Where I am |
 |---|---|---|---|
-| 1 | India vs EM flows | Will foreign money come back, and stay? | Framework done; Test 04 done |
+| 1 | India vs EM flows | Will foreign money come back, and stay? | Framework done; Test 04 done (+ primary/secondary split) |
 | 2 | Earnings and consensus | Is FY28 consensus too high or too low? | Baseline only |
 | 3 | Topline vs margin | Is growth coming from demand or from margins? | One finding kept (margin level, Test 03) |
 | 4 | Crude and geopolitics | Which shocks hit India harder than other EMs? | Tested (Test 01) |
@@ -41,7 +41,7 @@ I split it into two questions:
 1. **Crude is the master variable for 2027.** Lower crude helps through every channel. Higher crude breaks every channel.
 2. **But cheaper crude helps the government first, not consumers.** The fuel tax cut gets reversed before pump prices fall, so don't count on fuel to bring inflation down. *(Test 01)*
 3. **Company margins never really fell.** Manufacturing margins sit at their 12-year median, even though raw materials take their biggest share of sales in 12 years: companies passed the costs on. So a big margin "recovery" is a weak pillar for FY28 earnings growth. *(Test 03)*
-4. **Foreign buying should continue, but it won't decide returns.** After every past burst like November's, foreigners kept buying for a year. Yet India beat other EMs only half the time. What decides it is relative earnings, and the Q2 beat was mostly oil and gas. *(Test 04)*
+4. **November's foreign buying was genuine, but it won't decide returns.** 93% of it was bought on the exchange, not through IPOs or QIPs. After past bursts, exchange buying carried on in 3 of 5 cases (total flows stayed positive in all, but partly because foreigners took up new issues). India beat other EMs only half the time. What decides it is relative earnings, and the Q2 beat was mostly oil and gas. *(Test 04 + follow-up)*
 
 ## 6. What I'm still working out
 - Whether FY28 earnings consensus is too high, and by how much, if crude stays around $85–95. *(Pillar 2)*

@@ -125,12 +125,13 @@ $16.8bn, 3.7× the usual monthly swing, after $10.9bn of net selling over May–
 - *Backed by:* Test 04, chart 1
 - *Confidence:* High
 - *Pillars:* 1
-- *Status:* New; awaiting Sai
+- *Status:* New; awaiting Sai. **Confirmed by the split (9 Dec):** 93% was exchange buying; on that alone it is still 3.5×, still the record.
 
 **I14. After past bursts, foreigners stayed net buyers for the next year: 6 of 6 times, median $13bn against $8.5bn in an ordinary year.**
 In half the cases (2016, 2017, 2019) the buying was no bigger than normal.
-- *Backed by:* Test 04, chart 2
-- *Confidence:* Medium (only 6 cases)
+**Weakened by the split (9 Dec):** on the exchange alone, buying continued after only 3 of 5 bursts (median +$6.8bn vs +$3.9bn normally). After 2017 and 2019 foreigners were net sellers on the exchange; new-issue buying kept the total positive. See I16.
+- *Backed by:* Test 04, chart 2; follow-up chart 5
+- *Confidence:* Low-medium (5 cases, split 3–2)
 - *Pillars:* 1, 7
 - *Status:* New; awaiting Sai
 
@@ -139,6 +140,20 @@ Twelve months on, the Sensex in dollars ranged from −30% to +48%, and India be
 - *Backed by:* Test 04, chart 3
 - *Confidence:* Medium (only 6 cases; 2019 was hit by Covid)
 - *Pillars:* 1, 2
+- *Status:* New; awaiting Sai
+
+**I16. November's burst was real exchange buying, not an IPO/QIP rush. Aug 2020 was the rush.**
+Nov 2026: 93% secondary ($15.7bn), primary 7%, below the 16% of a normal buying month. Aug 2020: 61% primary (bank QIPs), and on the exchange alone not a burst. 2012, 2016, 2017 and 2019 were also mostly exchange buying.
+- *Backed by:* Test 04 follow-up (§11), chart 4; NSDL daily archive split
+- *Confidence:* High (official split; adds up exactly to the monthly totals)
+- *Pillars:* 1
+- *Status:* New; awaiting Sai
+
+**I17. Headline FPI numbers have hidden a split since 2021: foreigners buy new paper and sell old.**
+Primary buying has been positive every year since 2021, while exchange flows were negative in 2021, 2022, 2024, 2025 and 2026. May–Oct 2026 exchange selling was −$16.8bn, against −$10.9bn on the headline number.
+- *Backed by:* Test 04 follow-up, Split_data sheet
+- *Confidence:* High (descriptive)
+- *Pillars:* 1 (and the supply side of the market: issuance absorbs foreign money)
 - *Status:* New; awaiting Sai
 
 ---
