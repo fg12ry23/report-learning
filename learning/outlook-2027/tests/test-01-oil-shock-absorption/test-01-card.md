@@ -38,6 +38,11 @@
 
 ---
 
+## Takeaway for chart 3 (draft wording, 9 Dec)
+**Headline:** "Cheaper crude in 2027 is a gift to the budget, not to the consumer."
+**Caption:** At the ~$77 crude that 2027 forecasts imply, falling oil frees up ~Rs1.6tn a year. That's just short of what the centre gave up by cutting excise in March 2026 (~Rs1.8tn). So the first use of cheaper oil is rebuilding the government's tax take and the oil companies' margins, not lower pump prices, which only fall if crude drops below ~$64.
+**So what:** (1) Fiscal: the FY28 budget gets up to ~0.4% of GDP of room from excise, which can fund the pay commission or capex. (2) Inflation and rates: no direct fuel disinflation, so don't count on crude to let the RBI cut. (3) Earnings: any gain shows up in oil marketing companies, not consumer demand.
+
 ## 1. Question
 When crude jumped in 2026, who paid for it: consumers at the pump, the central government (through an excise cut), or the oil marketing companies (IOC, BPCL, HPCL)? And if crude falls to the 2027 forecasts (~$77), who gets the benefit?
 
