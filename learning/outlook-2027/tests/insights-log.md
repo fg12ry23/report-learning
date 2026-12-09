@@ -25,6 +25,7 @@
 | I15 | But a burst says nothing about returns: India beat EM in only 3 of 6 | 04 | Medium (6 cases) | New |
 | I16 | November's burst was real exchange buying, not an IPO/QIP rush | 04 | High | New |
 | I17 | Since 2021 foreigners buy new paper and sell old | 04 | High | New |
+| I21 | Costs are outrunning factory prices again (spread −6 to −8pp); +80bp FY28 isn't showing in prices | 03 (3b) | Medium | New |
 | I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
 | I19 | Over 26 years Nifty EPS grew no faster than nominal GDP | 05 | High | New |
 | I20 | Profits are a record ~5% of GDP; FY28 consensus needs ~5.6% | 05 | Medium-high | New |
@@ -106,6 +107,13 @@ Listed manufacturers' margin is 14.1%, at its 12-year median of 14.2%. That's de
 - *Confidence:* High (RBI data, ~1,800 companies, 50 quarters)
 - *Pillars:* 3, 2
 - *Status:* Sai reviewed (9 Dec). Keep, with chart 1 (margin level vs history).
+
+**I21. Costs are outrunning factory-gate prices again, so consensus's +80bp FY28 margin gain is not showing in prices.**
+WPI manufactured products +9.5% (Oct 2026, fastest since 2022) vs inputs (primary + fuel) ~+18%: spread −6.2pp in Q2 FY27, −8.4pp in October, the most negative since 2022. Past margin gains (FY16–17, FY21) came after a clearly positive spread. Margins have held so far because companies pass costs on, which also flatters sales growth with price.
+- *Backed by:* Test 03 follow-up (3b), charts 4–5
+- *Confidence:* Medium (mixed WPI sources; margins moved much less than the spread in FY26–27, so the size of any squeeze is unknown)
+- *Pillars:* 3, 2, 4
+- *Status:* New; awaiting Sai
 
 *Dropped 9 Dec: Sai judged the crude-to-margin predictions not sound (the line is loose, and 2026 already broke it). Kept here for the record only.*
 

@@ -284,3 +284,10 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Sai's reaction:** *(pending)*
 **Follow-up (9 Dec), Sai:** "Can the same be done for Sensex, because of the standalone to consol change, or is it ok?" It's ok for the base rate (2021 is already excluded; years on each side of it compare like with like) and for the profit share (NSE totals, not P/E). It does inflate the 2019–25 EPS growth (17.8% a year). On a clean consolidated basis, 2021–25 EPS grew 12.4% a year vs GDP 10.9%. Sensex wouldn't fix it: BSE's P/E has its own basis question and the 30 stocks largely overlap the Nifty.
 **Lesson 49 (provisional):** When a series changes definition, check which comparisons cross the break. Year-on-year changes on either side are fine; only the ones that straddle it need fixing.
+
+## 9 Dec 2026: Test 03 follow-up, output vs input prices (3b)
+**Sai's ask:** "3b, can you add in the relevant test folder?" Added as §11 of the Test 03 card, with three new sheets in its workbook.
+**Data:** WPI manufactured products vs primary articles + fuel (WPI weights), monthly Apr 2012 to Oct 2026, from OEA releases, the RBI Handbook and news reports for the latest months; RBI manufacturing margin for comparison.
+**Result:** the spread is −6.2pp (Q2 FY27) and −8.4pp (Oct), the most negative since 2022. Factory prices are up ~9.5%, the fastest since 2022, so companies are passing costs on, which is why margins have held (−0.1pp). Past margin gains came after a clearly positive spread, so FY28 +80bp is not showing in prices. But margins moved far less than prices in FY26–27, both ways.
+**Lesson 50 (provisional):** Look at prices before results. The output-minus-input price spread comes out monthly, weeks before company results, and shows which way margins are being pushed, though not by how much.
+**Sai's reaction:** *(pending)*

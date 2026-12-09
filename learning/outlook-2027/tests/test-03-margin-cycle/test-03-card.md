@@ -115,3 +115,48 @@ Break-even for +80bp: **Brent ≈ $76** on the full link, **≈ $51** on the oil
 ## 10. Sai's reaction
 **9 Dec 2026:** "Not seeing the use of tests 2 and 3. Maybe the margin-at-what-level chart, but the predictions are not sound."
 **Outcome:** keep result (a) and chart 1 (margins at their 12-year median while raw materials are at a 12-year high share of sales, I10). The sensitivity, FY27 check and FY28 scenarios (results d–f, charts 2–3, I11–I12) are dropped.
+
+---
+
+## 11. Follow-up (9 Dec): output prices vs input prices (menu item 3b)
+*Sai, 9 Dec: "3b, can you add in the relevant test folder?" Card part (a–d) written before the numbers were run; results (e–h) after.*
+
+**a) Question.** Are the prices manufacturers *charge* rising faster or slower than the prices they *pay* for raw materials and fuel? And is the +80bp FY28 margin gain that consensus assumes already showing up in prices?
+
+**b) Why this matters.** Test 03 found margins are at their 12-year median. The wholesale price spread comes out every month, two months before company results, so it is the earliest free read on which way margins are being pushed. This is a description of what prices are doing, not a forecast model.
+
+**c) Data.**
+
+| Series | Source | Frequency | Why |
+|---|---|---|---|
+| WPI manufactured products, % vs a year ago | Office of the Economic Adviser (OEA) / RBI Handbook | Monthly, Apr 2012 to Oct 2026 | What factories charge |
+| WPI primary articles and WPI fuel & power, % vs a year ago | Same | Monthly | What they pay for raw materials and energy |
+| Manufacturing operating margin (~1,800 listed companies) | RBI, already in this test | Quarterly, Jun 2014 to Sep 2026 | The thing the spread should explain |
+
+*Why this data:* WPI is the only free, long, monthly price series split into outputs and inputs. *Limits:* it is a price index for the whole economy, not the costs of listed companies; it leaves out staff costs; the input mix is our choice (below); the WPI moved to a new 2022-23 base in June 2026, so from Dec 2025 we use the new series' growth rates.
+
+**d) Method.**
+1. Take each group's inflation rate (% vs a year ago) for every month; average the months of each quarter.
+2. **Input inflation** = 63% primary articles + 37% fuel & power (their relative weights in the WPI basket, 22.6 and 13.2).
+3. **Spread** = manufactured products inflation − input inflation. Positive = selling prices rising faster than costs (margins pushed up). Negative = costs rising faster (margins squeezed).
+4. Put the spread next to the change in the RBI margin vs a year earlier, and count what happened to margins in quarters when the spread was deeply negative (−5pp or worse) or clearly positive (+3pp or better).
+
+**e) Results.** Files: sheets *Spread_monthly*, *Spread_quarterly*, *Spread_summary* in [test-03-data.xlsx](test-03-data.xlsx) · [build-test-03b-spread.py](build-test-03b-spread.py) · [build-charts-test-03b.py](build-charts-test-03b.py) · [raw/wpi_groups_monthly_yoy.csv](raw/wpi_groups_monthly_yoy.csv)
+
+| Chart | What it shows | Claim it supports |
+|---|---|---|
+| [chart4-price-spread-vs-margin.png](charts/chart4-price-spread-vs-margin.png) | Quarterly price spread (bars) and margin change vs a year ago (line), FY15 to now | Costs are outrunning selling prices again, as in 2021–22. In 2021–23 that came with margins 2–5pp lower; this time margins have held so far. |
+| [chart5-output-vs-input-prices.png](charts/chart5-output-vs-input-prices.png) | Monthly output vs input price inflation since 2019 | Factories are raising prices at ~9–10%, the fastest since 2022, but input costs (~15–18%) are rising faster. |
+
+- **Where we are now:** output prices +9.5% (Oct 2026), inputs ~+18% (fuel +33%, primary +9%). Spread **−6.2pp in Q2 FY27 and −8.4pp in October**. The last time it was this negative was 2022 (−18pp at the worst, Q1 FY23).
+- **What happened before:** in quarters with a spread of −5pp or worse, margins were lower than a year earlier in 8 of 10 (6 of the 8 before 2026, by ~2.5pp in the 2022 episode). In quarters with a spread of +3pp or better, margins rose or held in 8 of 11.
+- **The exceptions matter:** FY26 had a clear tailwind (+3 to +5.5pp) and margins did *not* rise (−0.9 to +0.2pp). FY27 so far has a deep squeeze and margins have *not* fallen (−0.1pp). So in the last two years the margin has moved much less than prices did, both ways.
+
+**f) Data notes.** Mixed sources (OEA releases, RBI Handbook indices, PIB and news reports for the latest months), joined as growth rates, never levels. New 2022-23 WPI base from Dec 2025. Missing: Apr 2025 (all groups) and Jul 2026 primary and fuel. The input mix (63% primary, 37% fuel) is a choice; it is an orange cell on *Spread_monthly* and can be changed. WPI is economy-wide prices, not listed companies' costs, and leaves out staff costs.
+
+**g) What it means for the outlook.**
+- **Consensus +80bp in FY28 is not showing in prices.** The spread is moving the wrong way: in every past margin gain in this data (FY16–17, FY21), the spread was clearly positive first. That needs input inflation, mostly fuel, to fall below ~9–10%.
+- **It supports I10 (margins aren't depressed) with a twist:** companies are passing costs on (output prices at a 4-year high), which is why margins have held. That also means sales growth is being flattered by price, a pillar 3 point (topline vs margin) and a link to Test 02's nominal-growth story.
+- No forecast here: the last two years show margins moving much less than the spread, so the size of any squeeze is unknowable from this.
+
+**h) Sai's reaction:** *(to add)*
