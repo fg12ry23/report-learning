@@ -6,7 +6,7 @@
 **Files:** [test-05-data.xlsx](test-05-data.xlsx) (explained workbook) · [build-test-05.py](build-test-05.py) · [build-charts-test-05.py](build-charts-test-05.py) · [raw/](raw/) · [charts/](charts/)
 
 ## Takeaway (one line)
-**Yes, it is a stretch. Outside rebounds, 16%+ EPS growth has only happened in the 2003–07 boom (and once, barely, in 2014). And profits are already a record ~5% of GDP, so FY28 consensus needs them to take an even bigger slice of the economy, for a 7th year running.**
+**Yes, it is a stretch. Outside rebounds, 16%+ EPS growth has only happened in the 2003–07 boom (and once, barely, in 2014). And profits are already a record 5.2% of GDP, so FY28 consensus needs them to take an even bigger slice of the economy, for a 7th year running.**
 
 ## What we did, step by step (plain English)
 1. **EPS from the P/E.** P/E = price ÷ earnings, so earnings = price ÷ P/E. We did this for every December since 1999 using the Nifty 50 and its official P/E.
@@ -21,8 +21,8 @@
 | Chart | What it shows | Claim it supports |
 |---|---|---|
 | [chart1-eps-growth-by-year.png](charts/chart1-eps-growth-by-year.png) | Nifty EPS growth each year, 16%+ years in orange, rebounds in grey | 16%+ is rare outside rebounds and the 2003–07 boom. Since 2008, no year after a 10%+ year reached 16%. |
-| [chart2-eps-vs-gdp.png](charts/chart2-eps-vs-gdp.png) | EPS growth vs nominal GDP growth, 5-year blocks | Over 26 years EPS grew about as fast as GDP (11.9% vs 11.8%). Beating GDP is the exception (early 2000s, since Covid). |
-| [chart3-profit-share-of-gdp.png](charts/chart3-profit-share-of-gdp.png) | Nifty 500 profit as % of GDP, plus FY28 if consensus is right | Profits are at a record ~5% of GDP; consensus needs ~5.6% by FY28. |
+| [chart2-eps-vs-gdp.png](charts/chart2-eps-vs-gdp.png) | EPS growth vs nominal GDP growth, 5-year blocks | Over 26 years EPS grew about as fast as GDP (11.9% vs 11.7%). Beating GDP is the exception (early 2000s, since Covid). |
+| [chart3-profit-share-of-gdp.png](charts/chart3-profit-share-of-gdp.png) | Nifty 500 profit as % of GDP, plus FY28 if consensus is right | Profits are at a record 5.2% of GDP; consensus needs ~5.7% by FY28. |
 
 ---
 
@@ -40,9 +40,9 @@ Consensus expects Nifty EPS to grow ~14% in FY27 and **16–18% in FY28**. Three
 
 | Series | Source | Frequency | Why |
 |---|---|---|---|
-| Nifty 50 P/E at each December end, 1999–2025 | NSE P/E history as compiled by indexpe.in (daily NSE data; niftyindices itself is blocked from our machine) | Yearly | P/E = price ÷ trailing EPS, so EPS = level ÷ P/E |
-| Nifty 50 closing level, December end | Yahoo (^NSEI) via Test 04 for 2007–2025; typed for 1999–2006 and checked against the Sensex ratio | Yearly | The other half of the EPS sum |
-| Nominal GDP, FY00–FY26 | MOSPI, 2011-12 base series incl. back series (via statisticstimes); 2022-23 base shown as a check | Yearly | What profits are compared with |
+| Nifty 50 P/E at each December end, 1999–2025 | NSE, niftyindices.com historical data (P/E, P/B, dividend yield) | Yearly | P/E = price ÷ trailing EPS, so EPS = level ÷ P/E |
+| Nifty 50 closing level, December end | NSE, niftyindices.com historical data | Yearly | The other half of the EPS sum |
+| Nominal GDP, FY00–FY26 | MoSPI national accounts via eSankhyiki: 2011-12 base incl. its back series to FY23, 2022-23 base from FY23 (growth used from FY24) | Yearly | What profits are compared with |
 | Nifty 500 total profit (PAT), FY00, 05, 10, 15, 20, 26 | NSE "Corporate India's Evolution" (Jul 2026), Table 10 | 6 points | The broad profit pool, for profit share of GDP |
 | Published profit-to-GDP ratios | Motilal Oswal (via Business Standard / Business Today) | A few years | Cross-check of our own ratio |
 
@@ -83,10 +83,10 @@ Consensus expects Nifty EPS to grow ~14% in FY27 and **16–18% in FY28**. Three
 | 2004–2009 | 10.6 | 14.9 | −4.3 |
 | 2009–2014 | 11.8 | 14.4 | −2.6 |
 | 2014–2019 | 1.9 | 10.0 | −8.1 |
-| 2019–2025 | 17.8 | 10.1 | +7.7 |
-| **1999–2025** | **11.9** | **11.8** | **+0.2** |
+| 2019–2025 | 17.8 | 9.9 | +7.9 |
+| **1999–2025** | **11.9** | **11.7** | **+0.2** |
 
-Over 26 years, Nifty EPS grew no faster than the economy. FY28 at 16–18% with nominal GDP at ~10% means a gap of +6–8pp, the size only seen in the two boom blocks.
+Over 26 years, Nifty EPS grew no faster than the economy (11.9% vs 11.7%). FY28 at 16–18% with nominal GDP at ~10% means a gap of +6–8pp, the size only seen in the two boom blocks.
 
 **c) Profit share of GDP** (sheet *Profit_share*)
 
@@ -97,17 +97,17 @@ Over 26 years, Nifty EPS grew no faster than the economy. FY28 at 16–18% with 
 | FY10 | 3.01 | 63.7 | 4.7% |
 | FY15 | 4.36 | 124.7 | 3.5% |
 | FY20 | 4.91 | 201.0 | 2.4% |
-| **FY26** | **17.99** | **357.1** | **5.0%** (5.2% on the new GDP base) |
+| **FY26** | **17.99** | **345.4** (2022-23 base) | **5.2%** (5.0% on the old base) |
 
-- **Trend vs EPS growth:** while the share rose (FY00–10), EPS grew 13.8% a year vs GDP 12.3%; while it fell (FY10–20), EPS grew only 6.7% vs GDP 12.2%; since FY20 it has risen again and EPS grew 17.8% vs 10.1%. **Fast EPS growth has always come with a rising profit share.**
-- **FY28 arithmetic:** profits +14% in FY27 and +17% in FY28, nominal GDP +10% a year → profit share **5.55%** (5.45–5.65% with GDP at 11–9%). That is +0.5pp on top of a record.
+- **Trend vs EPS growth:** while the share rose (FY00–10), EPS grew 13.8% a year vs GDP 12.3%; while it fell (FY10–20), EPS grew only 6.7% vs GDP 12.2%; since FY20 it has risen again and EPS grew 17.8% vs 9.9% (about 14% a year without the 2021 accounting switch). **Fast EPS growth has always come with a rising profit share.**
+- **FY28 arithmetic:** profits +14% in FY27 and +17% in FY28, nominal GDP +10% a year → profit share **5.74%** (5.64–5.85% with GDP at 11–9%). That is +0.5pp on top of a record.
 - Cross-check: Motilal Oswal puts Nifty 500 profit at 5.2% of GDP in FY26, a record for that index (Business Today, Jun 2026). The FY08 peak of 7.8% is for all listed companies, a wider universe, so it is not a like-for-like ceiling.
 
 ## 7. Data notes and caveats
 - **Trailing December EPS, not fiscal-year EPS.** Consensus talks in fiscal years; ours runs roughly Oct–Sep. The 5-year blocks remove most of that difference, and the base-rate picture does not depend on it.
 - **Membership changes.** Nifty EPS is not the same 50 companies throughout. Nifty 500 total profit grew faster (17.4% a year, NSE) than Nifty EPS (11.9%) because more and bigger companies listed. This is also why the profit share rose from 1.4% in FY00: some of it is "more companies listed", not "companies got more profitable".
-- **2021 accounting switch.** NSE moved the P/E to consolidated earnings in April 2021. It sits inside 2021, which we already exclude as a rebound. **Check (Sai, 9 Dec: does the switch matter?):** the base rate is unaffected, because years before 2021 compare standalone with standalone and 2022–25 compare consolidated with consolidated. The profit share uses NSE's total profit, not the P/E, so it is unaffected too. The only thing it bends is multi-year growth across 2021: the 2019–25 EPS figure of 17.8% a year includes the one-off jump. On a clean consolidated basis (Dec 2021 to Dec 2025), EPS grew **12.4% a year vs nominal GDP 10.9%** (FY22–FY26), so EPS beat GDP by only ~1.5pp a year since the rebound. That makes FY28's +6–8pp ask look even bigger.
-- **Sources.** P/E history is NSE data as compiled by indexpe.in (niftyindices.com is blocked from our machine). Nifty 1999–2006 levels were typed and checked against the Sensex ratio. GDP: MOSPI 2011-12 series (back series to FY00). Nifty 500 profits: NSE, only 6 years published.
+- **2021 accounting switch.** NSE moved the P/E to consolidated earnings in April 2021. It sits inside 2021, which we already exclude as a rebound. **Check (Sai, 9 Dec: does the switch matter?):** the base rate is unaffected, because years before 2021 compare standalone with standalone and 2022–25 compare consolidated with consolidated. The profit share uses NSE's total profit, not the P/E, so it is unaffected too. The only thing it bends is multi-year growth across 2021: the 2019–25 EPS figure of 17.8% a year includes the one-off jump. On a clean consolidated basis (Dec 2021 to Dec 2025), EPS grew **12.4% a year vs nominal GDP 10.7%** (FY22–FY26), so EPS beat GDP by under 2pp a year since the rebound. *Size of the switch (NSE data):* on 31 Mar 2021 the P/E fell from 40.43 to 33.20 while the index barely moved, so EPS jumped ~20.5% overnight. Strip that out and 2019–25 EPS growth is ~14% a year, not 17.8%. That makes FY28's +6–8pp ask look even bigger.
+- **Sources (redone 9 Dec on primary series, Sai's call).** Nifty P/E and levels: NSE (niftyindices.com), pulled through the browser on Sai's computer; every value matched what we had used, so the EPS results are unchanged. GDP: MoSPI via eSankhyiki; the old 2011-12 base (with its back series) up to FY23 and the new 2022-23 base from FY24, joined as growth rates. That lowers recent GDP a little, so the FY26 profit share is 5.2% (was 5.0%) and the FY28 arithmetic gives ~5.7% (was 5.55%). Nifty 500 profits: NSE, only 6 years published. Published ratios (Motilal Oswal via press) are kept only as a cross-check.
 - **Consensus** (~14% FY27, 16–18% FY28) is from secondary reports in the baseline; check against Bloomberg/FactSet at work.
 
 ## 8. What it means for the outlook

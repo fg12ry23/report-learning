@@ -28,7 +28,7 @@
 | I21 | Costs are outrunning factory prices again (spread −5 to −8pp); +80bp FY28 isn't showing in prices | 03 (3b) | Medium | New |
 | I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
 | I19 | Over 26 years Nifty EPS grew no faster than nominal GDP | 05 | High | New |
-| I20 | Profits are a record ~5% of GDP; FY28 consensus needs ~5.6% | 05 | Medium-high | New |
+| I20 | Profits are a record 5.2% of GDP; FY28 consensus needs ~5.7% | 05 | Medium-high | New |
 
 ---
 
@@ -179,14 +179,14 @@ Nifty EPS grew 16%+ in 6 of 26 years, but outside rebounds only in 2003–07 and
 - *Status:* New; awaiting Sai
 
 **I19. Over 26 years, Nifty EPS grew no faster than the economy.**
-11.9% a year vs nominal GDP 11.8% (1999–2025). EPS beat GDP only in 1999–2004 and 2019–25, by +7–8pp; FY28 consensus with ~10% nominal GDP asks for the same gap again.
+11.9% a year vs nominal GDP 11.7% (1999–2025, MoSPI). EPS beat GDP only in 1999–2004 and 2019–25, by +7–8pp; FY28 consensus with ~10% nominal GDP asks for the same gap again.
 - *Backed by:* Test 05, chart 2
 - *Confidence:* High
 - *Pillars:* 2, 5
 - *Status:* New; awaiting Sai
 
-**I20. Profits are already a record ~5% of GDP; FY28 consensus needs ~5.6%.**
-Nifty 500 profit was 5.0% of GDP in FY26 (5.2% on the new GDP base), up from 2.4% in FY20. Fast EPS growth only ever came with a rising share (FY00–10, FY20–26); when it fell (FY10–20), EPS grew 6.7% a year. Consensus means a 7th year of profits taking share, and Test 03 says it can't come from margin repair.
+**I20. Profits are already a record 5.2% of GDP; FY28 consensus needs ~5.7%.**
+Nifty 500 profit was 5.2% of GDP in FY26 (MoSPI 2022-23 base; 5.0% on the old base), up from 2.4% in FY20. Fast EPS growth only ever came with a rising share (FY00–10, FY20–26); when it fell (FY10–20), EPS grew 6.7% a year. Consensus means a 7th year of profits taking share, and Test 03 says it can't come from margin repair.
 - *Backed by:* Test 05, chart 3; Motilal Oswal cross-check
 - *Confidence:* Medium-high (only 6 NSE data points; FY28 figure is arithmetic, not a forecast)
 - *Pillars:* 2, 3, 5

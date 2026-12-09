@@ -35,7 +35,7 @@ for i,b in enumerate(bl):
     ax.text(i-w/2,b[1]+0.4,f'{b[1]:.0f}',ha='center',fontsize=9,color=TXT); ax.text(i+w/2,b[2]+0.4,f'{b[2]:.0f}',ha='center',fontsize=9,color=TXT2)
 ax.set_xticks(list(x)); ax.set_xticklabels([b[0] for b in bl]); style(ax); ax.legend(frameon=False,loc='upper center',ncol=2)
 ax.set_ylim(0,21)
-title(fig,'EPS beat the economy in only 2 of 5 periods: the early-2000s boom and since Covid','Over 1999-2025 as a whole, Nifty EPS grew 11.9% a year and nominal GDP 11.8%. 2014-19 was the opposite of today.')
+title(fig,'EPS beat the economy in only 2 of 5 periods: the early-2000s boom and since Covid','Over 1999-2025 as a whole, Nifty EPS grew 11.9% a year and nominal GDP 11.7% (MoSPI). 2014-19 was the opposite of today.')
 fig.savefig(OUT+'chart2-eps-vs-gdp.png',dpi=200); plt.close(fig)
 
 # Chart 3: profit share of GDP, with FY28 arithmetic
@@ -47,7 +47,7 @@ bars=ax.bar(labs,vals,color=cols,edgecolor=[BLUE]*len(pts)+[ORANGE],hatch=[None]
 for i,v in enumerate(vals): ax.text(i,v+0.1,f'{v:.1f}%',ha='center',fontsize=10,color=ORANGE if i==len(vals)-1 else TXT)
 ax.axhline(7.8,color=GREY,ls='--',lw=1); ax.text(-0.4,7.95,'FY08 peak for all listed companies: 7.8% (wider universe, published)',fontsize=8.5,color=TXT2)
 style(ax); ax.set_ylim(0,9); ax.set_ylabel('Nifty 500 profit / nominal GDP, %')
-title(fig,'Profits are already a record ~5% of GDP; FY28 consensus takes them to ~5.6%',
-      'Nifty 500 profit after tax (NSE) / nominal GDP (MOSPI, 2011-12 base). FY28 bar is arithmetic: profits +14% then +17%, GDP +10% a year.')
+title(fig,'Profits are already a record 5.2% of GDP; FY28 consensus takes them to ~5.7%',
+      'Nifty 500 profit after tax (NSE) / nominal GDP (MoSPI: 2011-12 base to FY20, 2022-23 base for FY26). FY28 bar is arithmetic: profits +14% then +17%, GDP +10% a year.')
 fig.savefig(OUT+'chart3-profit-share-of-gdp.png',dpi=200); plt.close(fig)
 print('charts done')
