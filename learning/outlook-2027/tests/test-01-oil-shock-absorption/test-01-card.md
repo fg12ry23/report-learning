@@ -126,4 +126,6 @@ On the crude-cost view (integrated companies, so refining gains count), the oil 
 - Feeds test 02: if pump prices are sticky, the crude-to-deflator link runs through WPI and industry costs, not CPI fuel.
 
 ## 10. Sai's reaction
-*(to fill in)*
+- *9 Dec:* "So crude above 75 means there won't be any reversal of the excise cut, so the centre has to bear the burden. Also this depends on Delhi prices, is that ok?"
+  - *Answer:* Mostly right, with one correction. Above ~$75 the reversal is **partial, not zero** (at $77 about Rs8.7 of the Rs10 can come back; at $86 about Rs3.5). And it's a choice, not a rule: the centre could restore the full excise anyway by squeezing oil-company margins (pre-war margins were fat) or raising pump prices. The ~$75 is where it can do so painlessly.
+  - *On Delhi:* it's fine for the centre-vs-oil-company split. Excise is the same Rs/litre everywhere, oil companies charge dealers almost the same base price nationally, and the May hikes were similar across cities. What differs by state is VAT, so the consumer's share including VAT, and the states' VAT windfall, would vary. A robustness check across the four metros is possible (they're in the same PPAC table).
