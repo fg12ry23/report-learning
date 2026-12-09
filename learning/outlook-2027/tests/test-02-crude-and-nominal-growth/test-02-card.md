@@ -9,6 +9,10 @@ Test 01 showed that **pump prices hardly move when crude falls**, so lower crude
 
 That matters because **company sales, tax revenue and the budget maths all grow with nominal GDP, not real GDP.** The Q2 FY27 numbers were real 7.9% and nominal 12.5%, so ~4.2pp of the nominal number was prices, up from ~2.3pp a year ago. If crude falls, part of that 4.2pp goes away.
 
+## The message, stated precisely (revised 9 Dec after Sai's question)
+**Lower crude in FY28 will make the *real* growth headline look good while *nominal* growth (what drives sales, earnings and taxes) slows by ~2.5–3.5pp.**
+Why: crude falls → fuel, chemical and metal prices fall (WPI) → companies get fewer rupees for the same output, so nominal growth slows. Real GDP is derived as nominal ÷ deflator, and the deflator falls too, so measured real growth holds up or even looks better. Precedents in our data: FY2015-16 (crude crash) real 8.0% vs nominal 10.5%; FY2025-26 (crude ~$65) real 7.8% vs nominal 8.6%. The reverse is FY27 (crude up): real 7.9%, nominal 12.5% in Q2.
+
 ## In plain English: what we did, step by step
 
 **The idea.** Nominal GDP growth = real growth (more stuff made) + price growth (the same stuff costing more). The price part is called the **GDP deflator**. Company sales and tax collections grow with *nominal* GDP. So if crude drives the deflator, falling crude slows sales growth even when the real economy is fine.
@@ -107,4 +111,5 @@ If crude falls from ~$95 to ~$77 in 2027, how much does the GDP deflator fall, a
 - Pull the new CPI (2024 base) to see whether the non-crude deflator is rising with core inflation.
 
 ## 10. Sai's reaction
-*(to fill in)*
+- *9 Dec:* "I'm not clear why falling crude is slowing growth. Nominal growth may increase, but the deflator will also increase, slowing real growth, because real growth is the derived number, right?"
+  - *Answer:* Yes, real is derived (nominal ÷ deflator). That's why lower crude *flatters* real growth while nominal slows. Rising deflator + slower real is the rising-crude case (FY27). The card's message was reworded to say "nominal slows, real looks fine" (see top).

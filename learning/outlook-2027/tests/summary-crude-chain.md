@@ -9,7 +9,7 @@
 
 ## Test 2: Does falling crude slow nominal growth?
 - The GDP deflator follows **wholesale prices** (WPI explains 58% of its moves; CPI explains 19%). WPI follows **crude in rupees** (+10% crude adds ~1.1pp to WPI; explains 80%).
-- FY27 crude in rupees is **+52%**, adding ~+2.4pp to price growth. In FY28 that becomes −0.3pp at $95 and −1.1pp at $77. **Nominal GDP growth loses ~2.5–3.5pp from crude alone**, even if crude stays flat.
+- FY27 crude in rupees is **+52%**, adding ~+2.4pp to price growth. In FY28 that becomes −0.3pp at $95 and −1.1pp at $77. **Nominal GDP growth (what sales and taxes track) loses ~2.5–3.5pp from crude alone**, even if crude stays flat, while real growth looks fine, because real = nominal ÷ a falling deflator.
 - **Data:** MOSPI (quarterly GDP, WPI, CPI, 2013–2026; old and new base years spliced), FRED (Brent, INR).
 
 ## What it means for the outlook
