@@ -17,12 +17,14 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 9. **Open questions / next test**
 10. **Sai's reaction**: in Sai's words
 
+**Conclusions from all tests are collected in [insights-log.md](insights-log.md).**
+
 ## Index
 
 | # | Test | Pillar | Status | Folder |
 |---|---|---|---|---|
-| 01 | Who absorbed the 2026 oil shock, and who gets the benefit if crude falls? | 4 → 6, 5, 2 | **Done, waiting for Sai** | [test-01-oil-shock-absorption](test-01-oil-shock-absorption/) |
-| 02 | Falling crude: good for margins, bad for nominal growth? | 5 → 3, 2 | Planned (card below) | |
+| 01 | Who absorbed the 2026 oil shock, and who gets the benefit if crude falls? | 4 → 6, 5, 2 | **Done, reviewed by Sai** | [test-01-oil-shock-absorption](test-01-oil-shock-absorption/) |
+| 02 | If crude falls, does nominal growth (and so company sales) slow? | 5 → 3, 2, 6 | **Card written, running** | [test-02-crude-and-nominal-growth](test-02-crude-and-nominal-growth/) |
 | 03 | Where does today's margin low sit in the long cycle? (RBI listed-company data) | 3 → 2 | Planned (card below) | |
 
 Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
