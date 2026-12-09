@@ -222,3 +222,17 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 - *New cross-link X12 (6 → 1):* the Budget's decision on FPI LTCG is a binary for flows on 1 Feb 2027.
 
 **Framework (8 Dec): what makes foreign capital sticky regardless of oil or tech?** Four lenses: (1) USD return maths (EPS gap − INR depreciation − premium decay), (2) why allocators hold a country (benchmark, opportunity, diversification), (3) shock sensitivity = exposure × transmission, measured as rolling betas to Brent and SOX, (4) access and supply (taxes, limits, new-economy mega caps, free float). Full note: pillar-1 file, section 11.
+
+---
+
+## 9 Dec 2026: no Bloomberg today, so what can free data do?
+
+**Sai's ask:** what analyses across the pillars can be done with public data only, keeping it simple but still differentiated (no hyper-specific niches).
+
+**Output:** a menu of 16 analyses, 2–3 per pillar, with seven starred: [outlook-2027/02-public-data-analyses.md](outlook-2027/02-public-data-analyses.md). Sources checked on 9 Dec (NSDL live to 8 Dec, AMFI Oct, RBI Bulletin Nov, FRED Brent and India 10y, PPAC, WPI Sep, niftyindices P/E history). The P/E premium vs growth-gap scatter stays parked until Bloomberg/FactSet is back; the equity risk premium (7b) is the free stand-in.
+
+**Default order suggested:** 4a (who absorbed the oil shock) → 5a (falling crude cuts nominal growth) → 3a (long margin cycle from RBI data), then 1a, 7b, 6a.
+
+**Lesson 38 (provisional):** No terminal is a constraint on data, not on ideas. The best free analyses are the ones that test a claim everyone repeats (base rates after buying bursts, who absorbed the oil shock), because the result can go either way.
+
+**Sai's picks:** *(pending)*
