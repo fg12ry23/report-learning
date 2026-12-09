@@ -48,6 +48,6 @@ for i,v in enumerate(vals): ax.text(i,v+0.1,f'{v:.1f}%',ha='center',fontsize=10,
 ax.axhline(7.8,color=GREY,ls='--',lw=1); ax.text(-0.4,7.95,'FY08 peak for all listed companies: 7.8% (wider universe, published)',fontsize=8.5,color=TXT2)
 style(ax); ax.set_ylim(0,9); ax.set_ylabel('Nifty 500 profit / nominal GDP, %')
 title(fig,'Profits are already a record 5.2% of GDP; FY28 consensus takes them to ~5.7%',
-      'Nifty 500 profit after tax (NSE) / nominal GDP (MoSPI: 2011-12 base to FY20, 2022-23 base for FY26). FY28 bar is arithmetic: profits +14% then +17%, GDP +10% a year.')
+      'Nifty 500 profit (NSE) / nominal GDP (MoSPI; FY26 on the 2022-23 base). FY28 = arithmetic: profits +14%, +17%; GDP +10% a year.')
 fig.savefig(OUT+'chart3-profit-share-of-gdp.png',dpi=200); plt.close(fig)
 print('charts done')
