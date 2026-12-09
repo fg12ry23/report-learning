@@ -28,6 +28,8 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 | 03 | Are manufacturing margins low, and what does falling crude do to them? (RBI listed-company data). **Follow-up §11 (3b):** output vs input prices (WPI spread). **§12 (3c):** margins for all listed companies | 3 → 2 | **Done 9 Dec.** Sai: keep only the margin-level finding (chart 1); predictions dropped. 3b added 9 Dec; 3c (all listed companies, §12) added 9 Dec; awaiting Sai | [test-03-margin-cycle](test-03-margin-cycle/) |
 | 04 | After past bursts of foreign buying (like Nov 2026), what usually happened next? (NSDL, Nifty). **Follow-up §11:** primary vs secondary split | 1 → hook | **Done 9 Dec**, split added 9 Dec; awaiting Sai's review | [test-04-fpi-buying-bursts](test-04-fpi-buying-bursts/) |
 | 05 | Is 16–18% FY28 EPS growth a stretch? Base rate of 16%+ Nifty EPS growth (P/E route), EPS vs nominal GDP, profit share of GDP | 2 → 5, 3 | **Done 9 Dec**; awaiting Sai's review | [test-05-eps-growth-base-rate](test-05-eps-growth-base-rate/) |
+| 06 | Who absorbed whom? Mutual fund buying vs FPI selling, SIP growth and stoppage ratio (NSDL, SEBI, AMFI) | 7 → 1 | **Done 9 Dec**; awaiting Sai | [test-06-domestic-vs-foreign-flows](test-06-domestic-vs-foreign-flows/) |
+| 07 | Is the Nifty cheap against bonds? Earnings yield minus 10-year G-sec since 1999 (NSE, RBI) | 7 → 1, 2 | **Done 9 Dec**; awaiting Sai | [test-07-equity-risk-premium](test-07-equity-risk-premium/) |
 
 Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
 

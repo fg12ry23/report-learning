@@ -30,6 +30,12 @@
 | I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
 | I19 | Over 26 years Nifty EPS grew no faster than nominal GDP | 05 | High | New |
 | I20 | Profits are a record 5.2% of GDP; FY28 consensus needs ~5.7% | 05 | Medium-high | New |
+| I23 | Mutual funds absorbed FPI selling: net buyers in 55 of 57 selling months since 2016; 1.2x since 2023 | 06 | High | New |
+| I24 | The SIP engine is slowing: Apr–Oct growth 49% → 23% → 14%, flat ₹31–32.5k cr/month for a year; stops ≈ starts | 06 | High (data); Medium (meaning of "stops") | New |
+| I25 | Nov 2026 role swap: FPIs +₹156k cr, funds −₹22k cr (first net selling since Apr 2023) | 06 | High (one month) | New |
+| I26 | The 2026 de-rating was cancelled by higher bond yields: gap vs 10y flat Dec→Oct, worse after Nov | 07 | High | New |
+| I27 | Like for like, the Nifty is in the bottom quarter vs bonds (gap −2.64pp, 26th percentile since Mar 2021) | 07 | High | New |
+| I28 | Low gaps have meant weaker next-year returns; today points to positive but below-average, not a crash | 07 | Low-medium (overlapping windows) | New |
 
 ---
 
@@ -198,6 +204,52 @@ Nifty 500 profit was 5.2% of GDP in FY26 (MoSPI 2022-23 base; 5.0% on the old ba
 - *Backed by:* Test 05, chart 3; Motilal Oswal cross-check
 - *Confidence:* Medium-high (only 6 NSE data points; FY28 figure is arithmetic, not a forecast)
 - *Pillars:* 2, 3, 5
+- *Status:* New; awaiting Sai
+
+## Test 06: who absorbed whom? (domestic funds vs FPIs)
+
+**I23. Domestic mutual funds have been a reliable floor under FPI selling.**
+In 55 of the 57 months since Apr 2016 when FPIs sold (NSDL), mutual funds were net buyers (SEBI), and they bought back all of it in 36. Since 2023: 24 of 24 months, 1.23x the selling; Jan–Oct 2026: 1.5x. The weak patch was 2020–22 (0.77x; funds sold in late 2020). Calendar 2025: funds +₹4.9 lakh crore vs FPIs −₹1.7.
+- *Backed by:* Test 06, charts 1–2
+- *Confidence:* High (understates the floor: insurance and pensions are not included)
+- *Pillars:* 7, 1 (X4)
+- *Status:* New; awaiting Sai
+
+**I24. But the SIP engine is slowing.**
+SIP inflow for Apr–Oct grew 49% (FY25), 23% (FY26), 14% (FY27); monthly SIPs have been flat at ₹31–32.5k crore since Dec 2025 (+8.9% y/y in Oct). Stopped or matured SIPs ÷ new SIPs: 52% (FY24), 76% (FY25), 95% (FY26), 117% in Oct 2026. Fund buying above SIP money depends on lump sums and NFOs, which follow returns.
+- *Backed by:* Test 06, chart 3
+- *Confidence:* High on growth; Medium on the stoppage ratio ("stopped" includes term-end maturities and a 2025 SEBI definition change)
+- *Pillars:* 7, 1
+- *Status:* New; awaiting Sai
+
+**I25. November 2026: the roles swapped.**
+FPIs bought ₹1.56 lakh crore while funds sold ₹22k crore, their first net-selling month since Apr 2023. Combined buying (+₹1.34 lakh crore) was smaller than the FPI headline. One month only; check the Nov AMFI note (~10 Dec) for redemptions vs cash-raising.
+- *Backed by:* Test 06, chart 2
+- *Confidence:* High on the fact, low on what it means yet
+- *Pillars:* 1, 7
+- *Status:* New; awaiting Sai
+
+## Test 07: equity risk premium (Nifty earnings yield vs 10-year G-sec)
+
+**I26. The 2026 de-rating did not make India cheaper against bonds.**
+P/E 22.75 → 19.30 (Dec 2025 → Oct 2026) added 0.79pp of earnings yield, but the 10-year (RBI) rose 0.75pp, so the gap was flat (−2.26 → −2.23). The November rally took it to −2.64, worse than end-2025. Puts X8 (the RBI turn) straight into valuation.
+- *Backed by:* Test 07, chart 2
+- *Confidence:* High
+- *Pillars:* 7, 1
+- *Status:* New; awaiting Sai
+
+**I27. Like for like, the Nifty is in the bottom quarter of its range against bonds.**
+Earnings yield 4.69% vs 10-year 7.34% (Nov 2026): gap −2.64pp, 26th percentile of the 69 months since NSE's Mar 2021 switch to consolidated P/E (median −2.47). The raw 1999–2026 history says 55th percentile, but only because pre-2021 earnings were on the lower standalone basis; scaling them gives the 24th percentile.
+- *Backed by:* Test 07, chart 1
+- *Confidence:* High
+- *Pillars:* 7, 1, 2
+- *Status:* New; awaiting Sai
+
+**I28. Low gaps have meant weaker, but usually still positive, next-year returns.**
+In five equal groups since 1999, median next-12m Nifty returns ran from −3% (dearest group) to +40% (cheapest). Today is in group 2 to 4 depending on the 2021 footing: +7% to +13% medians. A tendency, not a timing tool.
+- *Backed by:* Test 07, chart 3
+- *Confidence:* Low-medium (overlapping windows, ~27 independent years)
+- *Pillars:* 7
 - *Status:* New; awaiting Sai
 
 ---

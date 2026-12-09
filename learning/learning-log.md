@@ -305,3 +305,17 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Sai's question:** does RBI only give manufacturing margins? No: services ex-IT and IT too. Summed, all listed non-financial companies' margin is 15.7% vs a 12-year median of 15.9%, the same story as manufacturing. IT is below its history but has been since FY23.
 **What the IT control group gave us (recap):** IT buys almost no oil, yet its margin moved about half as much with crude as manufacturing did. So about half the apparent crude effect was the business cycle, not crude. That is why the crude-to-margin predictions (I11/I12) were dropped; the margin-level finding was never affected.
 **Lesson 54 (provisional):** Before generalising from one sector, check the total. Here it held, but mix shifts (services' share up from 10% to 16%) can move a total without any company changing.
+
+## 9 Dec 2026: Test 06, who absorbed whom? Domestic funds vs FPIs (7a)
+**Sai's ask:** "Let's do 7a, 7b in a separate thread (sticking to primary sources and other instructions from previous threads)."
+**Data:** NSDL FPI net equity (total and exchange-only), SEBI mutual fund net equity (daily custodian figures summed by month, from SEBI's Trends archive), AMFI SIP inflow (FY17 onward) and SIP accounts started/stopped, AMFI equity-scheme inflows as a cross-check. Apr 2016 to Nov 2026.
+**Result:** in 55 of 57 FPI-selling months since 2016, funds were net buyers; since 2023, 24 of 24 months and 1.2x the selling (1.5x in Jan–Oct 2026). But SIP growth (Apr–Oct) fell 49% → 23% → 14%, monthly SIPs have been flat at ₹31–32.5k crore for a year, the stoppage ratio hit 117% in October, and in November funds sold ₹22k crore while FPIs bought ₹156k crore. Card: [test-06-card.md](outlook-2027/tests/test-06-domestic-vs-foreign-flows/test-06-card.md).
+**Lesson 55 (provisional):** A floor and its engine are different questions. Funds absorbing selling (the level) can look strong for years after the money behind it (the growth rate) has started to slow. Check both.
+**Sai's reaction:** *(pending)*
+
+## 9 Dec 2026: Test 07, the Nifty against bonds (equity risk premium, 7b)
+**Data:** Nifty 50 P/E and level at each month-end, Jan 1999–Nov 2026 (NSE); RBI month-end 10-year SGL yield from 16 editions of the Handbook of Statistics plus DBIE for Jul–Nov 2026 (one series, no splice; editions agree).
+**Result:** earnings yield 4.69% vs 10-year 7.34% in Nov 2026: gap −2.64pp, the 26th percentile of the months since NSE's Mar 2021 switch to consolidated P/E. In 2026 the P/E fell 15% by October but the 10-year rose 0.75pp, so the gap didn't improve; the November rally made it worse than at end-2025. Lower gaps have meant weaker next-year returns (positive but below average from here). Card: [test-07-card.md](outlook-2027/tests/test-07-equity-risk-premium/test-07-card.md).
+**Lesson 56 (provisional):** "Cheaper" needs a "than what". A falling P/E is not a cheaper market if the alternative (bonds) re-priced by as much.
+**Lesson 57 (provisional):** When a series breaks (the 2021 P/E switch), the raw full history can give the wrong answer (55th percentile here vs 26th like for like). Compare within the clean stretch, and use the scaled full history only as a check.
+**Sai's reaction:** *(pending)*

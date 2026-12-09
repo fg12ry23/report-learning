@@ -1,0 +1,4 @@
+# Raw data sources (Test 07), pulled 9 Dec 2026
+
+- nifty_monthend_pe_nse.csv: NSE niftyindices.com, historical P/E (getpepbHistoricaldataDBtoString) and index close (getHistoricaldatatabletoString), NIFTY 50, last trading day of each month, Jan 1999 to 8 Dec 2026. Dec values match Test 05's file.
+- rbi_hbs_10y_sgl_monthend.csv: RBI, 10-year row of "Month-end Yield of SGL Transactions in Government Dated Securities for Various Maturities" (per cent a year). FY1998-99 to Jun 2026 from the Handbook of Statistics on the Indian Economy (editions 2008-2026, table numbers vary: 192/190/183/187/181/179/176/180/177/178). Every overlapping value agrees across editions (no revisions). Jul-Nov 2026 from the same report in RBI DBIE (read from the report on screen; its Mar-Jun 2026 values match the Handbook exactly). Same series end to end: no splice.
