@@ -26,6 +26,7 @@
 | I16 | November's burst was real exchange buying, not an IPO/QIP rush | 04 | High | New |
 | I17 | Since 2021 foreigners buy new paper and sell old | 04 | High | New |
 | I21 | Costs are outrunning factory prices again (spread −5 to −8pp); +80bp FY28 isn't showing in prices | 03 (3b) | Medium | New |
+| I22 | All listed companies' margin is at its 12-year median too (15.7% vs 15.9%) | 03 (3c) | High | New |
 | I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
 | I19 | Over 26 years Nifty EPS grew no faster than nominal GDP | 05 | High | New |
 | I20 | Profits are a record 5.2% of GDP; FY28 consensus needs ~5.7% | 05 | Medium-high | New |
@@ -113,6 +114,13 @@ WPI manufactured products +9.5% (Oct 2026, fastest since 2022) vs inputs (primar
 - *Backed by:* Test 03 follow-up (3b), charts 4–5
 - *Confidence:* Medium (official eSankhyiki series; margins moved much less than the spread in FY26–27, so the size of any squeeze is unknown)
 - *Pillars:* 3, 2, 4
+- *Status:* New; awaiting Sai
+
+**I22. Margins are normal across all listed companies, not only manufacturing.**
+Adding RBI's services (ex-IT, ~1,000 cos) and IT (~210 cos) to manufacturing: the all-companies operating margin is 15.7% in Q2 FY27 vs a 12-year median of 15.9%. Services ex-IT 18.5% vs 19.6% (a weak Q2 after 20.9% in Q1); IT 22.8% vs 24.8%, but IT has sat at 21–23% since FY23. So I10 holds for the whole market: no depressed margins to recover.
+- *Backed by:* Test 03 follow-up (3c), chart 6
+- *Confidence:* High on the level (RBI, ~3,000 cos, 50 quarters). Sample changes each quarter and services' share of sales rose from ~10% to ~16%, which lifts the total a little over time.
+- *Pillars:* 3, 2
 - *Status:* New; awaiting Sai
 
 *Dropped 9 Dec: Sai judged the crude-to-margin predictions not sound (the line is loose, and 2026 already broke it). Kept here for the record only.*

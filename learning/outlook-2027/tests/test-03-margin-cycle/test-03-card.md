@@ -160,3 +160,29 @@ Break-even for +80bp: **Brent ≈ $76** on the full link, **≈ $51** on the oil
 - No forecast here: the last two years show margins moving much less than the spread, so the size of any squeeze is unknowable from this.
 
 **h) Sai's reaction:** *(to add)*
+
+
+## 12. Follow-up 3c (9 Dec 2026): is it just manufacturing? All listed companies
+
+**a) Question.** Sai: does RBI only give manufacturing? No: the same report has Services (non-IT) and IT. Does "margins are at the 12-year median" hold for all listed non-financial companies?
+
+**b) Data and why.** RBI DBIE, "Performance of Listed Non-Government Non-Financial Companies – Sector-wise" (Table 2A), all 50 quarters from Q1 FY15 to Q2 FY27, pulled from RBI directly. Manufacturing and IT were re-pulled and matched our existing file exactly; services ex-IT is new (`raw/rbi_services_nonit_q.csv`). RBI publishes no total, so all companies = M + S + IT (sales and operating profit summed, then divided).
+
+**c) Steps.** (1) Margin = operating profit / sales for each group and the total. (2) Median over 50 quarters. (3) Latest minus median, and where the latest ranks. Sheet *All_companies*; build script `build-test-03c-allcos.py`; chart `build-charts-test-03c.py`.
+
+**d) Results** (Q2 FY27 vs median since FY15):
+
+| Group | Latest | Median | Gap |
+|---|---|---|---|
+| All companies | 15.7% | 15.9% | −0.2pp |
+| Manufacturing | 14.1% | 14.2% | −0.1pp |
+| Services ex-IT | 18.5% | 19.6% | −1.1pp (Q1 FY27 was 20.9%) |
+| IT | 22.8% | 24.8% | −2.0pp (flat at 21–23% since FY23) |
+
+Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.png): margins are at their 12-year median across all listed companies; only IT sits clearly below its history.
+
+**e) Data notes.** The company sample changes every quarter (services from ~450 to ~1,000 companies), so levels across years are not strictly like-for-like. Services' share of total sales rose from ~10% to ~16%; services earn higher margins, so the mix alone lifts the total a little. Services ex-IT is volatile: telecom AGR provisions took it to −16% in Q2 FY20.
+
+**f) Meaning.** The kept finding (I10) now holds for the broad market (I22): no depressed margins to recover for FY28. IT is the only group below its history, and that is structural (since FY23), not a cyclical dip.
+
+**g) Sai's reaction:** *(to add)*
