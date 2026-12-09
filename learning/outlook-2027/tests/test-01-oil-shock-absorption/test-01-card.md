@@ -1,6 +1,6 @@
 # Test 01: Who absorbed the 2026 oil shock, and who gets the benefit if crude falls?
 
-*Run 9 Dec 2026. Pillar 4 (crude) → 6 (fiscal), 5 (inflation/RBI), 2 (earnings). Tests cross-link X9. Workbook: [test-01-data.xlsx](test-01-data.xlsx) (blue = typed from source, black = formula). Build script: [build-test-01.py](build-test-01.py).*
+*Run 9 Dec 2026. Pillar 4 (crude) → 6 (fiscal), 5 (inflation/RBI), 2 (earnings). Tests cross-link X9. Workbook: [test-01-data.xlsx](test-01-data.xlsx). Each sheet opens with a grey box (what the sheet does) and a yellow row (how each column is calculated). The *Worked_example* sheet does petrol, Oct 2026 by hand, step by step. Blue = typed from source, black = formula. Build script: [build-test-01.py](build-test-01.py).*
 
 ## In plain English: what we did, step by step
 

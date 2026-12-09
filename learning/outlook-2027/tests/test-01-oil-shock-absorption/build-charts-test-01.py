@@ -3,8 +3,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 OUT='/mnt/project-files/learning/outlook-2027/tests/test-01-oil-shock-absorption/charts/'
 wb=openpyxl.load_workbook('/tmp/work/recalc/test-01-data.xlsx',data_only=True)
-mc=[r for r in wb['Monthly_calc'].iter_rows(min_row=2,max_row=22,values_only=True)]
-mi=[r for r in wb['Monthly_inputs'].iter_rows(min_row=2,max_row=22,values_only=True)]
+mc=[r for r in wb['Monthly_calc'].iter_rows(min_row=11,max_row=31,values_only=True)]
+mi=[r for r in wb['Monthly_inputs'].iter_rows(min_row=11,max_row=31,values_only=True)]
 months=[r[0].replace('*','') for r in mi]
 BLUE,ORANGE,AQUA='#257de0','#f47230','#00b894'; TXT,TXT2,GRID='#191919','#666666','#e6e6e6'
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.edgecolor':GRID,'axes.labelcolor':TXT2,'xtick.color':TXT2,'ytick.color':TXT2,'axes.spines.top':False,'axes.spines.right':False})
@@ -33,7 +33,7 @@ fig.text(0.01,0.005,'Cost = international petrol/diesel price x INR. "Got" = Del
 fig.tight_layout(rect=(0,0.06,1,0.95)); fig.savefig(OUT+'chart1-cost-vs-realisation.png',dpi=200); plt.close(fig)
 
 # Chart 2: who paid, share of cost rise (product-cost view)
-d=[r for r in wb['Decomposition'].iter_rows(min_row=4,values_only=True) if r[0]]
+d=[r for r in wb['Decomposition'].iter_rows(min_row=11,max_row=34,values_only=True) if r[0]]
 pick=[(p,per) for p in ['Petrol','Diesel'] for per in ['Apr-Jun 26 (Q1)','Oct-26']]
 rows=[]
 for p,per in pick:
@@ -58,7 +58,7 @@ fig.text(0.01,0.01,'Share of the rise in fuel cost per litre vs Jan-Feb 2026 (pr
 fig.tight_layout(rect=(0,0.04,1,0.93)); fig.savefig(OUT+'chart2-who-paid.png',dpi=200); plt.close(fig)
 
 # Chart 3: reverse test
-sc=[r for r in wb['Scenarios'].iter_rows(min_row=4,max_row=9,values_only=True)]
+sc=[r for r in wb['Scenarios'].iter_rows(min_row=11,max_row=16,values_only=True)]
 fig,ax=plt.subplots(figsize=(9,4.4))
 cr=[r[0] for r in sc][::-1]; val=[r[3] for r in sc][::-1]
 xs=range(len(cr))
