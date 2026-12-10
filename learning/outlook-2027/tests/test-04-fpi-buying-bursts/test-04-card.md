@@ -29,6 +29,7 @@
 | [chart4-primary-vs-secondary.png](charts/chart4-primary-vs-secondary.png) | Each burst split into exchange buying and new issues | Nov 2026 is 93% exchange buying. Aug 2020 was the IPO/QIP rush (61% primary). |
 | [chart5-flows-after-bursts-secondary.png](charts/chart5-flows-after-bursts-secondary.png) | Next-12-month flows, all vs exchange only | On the exchange, buying continued after 3 of 5 bursts. In 2017 and 2019 only new-issue buying kept the total positive. |
 | [chart6-old-vs-new-burst-size.png](charts/chart6-old-vs-new-burst-size.png) | Each burst's size on the old yardstick (from zero) and the new one (from the 3-year average) | Feb 2012 and Mar 2016 are no longer bursts; Nov 2026 gets bigger (3.7× → 4.0σ). |
+| [chart8-normal-range-band.png](charts/chart8-normal-range-band.png) | Monthly flows in US$ with the normal range shaded (3-year average ± 2 swings), plus zooms on Feb 2012 and Nov 2026 | A burst is a bar that pokes out above the band. Feb 2012 clears the old line but stays inside the band; Nov 2026 clears it by a mile because the band sat low after years of selling. |
 | [chart7-after-bursts-mean-adjusted.png](charts/chart7-after-bursts-mean-adjusted.png) | What followed, with the dropped bursts greyed | Feb 2012, the best flow year, drops out; among the 4 left, India beat EM in 2. |
 
 ---
