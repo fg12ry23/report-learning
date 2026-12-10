@@ -67,6 +67,24 @@ Ex-financials PAT/revenue: FY24 8.9%, FY25 8.5%, FY26 9.1%, FY27E 8.6%, FY28E 9.
 - Financials are about a third of the growth at ~14–15% a year: a separate check (credit growth, lending margins, credit costs).
 - So step 2 (drivers) should cover: (1) banks and NBFCs, (2) the core (autos, industrials incl. transport, healthcare, telecom), (3) the OMC bounce as a one-off.
 
+## B4. EBITDA layer (11 Dec): is the core's +20% a margin story?
+*EBITDA by sub-sector added to the same CSV (two bases, ₹ mn), checked against the sheet's totals (all within ±3). Financials excluded throughout, as in Sai's margin table (its "Total" is ex-financials). Margin = EBITDA ÷ revenue, same-year sums (matches Sai's table: FY28E 18.3%, FY29E 18.9%).*
+
+| Group (ex-financials) | | FY19 | FY20 | FY21 | FY22 | FY23 | FY24 | FY25 | FY26 | FY27E | FY28E | FY29E |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| All ex-fin | EBITDA margin % | 16.1 | 16.1 | 19.6 | 18.3 | 15.1 | 17.9 | 17.6 | 18.2 | 17.0 | 18.3 | 18.9 |
+| Core (ex energy, OMCs, metals) | EBITDA margin % | 18.0 | 19.6 | 21.9 | 20.5 | 18.8 | 20.4 | 21.0 | 20.4 | 19.9 | 20.8 | 21.2 |
+| Goods-making core (autos, cement, chemicals, discretionary, staples, healthcare, industrials incl. transport) | EBITDA margin % | 14.5 | 15.0 | 16.5 | 15.0 | 14.4 | 16.3 | 16.5 | 15.7 | 14.9 | 16.0 | 16.4 |
+
+**Core growth, % (FY26 / FY27E / FY28E / FY29E):** sales 11.4 / 18.3 / 12.6 / 11.2; EBITDA 7.8 / 16.0 / 17.2 / 13.4; PAT 7.8 / 17.7 / 20.2 / 15.7.
+**Goods-making core:** sales 11.9 / 18.7 / 13.4 / 11.6; EBITDA 6.2 / 12.8 / 21.2 / 14.8; PAT −0.5 / 20.1 / 24.2 / 15.7.
+
+**What it changes:**
+- **Correction to B/B2:** "sales below nominal GDP" is true only for the total, which is dragged by energy and OMC sales falling with crude. Core sales grow 12.6% in FY28E, above nominal GDP (~10%). So the core ask is topline *and* margin, not margin alone.
+- **Core FY28E +20% PAT splits roughly into:** sales ~12.6% + margin ~4–5% (EBITDA margin +0.9pp) + below-EBITDA ~2.5% (PAT/EBITDA 50.8% → 52.0%: interest, depreciation, tax falling relative to EBITDA).
+- **The margin assumed is high but not unprecedented:** core 20.8% vs a 20.4% median since FY19 and a 21.9% peak (FY21). The goods-making core goes 14.9% → 16.0% → 16.4%, i.e. back to the FY24–25 highs (16.3–16.5%) after a dip in FY26–27. So consensus assumes the FY27 dip reverses and margins return to the top of their recent range, not a new record.
+- **How this fits our RBI evidence:** RBI says margins are at their median *now* and slipping slightly ex-refiners, with costs outrunning prices. Consensus needs the goods-making core back at the top of its range by FY28. Our evidence says no price tailwind for that yet; it does not say it is impossible.
+
 ## C. Bloomberg data needed (tied to each claim)
 
 | # | Claim it supports | Data | Bloomberg (suggested) | Priority |
