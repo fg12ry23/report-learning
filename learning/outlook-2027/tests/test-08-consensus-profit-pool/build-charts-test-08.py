@@ -145,3 +145,27 @@ ax.set_xticks(range(len(lab))); ax.set_xticklabels(lab); ax.set_ylim(0,5.5); sty
 title(fig,'NSE200 profits as a share of the economy: flat for three years, rising in consensus','NSE200 PAT / nominal GDP (MoSPI, 2022-23 base). Hollow = consensus PAT, with nominal GDP\nassumed to grow 10% a year from FY27.',src='Source: Bloomberg consensus (BEST), NSE200; MoSPI; analysis Test 08. E = estimate.')
 fig.savefig(OUT+'chart9-profits-share-of-gdp.png',dpi=200); plt.close(fig)
 print('chart9', [round(x,2) for x in v])
+
+# 10 Exhibit 4 for the section: FY28E PAT growth by non-financial sector
+sums={}
+for r in csv.DictReader(open(HERE+'/raw/nse200_pat_revenue_bloomberg.csv')):
+    k=(r['series'],r['basis'][:3],r['sub_sector'])
+    sums[k]={c:float(v) for c,v in r.items() if c.startswith('FY') and v}
+names={'Auto Comps':'Auto components','Automobiles':'Autos','Communication':'Telecom','Health Care':'Healthcare','Transport & Logistics':'Logistics','Utility Equipment':'Power equipment','Discretionary':'Consumer discretionary','Staples':'Consumer staples','Real Estate':'Real estate'}
+rowsx=[]
+for (ser,b,sub),vals in sums.items():
+    if ser!='PAT' or b!='bas' or sub in ('Banks','NBFC','Insurance','OMCs','Digital'): continue
+    e=sums[('PAT','end',sub)]; 
+    if vals.get('FY27',0)<=0: continue
+    eb=sums[('EBITDA','bas',sub)]; rv=sums[('Revenue','bas',sub)]
+    up=eb['FY28']/rv['FY28']>eb['FY27']/rv['FY27']
+    rowsx.append((names.get(sub,sub),100*(e['FY28']/vals['FY27']-1),up))
+rowsx.sort(key=lambda t:t[1])
+fig,ax=plt.subplots(figsize=(9,6.2)); fig.subplots_adjust(top=0.83,bottom=0.09,left=0.24,right=0.95)
+for i,(n,g,up) in enumerate(rowsx):
+    ax.barh(i,g,height=0.65,color=BLUE if g>=19.5 else GREY); ax.text(g+0.8 if g>=0 else g-0.8,i,f'{g:.0f}%',va='center',ha='left' if g>=0 else 'right',fontsize=9,color=TXT)
+ax.axvline(20,color=TXT2,lw=0.8,ls=':'); ax.text(20.5,len(rowsx)-0.4,'20%',fontsize=8,color=TXT2)
+ax.set_yticks(range(len(rowsx))); ax.set_yticklabels([r[0] for r in rowsx]); style(ax,'x'); ax.set_xlabel('FY28E PAT growth, %'); ax.set_xlim(min(0,min(r[1] for r in rowsx))-8,65)
+title(fig,'Most domestic sectors need 20%+ profit growth in FY28','NSE200 consensus PAT growth, FY28E, non-financial sectors. Blue = about 20% or more.\nExcludes OMCs (+250%, recovery from FY27) and new-age digital (small base).')
+fig.savefig(OUT+'chart10-fy28-growth-by-sector.png',dpi=200); plt.close(fig)
+print('chart10',[(n,round(g,1),up) for n,g,up in rowsx])

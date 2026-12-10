@@ -260,6 +260,12 @@ Another way to see the ask is against the size of the economy. Over the last thr
 
 *Exhibit 4: NSE200 profits as a share of the economy: flat for three years, rising in consensus* - tests/test-08-consensus-profit-pool/charts/chart9-profits-share-of-gdp.png. NSE200 PAT / nominal GDP (MoSPI 2022-23 base): FY23 3.6%, FY24 4.2%, FY25 4.1%, FY26 4.2%, FY27E 4.4%, FY28E 4.6%, FY29E 4.7%; nominal GDP +10% a year assumed from FY27. Goods-making margin FY23 14.4% -> FY24 16.3% (Test 08 Step 6).
 
+### Para 6 (draft v2, 11 Dec: angle A, breadth) + Exhibit 4
+
+What makes FY28 demanding is not any one sector, but how many of them have to deliver at the same time. Ten of the sixteen non-financial sectors in the NSE200 are expected to grow profits by about 20% or more, from autos and cement to healthcare, industrials and real estate (Exhibit 4). Some of this is recovery - margins in autos and cement would still be below their FY24-25 peaks - but it needs demand, pricing and costs to turn in their favour at about the same time. In a normal year some sectors beat and others fall short, and consensus is leaving little room for the second.
+
+*Exhibit 4: Most domestic sectors need 20%+ profit growth in FY28* - tests/test-08-consensus-profit-pool/charts/chart10-fy28-growth-by-sector.png. NSE200 consensus PAT growth FY28E by non-financial sector (excl. OMCs +250% and new-age digital, small base). >=~20%: telecom 58, logistics 46, real estate 33, auto comps 28, autos 28, healthcare 24, industrials 24, cement 22, chemicals 20, discretionary 20. Autos EBITDA margin FY28E 12.3% vs FY25 14.1%; cement 16.0% vs FY24 17.5%.
+
 ### Other angles for para 6 (11 Dec, for Sai to pick)
 A. Breadth: FY28E EBITDA margins up in 14 of 18 non-financial sectors; 9 sectors (autos, auto comps, cement, chemicals, telecom, healthcare, industrials, real estate, logistics; ~21% of FY27E PAT) need 20%+ PAT growth at the same time. Autos and cement margins still below FY24-25 peaks, so the ask there is recovery, not record.
 B. Estimate track record: how FY28 consensus has moved through 2026 (needs Bloomberg BEST_EPS history for NSE200, monthly), to show whether it is being cut already.
