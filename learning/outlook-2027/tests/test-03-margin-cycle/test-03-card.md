@@ -248,3 +248,31 @@ Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.pn
 **e) What this means (the defence of 3b).** The "right" sector boundary (refiners as manufacturers) gives the wrong answer with WPI weights, because the true external cost (imported crude) is missing. Counting refined fuel as an input is, in effect, our proxy for imported crude reaching factories. That is why 3b tracks margins (0.51) and 3e does not (0.00). So 3b stays, and the defence is now empirical as well as conceptual. The size caveat from 3d stands: the official PPIs say the squeeze on the average manufacturer is smaller (about flat, or −2pp ex-oil), because 3b's fuel share (37%) is higher than factories' real fuel cost share.
 
 **f) Sai's reaction:** *(to add)*
+
+
+## 15. Follow-up 3f (10 Dec 2026): manufacturing margins without refiners
+*Sai, 10 Dec: "see if petroleum products line is there". It is.*
+
+**a) Question.** For refiners oil is a product; for every other manufacturer it is a cost. RBI's manufacturing total includes refiners, so does 3b still track margins once they are taken out?
+
+**b) Data and why.** RBI DBIE, "Performance of Listed Non-Government Non-Financial Companies according to Industry", row *Petroleum Products*: sales (Table 5A) and operating profits to sales (Table 5B), all 50 quarters Q1 FY15 to Q2 FY27 (`raw/rbi_industry_petroleum_q.csv`). The manufacturing totals in this table match the sector-wise file used in 3b exactly in every quarter. Government refiners (IOC, BPCL, HPCL) are not in RBI's non-government sample, so the line is 15–24 private refiners, 10–22% of manufacturing sales (about 12% now).
+
+**c) Steps.** Refiners' profit = sales × margin; ex-refiner margin = (manufacturing profit − refiners' profit) / (manufacturing sales − refiners' sales); change vs a year ago; same 3b test. Sheet *Spread_vs_exRefiners*; script `build-test-03f-ex-refiners.py`.
+
+**d) Results.**
+
+| | All manufacturing (3b) | Manufacturing ex-refiners |
+|---|---|---|
+| Deep squeeze quarters: margin fell | 7 of 9 (avg −1.2pp) | **7 of 9** (avg −1.2pp) |
+| Tailwind quarters: margin rose/held | 8 of 11 | 7 of 11 |
+| Correlation, spread vs margin change | 0.50 | 0.43 |
+| Margin, Q2 FY27 vs 12-yr median | 14.1% vs 14.2% | 14.3% vs 14.2% |
+| Margin change, Q1 / Q2 FY27 | −0.05 / −0.07pp | −0.13 / −0.25pp |
+
+- 3b's squeeze signal holds ex-refiners: same 7 of 9 hit rate, same average fall. The fit is a little looser (0.43), but still clearly positive.
+- Refiners have flattered the FY27 total slightly: without them margins fell a bit more (−0.25pp in Q2). Still small; companies are still passing costs on.
+- The kept finding (I10, margins at their 12-year median) holds ex-refiners too.
+
+**e) Meaning for the defence.** 3b now holds up three ways: it tracks margins (0.50), the "correct" refined-fuel-as-output version does not (3e, 0.00), and it still works on manufacturers who buy fuel rather than sell it (3f, 7 of 9). The open caveat is size (3d): the official PPIs say the current squeeze is smaller than 3b shows.
+
+**f) Sai's reaction:** *(to add)*

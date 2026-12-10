@@ -27,6 +27,7 @@
 | I17 | Since 2021 foreigners buy new paper and sell old | 04 | High | New |
 | I21 | Costs are outrunning factory prices again (spread −5 to −8pp); +80bp FY28 isn't showing in prices | 03 (3b) | Medium | Revised 10 Dec: size overstated (see I29) |
 | I30 | Our 3b split holds up: moving refined fuel to output breaks the link to margins (corr 0.51 → 0.00) because WPI barely weights imported crude | 03 (3e) | Medium | New |
+| I31 | The 3b squeeze signal holds without refiners (7 of 9, corr 0.43); ex-refiner margins slightly weaker in FY27 (−0.25pp) | 03 (3f) | Medium | New |
 | I29 | Official output vs input PPIs show a much smaller squeeze: +0.8pp all mfg, ≈ −2pp ex-oil (Mar–Oct 2026) vs our −8.3pp | 03 (3d) | Low-medium (trial index, 8 months) | New |
 | I22 | All listed companies' margin is at its 12-year median too (15.7% vs 15.9%) | 03 (3c) | High | New |
 | I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
@@ -135,6 +136,13 @@ Mar to Oct 2026: OPPI manufacturing +8.0% vs trial IPPI manufacturing +7.2% (spr
 Moving refined fuel (WPI Mineral oils) to output flips today's spread to +3 to +6.5pp, calls 2022 harmless, and has zero correlation with RBI margin changes (3b: 0.51; deep-squeeze hit rate 4 of 12 vs 7 of 9). WPI weights follow domestic production, so imported crude is almost absent; counting refined fuel as an input is what brings the oil cost in.
 - *Backed by:* Test 03 follow-up 3e, chart 8
 - *Confidence:* Medium (12 years, overlapping quarters)
+- *Pillars:* 3, 4
+- *Status:* New; awaiting Sai
+
+**I31. 3b also works for manufacturers who buy fuel rather than sell it.**
+RBI's Petroleum Products line (private refiners, ~12% of manufacturing sales) taken out: in deep-squeeze quarters ex-refiner margins fell 7 of 9 times (same as with refiners), correlation 0.43 (vs 0.50). FY27: ex-refiner margins −0.13 / −0.25pp vs −0.05 / −0.07pp total, so refiners cushioned the total a little. Level 14.3% vs 14.2% median, so I10 holds.
+- *Backed by:* Test 03 follow-up 3f (RBI industry tables 5A/5B)
+- *Confidence:* Medium
 - *Pillars:* 3, 4
 - *Status:* New; awaiting Sai
 

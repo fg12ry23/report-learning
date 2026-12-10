@@ -332,3 +332,9 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Result:** the 3e spread says today is a tailwind (+3 to +6.5pp) and 2022 was harmless; correlation with RBI margin change 0.00 vs 0.51 for 3b. Reason: WPI weights follow domestic production, so imported crude is nearly absent (0.7 of 100); with refined fuel on the output side, oil shocks look like price gains, not costs.
 **Lesson 59 (provisional):** Check what a weight measures before reclassifying. A "more correct" boundary can be worse if the weights leave out the real cost (here, imported crude). Let the outcome series (margins) be the referee.
 **Sai's reaction:** *(pending)*
+
+## 10 Dec 2026: Test 03f, margins without refiners
+**Sai's ask:** check whether RBI has a petroleum products line, to strip refiners out of manufacturing.
+**Result:** it does (industry tables 5A/5B; private refiners only, ~12% of manufacturing sales). Without them, 3b's squeeze signal is unchanged (7 of 9 quarters margins fell) and the correlation dips from 0.50 to 0.43. FY27 ex-refiner margins slipped a little more (−0.25pp in Q2), so refiners slightly cushioned the total.
+**Lesson 60 (provisional):** When a proxy is challenged, test it on the cleanest version of the outcome too. If the signal survives, you can defend it with evidence, not just logic.
+**Sai's reaction:** *(pending)*
