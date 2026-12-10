@@ -219,7 +219,17 @@ Return arithmetic: now = P/E on FY28 × FY28 EPS; target = m × FY29 EPS. Return
 Our own tests use December trailing EPS (roughly Oct–Sep), not fiscal years. Fine for base rates and 5-year comparisons; for the target itself use Bloomberg fiscal-year consensus.
 
 ## D. Draft text
-### Title, lead-in and para 1 (draft v4, 11 Dec: "humanise")
+### Heading and paras 1-2 (draft v5, 11 Dec: rewritten in the house voice of the Jan 2025 / Jan 2026 outlooks)
+
+**THE EARNINGS FRONT - NOT MUCH LEFT IN MARGINS**
+
+First, some context. In our 2026 outlook we noted that FY27 estimates were building in 16% PAT growth on revenue growth of about 10%, with margins doing much of the work after a contraction in FY26. A year on, FY27 is now tracking at 14% PAT growth on 18% revenue growth. The topline turned out much stronger than expected, but mostly on price, as crude and other commodities ran up through the year, and the margin expansion that was being factored in has not come through.
+
+That said, companies have handled the cost pressure better than one would have feared. Input costs rose sharply in 2026, yet listed manufacturers largely held on to their margins by passing the costs on to customers. Their operating margins in the first half of FY27 were flat on a year ago, even as raw materials took their highest share of sales in over a decade. This shows pricing power has held up, but it also means there is little room left in margins to drive the next leg of earnings growth.
+
+*Data: Jan 2026 outlook (FY27E revenue 10.3%, PAT 16%); NSE200 consensus now FY27E revenue 18.4%, PAT 13.9% (Sai's Bloomberg file); RBI listed manufacturers H1 FY27 margin flat y/y. Exhibit 1 (margin change vs the input-output price gap, annual) follows para 2 or 3.*
+
+### Title, lead-in and para 1 (draft v4, superseded)
 
 **Earnings: the easy part is done**
 
