@@ -7,6 +7,12 @@
 ## A. The story in one breath (revised 11 Dec after Sai's NSE200 data; no targets in this section)
 Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales only 7.7% and 8.4% (ex-financials 6.5% and 7.6%), below nominal GDP. So FY28 is a margin story: EBITDA margin +129bp to 18.3%, then +57bp to 18.9%, the second-highest in the series after FY21, and spread across almost every sector. That is the same set-up as FY26, when +225bp of margin was baked in and PAT growth was later cut from 18% to ~13%. Our evidence says the margin is not coming: margins are already at their 12-year median, raw materials take a record share of sales, and input costs are rising faster than output prices, including for manufacturers without refiners. Without the margin, FY28 looks like a high-single to low-double digit year, which is also what history says is normal (EPS ≈ nominal GDP; profits already a record share of GDP).
 
+## A5. Two sources only (11 Dec, Sai: "isn't it getting muddly?")
+- **NSE200 (Sai's Bloomberg file):** everything about profits: growth, who carries it, the margin path, what-if table, and profits vs the economy.
+- **RBI (listed manufacturers, annual):** only the margin story: margins at their 12-year median, and margins falling when input costs outrun output prices.
+- **Dropped from the section** (kept in Tests 05 as background): Nifty 50 EPS base rate, Nifty 500 profit/GDP.
+- **Replacement for the base-rate point, same universe:** NSE200 PAT ÷ nominal GDP (MoSPI 2022-23 base): FY24 4.2%, FY25 4.1%, FY26 4.2% (flat for three years); consensus takes it to ~4.6% in FY28E and ~4.7% in FY29E, assuming nominal GDP +10% a year. I.e. profits must outgrow the economy by ~5pp a year for two more years after three years of keeping pace. Only FY24–FY29E used (recent years, so the today's-companies bias is small).
+
 ## A4. The section in layers (11 Dec)
 
 **Level 1 (one line).** Indian companies have done the easy part; next year's earnings need everything to go right at once, so expect good, not great, growth.
