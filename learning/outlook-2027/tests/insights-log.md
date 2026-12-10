@@ -38,6 +38,8 @@
 | I25 | Nov 2026 role swap: FPIs +₹156k cr, funds −₹22k cr (first net selling since Apr 2023) | 06 | High (one month) | New |
 | I26 | The 2026 de-rating was cancelled by higher bond yields: gap vs 10y flat Dec→Oct, worse after Nov | 07 | High | New |
 | I27 | Like for like, the Nifty is in the bottom quarter vs bonds (gap −2.64pp, 26th percentile since Mar 2021) | 07 | High | New |
+| I32 | FY28E consensus: financials ~⅓ of growth, OMC bounce 2pp; the core must go from +8% (FY26) to +18% / +20% PAT | 08 | High (consensus arithmetic) | New |
+| I33 | Core margins in consensus return to the top of their range (goods-makers 16.0–16.4% vs FY25 16.5%), not a record; core sales +12.6% | 08 | High (arithmetic) | New |
 | I28 | Low gaps have meant weaker next-year returns; today points to positive but below-average, not a crash | 07 | Low-medium (overlapping windows) | New |
 
 ---

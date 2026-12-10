@@ -30,6 +30,7 @@ Go slowly. Before starting a test, be clear on: **what we want to test, what dat
 | 05 | Is 16–18% FY28 EPS growth a stretch? Base rate of 16%+ Nifty EPS growth (P/E route), EPS vs nominal GDP, profit share of GDP | 2 → 5, 3 | **Done 9 Dec**; awaiting Sai's review | [test-05-eps-growth-base-rate](test-05-eps-growth-base-rate/) |
 | 06 | Who absorbed whom? Mutual fund buying vs FPI selling, SIP growth and stoppage ratio (NSDL, SEBI, AMFI) | 7 → 1 | **Done 9 Dec**; awaiting Sai | [test-06-domestic-vs-foreign-flows](test-06-domestic-vs-foreign-flows/) |
 | 07 | Is the Nifty cheap against bonds? Earnings yield minus 10-year G-sec since 1999 (NSE, RBI) | 7 → 1, 2 | **Done 9 Dec**; awaiting Sai | [test-07-equity-risk-premium](test-07-equity-risk-premium/) |
+| 08 | What NSE200 consensus bakes in for FY27–29 and who carries it (Bloomberg via Sai) | 2 → 3 | **Done 11 Dec**; awaiting Sai | [test-08-consensus-profit-pool](test-08-consensus-profit-pool/) |
 
 Tests 01 → 02 → 03 are the **crude chain**: together they test the baseline's claim that crude is the master variable for 2027.
 

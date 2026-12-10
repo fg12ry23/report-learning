@@ -1,0 +1,100 @@
+# Charts for Test 08. Reads the cached values in test-08-data.xlsx (after LibreOffice recalculation).
+import os, openpyxl, matplotlib
+matplotlib.use('Agg'); import matplotlib.pyplot as plt
+HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+'/charts/'; os.makedirs(OUT,exist_ok=True)
+wb=openpyxl.load_workbook(HERE+'/test-08-data.xlsx',data_only=True)
+BLUE,ORANGE,AQUA,YEL,GREY='#257de0','#f47230','#00b894','#f2a600','#b5b5b5'; TXT,TXT2,GRID='#191919','#666666','#e6e6e6'
+plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.edgecolor':GRID,'axes.labelcolor':TXT2,'xtick.color':TXT2,'ytick.color':TXT2,'axes.spines.top':False,'axes.spines.right':False})
+def style(ax,axis='y'): ax.grid(axis=axis,color=GRID,lw=0.8); ax.set_axisbelow(True); ax.spines['left'].set_visible(False); ax.tick_params(length=0)
+def title(fig,t,s,src='Source: Bloomberg consensus (BEST), NSE200, via the Earnings Driver file; analysis Test 08. E = consensus estimate.'):
+    fig.text(0.01,0.97,t,fontsize=13,weight='bold',color=TXT,va='top'); fig.text(0.01,0.905,s,fontsize=10,color=TXT2,va='top')
+    fig.text(0.01,0.015,src,fontsize=8,color=TXT2)
+def rows(sheet,r0,r1,ncol): ws=wb[sheet]; return [[ws.cell(r,c).value for c in range(1,ncol+1)] for r in range(r0,r1+1)]
+def shade_est(ax,labels):
+    i=[k for k,l in enumerate(labels) if l.endswith('E')][0]; ax.axvspan(i-0.5,len(labels)-0.5,color='#f4f4f4',zorder=0,lw=0)
+    ax.text(i-0.4,ax.get_ylim()[1]*0.97,'Consensus',fontsize=8,color=TXT2,va='top')
+
+# 1 headline
+d=rows('Step1_Headline',9,16,3)   # FY22..FY29E
+lab=[r[0] for r in d]; x=range(len(d)); w=0.38
+fig,ax=plt.subplots(figsize=(10,5)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.98)
+ax.bar([i-w/2 for i in x],[r[1]*100 for r in d],w,color=GREY,label='Sales growth')
+ax.bar([i+w/2 for i in x],[r[2]*100 for r in d],w,color=BLUE,label='Profit (PAT) growth')
+for i,r in enumerate(d):
+    if lab[i] in('FY28E','FY29E','FY27E'):
+        ax.text(i-w/2,r[1]*100+0.6,f'{r[1]*100:.1f}',ha='center',fontsize=9,color=TXT2); ax.text(i+w/2,r[2]*100+0.6,f'{r[2]*100:.1f}',ha='center',fontsize=9,color=TXT,weight='bold')
+ax.set_xticks(list(x)); ax.set_xticklabels(lab); ax.set_ylim(0,55); style(ax); ax.set_ylabel('% a year'); shade_est(ax,lab)
+ax.legend(frameon=False,loc='upper right')
+title(fig,'Step 1. Consensus has NSE200 profits growing about twice as fast as sales in FY28-29E','Total NSE200, all sectors. FY28E: profits +15.3% on sales +7.7%. FY29E: +12.5% on +8.4%.')
+fig.savefig(OUT+'chart1-sales-vs-profit-growth.png',dpi=200); plt.close(fig)
+
+# 2 contribution FY28E
+ws=wb['Step2_Contribution']; g=[(ws.cell(r,1).value,ws.cell(r,6).value) for r in range(8,22)]
+fin={'Banks','NBFCs & insurance'}; com={'OMCs','Energy ex-OMCs','Metals'}
+g.sort(key=lambda t:t[1])
+fig,ax=plt.subplots(figsize=(10,6)); fig.subplots_adjust(top=0.82,bottom=0.1,left=0.27,right=0.97)
+cols=[BLUE if n in fin else (ORANGE if n in com else AQUA) for n,_ in g]
+ax.barh([n for n,_ in g],[v for _,v in g],color=cols,height=0.65)
+for i,(n,v) in enumerate(g): ax.text(v+(0.05 if v>=0 else -0.05),i,f'{v:.1f}',va='center',ha='left' if v>=0 else 'right',fontsize=9,color=TXT)
+ax.axvline(0,color=TXT2,lw=0.8); style(ax,'x'); ax.set_xlabel('Points of total PAT growth (total = 15.3)'); ax.set_xlim(-1,4.4)
+from matplotlib.patches import Patch
+ax.legend(handles=[Patch(color=BLUE,label='Financials: 5.5pp (36%)'),Patch(color=ORANGE,label='Commodities: 1.7pp, all from the OMC bounce'),Patch(color=AQUA,label='Core: 8.1pp')],frameon=False,loc='lower right',fontsize=9)
+title(fig,'Step 2. Who adds the 15.3% of FY28E profit growth','Each bar = the sector group\'s increase in PAT / total FY27E PAT. Bars add up to 15.3. OMCs only bounce back from an FY27E crash.')
+fig.savefig(OUT+'chart2-who-carries-fy28.png',dpi=200); plt.close(fig)
+
+# 3 slices PAT growth
+d=rows('Step3_Slices',11,16,6)  # FY24..FY29E
+lab=[r[0] for r in d]; x=range(len(d)); w=0.26
+fig,ax=plt.subplots(figsize=(10,5)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.98)
+for k,(col,c,nm) in enumerate([(1,BLUE,'Financials'),(2,ORANGE,'Commodities (energy, OMCs, metals)'),(3,AQUA,'Core (everything else)')]):
+    ax.bar([i+(k-1)*w for i in x],[r[col]*100 for r in d],w,color=c,label=nm)
+for i,r in enumerate(d): ax.text(i+w,r[3]*100+0.7,f'{r[3]*100:.0f}',ha='center',fontsize=9,color=TXT,weight='bold')
+ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(list(x)); ax.set_xticklabels(lab); ax.set_ylim(-20,42); style(ax); ax.set_ylabel('PAT growth, %'); shade_est(ax,lab)
+ax.legend(frameon=False,loc='upper right',fontsize=9)
+title(fig,'Step 3. The core has to go from +8% profit growth in FY26 to +18% and +20%','PAT growth by slice, NSE200. Core = everything except financials, energy, OMCs and metals\n(autos, industrials, telecom, healthcare, IT, consumer, utilities, cement, chemicals, real estate).')
+fig.savefig(OUT+'chart3-profit-growth-by-slice.png',dpi=200); plt.close(fig)
+
+# 4 sales growth by slice
+d=rows('Step4_Sales',11,16,6)
+fig,ax=plt.subplots(figsize=(10,5)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.98)
+for k,(col,c,nm) in enumerate([(3,AQUA,'Core'),(2,ORANGE,'Commodities'),(5,GREY,'Total NSE200')]):
+    ax.bar([i+(k-1)*w for i in x],[r[col]*100 for r in d],w,color=c,label=nm)
+for i,r in enumerate(d):
+    ax.text(i-w,r[3]*100+0.5,f'{r[3]*100:.1f}',ha='center',fontsize=8,color=TXT); ax.text(i+w,r[5]*100+0.5,f'{r[5]*100:.1f}',ha='center',fontsize=8,color=TXT2)
+ax.axhspan(9.5,10.5,color=YEL,alpha=0.25,lw=0,label='Nominal GDP ~10%')
+ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(list(x)); ax.set_xticklabels(lab); ax.set_ylim(-5,26); style(ax); ax.set_ylabel('Sales growth, %'); shade_est(ax,lab)
+ax.legend(frameon=False,loc='upper left',fontsize=9)
+title(fig,'Step 4. Total sales look weak in FY28E only because commodity sales fall','Sales growth by slice. Core sales grow 12.6% in FY28E, above nominal GDP; commodities -1.2% as crude-linked prices ease.')
+fig.savefig(OUT+'chart4-sales-growth-by-slice.png',dpi=200); plt.close(fig)
+
+# 5 core bridge
+d=rows('Step5_Core_bridge',10,15,11)   # FY24..FY29E
+lab=[r[0] for r in d]; x=list(range(len(d)))
+fig,ax=plt.subplots(figsize=(10,5.2)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.98)
+pos=[0]*len(d); neg=[0]*len(d)
+for col,c,nm in [(7,GREY,'Sales growth'),(8,BLUE,'Wider / narrower EBITDA margin'),(9,YEL,'Below EBITDA (interest, depreciation, tax)')]:
+    vals=[r[col] for r in d]; bottoms=[pos[i] if v>=0 else neg[i] for i,v in enumerate(vals)]
+    ax.bar(x,vals,0.55,bottom=bottoms,color=c,label=nm,edgecolor='white',linewidth=1.5)
+    for i,v in enumerate(vals):
+        if v>=0: pos[i]+=v
+        else: neg[i]+=v
+for i,r in enumerate(d):
+    ax.plot(i,r[3]*100,'o',color=TXT,ms=7,zorder=5); ax.text(i+0.3,r[3]*100,f'PAT {r[3]*100:.0f}%',va='center',fontsize=9,color=TXT,weight='bold')
+ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_xlim(-0.6,len(d)-0.1); ax.set_ylim(-6,36); style(ax); ax.set_ylabel('Points of core PAT growth'); shade_est(ax,lab)
+ax.legend(frameon=False,loc='upper right',fontsize=9)
+title(fig,'Step 5. Core profit growth split into sales, margin and below EBITDA','Core = ex-financials, energy, OMCs, metals. FY28E: sales 13pp + margin 4.5pp + below EBITDA 2.7pp = 20%.\nMargins took growth away in FY26 and FY27E; consensus has them adding again from FY28E. Dot = PAT growth.')
+fig.savefig(OUT+'chart5-core-profit-bridge.png',dpi=200); plt.close(fig)
+
+# 6 margins
+d=rows('Step6_Margins',7,17,5); lab=[r[0] for r in d]; x=list(range(len(d)))
+med=[wb['Step6_Margins'].cell(19,c).value for c in (3,4)]
+fig,ax=plt.subplots(figsize=(10,5)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.86)
+for col,c,nm,m in [(2,AQUA,'Core',med[0]),(3,BLUE,'Goods-making core',med[1])]:
+    v=[r[col]*100 for r in d]
+    ax.plot(x[:8],v[:8],color=c,lw=2,marker='o',ms=5); ax.plot(x[7:],v[7:],color=c,lw=2,ls='--'); ax.plot(x[8:],v[8:],ls='none',marker='o',ms=5,mfc='white',color=c)
+    ax.axhline(m*100,color=c,lw=0.8,ls=':'); ax.text(len(d)-0.4,v[-1],f'{nm}\n{v[-1]:.1f}%',va='center',fontsize=9,color=TXT)
+    ax.text(0,m*100+0.15,f'median FY19-26: {m*100:.1f}%',fontsize=8,color=TXT2)
+ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylim(13,23.5); style(ax); ax.set_ylabel('EBITDA margin, %'); shade_est(ax,lab)
+title(fig,'Step 6. Consensus takes margins back to the top of their range, not to a new record','EBITDA / sales, NSE200 ex-financials. Core peak 21.9% (FY21); goods-making core peak 16.5% (FY25). Dashed = consensus.')
+fig.savefig(OUT+'chart6-core-margins.png',dpi=200); plt.close(fig)
+print('charts done')
