@@ -114,3 +114,14 @@ ax.set_xticks(range(len(blocks)+1)); ax.set_xticklabels([b[0] for b in blocks]+[
 title(fig,'A third of FY28 profit growth comes from financials; the rest leans on everyone else','Contribution to NSE200 consensus PAT growth in FY28E, percentage points.\n"All other companies" need profit growth of ~20%, up from 8% in FY26.')
 fig.savefig(OUT+'chart7-fy28-growth-in-four-blocks.png',dpi=200); plt.close(fig)
 print('chart7 done')
+
+# 8 Exhibit 3 for the section: goods-making core margin vs FY24-25 highs
+d=rows('Step6_Margins',7,17,5); lab=[r[0] for r in d]; x=list(range(len(d))); v=[r[3]*100 for r in d]
+fig,ax=plt.subplots(figsize=(9,5)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.95)
+ax.axhspan(min(v[5],v[6]),max(v[5],v[6]),color=BLUE,alpha=0.10,lw=0); ax.text(0,max(v[5],v[6])+0.08,'FY24-25 highs',fontsize=9,color=TXT2)
+ax.plot(x[:8],v[:8],color=BLUE,lw=2,marker='o',ms=5); ax.plot(x[7:],v[7:],color=BLUE,lw=2,ls='--'); ax.plot(x[8:],v[8:],ls='none',marker='o',ms=6,mfc='white',color=BLUE)
+for i in (7,8,9,10): ax.text(i,v[i]-0.32,f'{v[i]:.1f}',ha='center',fontsize=9,color=TXT,weight='bold' if i==9 else 'normal')
+ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylim(13.5,17.5); style(ax); ax.set_ylabel('EBITDA margin, %'); shade_est(ax,lab)
+title(fig,'Consensus takes margins of goods-making companies back to their FY24-25 highs','EBITDA / sales, NSE200 goods-making companies (autos, auto comps, cement, chemicals, consumer,\nhealthcare, industrials, logistics). Dashed = consensus.')
+fig.savefig(OUT+'chart8-goods-margins-back-to-highs.png',dpi=200); plt.close(fig)
+print('chart8 done')

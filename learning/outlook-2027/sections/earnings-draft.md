@@ -239,13 +239,20 @@ The bigger concern is that costs are still running ahead of prices. So far in FY
 
 ### Para 4 (draft v1, 11 Dec) + Exhibit 2
 
-**FY28: CONSENSUS HAS READ MURPHY BACKWARDS**
+**FY28: WHAT CAN GO RIGHT, MUST GO RIGHT**
 
 Against this backdrop, consensus expects NSE200 profits to grow 15% in FY28, a little faster than this year. At the headline level this does not look demanding, but the mix tells a different story. About a third of the growth comes from banks and NBFCs, and a good part of the rest from oil marketing companies recovering from a weak FY27 (Exhibit 2). Take these out, and the remaining companies need profit growth to rise from 8% in FY26 to about 20% in FY28. For that, consensus is counting on sales growing faster than the economy, margins going back to their FY24-25 highs, and lower interest and depreciation costs, all in the same year.
 
 **EXHIBIT 2: A third of FY28 profit growth comes from financials; the rest leans on everyone else.** Chart: tests/test-08-consensus-profit-pool/charts/chart7-fy28-growth-in-four-blocks.png (Test 08, sheet Step2_Contribution).
 
 *Data: NSE200 FY28E PAT +15.3%; financials 5.5pp, OMCs 2.0pp, other energy & metals −0.4pp, all other companies 8.2pp; core PAT +7.8% FY26 → +20.2% FY28E (Test 08).*
+
+### Para 5 (draft v1, 11 Dec) + Exhibit 3
+
+Of these, the margin assumption is the one we find hardest to back. For companies that make things, consensus has EBITDA margins rising by about 110bp in FY28 and back to their FY24-25 highs by FY29 (Exhibit 3). Those highs were reached when input costs were easing and companies held on to the price increases they had taken earlier. A repeat would need the same again - input prices coming off while companies keep this year's price increases. That is possible, but it is not something we would build in as the base case. The rest of the help is expected from lower interest and depreciation costs, which looks optimistic with rates having gone up in 2026 and companies spending more on new capacity.
+
+*Exhibit 3: Consensus takes margins of goods-making companies back to their FY24-25 highs* - tests/test-08-consensus-profit-pool/charts/chart8-goods-margins-back-to-highs.png. Goods-making core EBITDA margin: FY26 15.7%, FY27E 14.9%, FY28E 16.0%, FY29E 16.4%; FY24-25 16.3-16.5%. Source: NSE200, Bloomberg consensus.
+Check with Sai: the 2026 rate hikes and the capex pick-up are stated from the pillar notes; confirm before final.
 
 ### Title, lead-in and para 1 (draft v4, superseded)
 
