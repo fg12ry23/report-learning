@@ -257,7 +257,7 @@ Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.pn
 
 **b) Data and why.** RBI DBIE, "Performance of Listed Non-Government Non-Financial Companies according to Industry", row *Petroleum Products*: sales (Table 5A) and operating profits to sales (Table 5B), all 50 quarters Q1 FY15 to Q2 FY27 (`raw/rbi_industry_petroleum_q.csv`). The manufacturing totals in this table match the sector-wise file used in 3b exactly in every quarter. Government refiners (IOC, BPCL, HPCL) are not in RBI's non-government sample, so the line is 15–24 private refiners, 10–22% of manufacturing sales (about 12% now).
 
-**c) Steps.** Refiners' profit = sales × margin; ex-refiner margin = (manufacturing profit − refiners' profit) / (manufacturing sales − refiners' sales); change vs a year ago; same 3b test. Sheet *Spread_vs_exRefiners*; script `build-test-03f-ex-refiners.py`.
+**c) Steps.** Refiners' profit = sales × margin; ex-refiner margin = (manufacturing profit − refiners' profit) / (manufacturing sales − refiners' sales); change vs a year ago; same 3b test. Sheet *Spread_vs_exRefiners*; script `build-test-03f-ex-refiners.py`; chart [chart4a-price-spread-vs-margin-ex-refiners.png](charts/chart4a-price-spread-vs-margin-ex-refiners.png) (`build-charts-test-03f.py`), the same as chart 4 with the margin line ex-refiners.
 
 **d) Results.**
 
