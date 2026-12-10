@@ -219,7 +219,17 @@ Return arithmetic: now = P/E on FY28 × FY28 EPS; target = m × FY29 EPS. Return
 Our own tests use December trailing EPS (roughly Oct–Sep), not fiscal years. Fine for base rates and 5-year comparisons; for the target itself use Bloomberg fiscal-year consensus.
 
 ## D. Draft text
-### Title, lead-in and para 1 (draft v2, 11 Dec)
+### Title, lead-in and para 1 (draft v3, 11 Dec: "a bit more dialed up")
+
+**Earnings: the easy part is done**
+
+Earnings will go a long way in deciding whether 2027 is a good year for the India story. Companies walk into it in good health. The real question is whether they can deliver what the market now wants from them.
+
+The last few years have been very good for Indian companies. NSE200 profits have more than doubled since FY21, and for three years now they have grown as fast as the economy. 2026 put them to the test. Crude pushed input costs sharply higher, but companies did not let margins slip. They raised prices and passed the costs on. Few things show pricing power more clearly than that, and it is the strongest point in their favour.
+
+*Exhibit: none here. Exhibit 1 (margins vs the input-output price gap) comes with para 2.*
+
+### Title, lead-in and para 1 (draft v2, superseded)
 
 **Earnings: the easy part is done**
 
