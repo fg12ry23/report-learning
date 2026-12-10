@@ -26,6 +26,7 @@
 | I16 | November's burst was real exchange buying, not an IPO/QIP rush | 04 | High | New |
 | I17 | Since 2021 foreigners buy new paper and sell old | 04 | High | New |
 | I21 | Costs are outrunning factory prices again (spread −5 to −8pp); +80bp FY28 isn't showing in prices | 03 (3b) | Medium | Revised 10 Dec: size overstated (see I29) |
+| I30 | Our 3b split holds up: moving refined fuel to output breaks the link to margins (corr 0.51 → 0.00) because WPI barely weights imported crude | 03 (3e) | Medium | New |
 | I29 | Official output vs input PPIs show a much smaller squeeze: +0.8pp all mfg, ≈ −2pp ex-oil (Mar–Oct 2026) vs our −8.3pp | 03 (3d) | Low-medium (trial index, 8 months) | New |
 | I22 | All listed companies' margin is at its 12-year median too (15.7% vs 15.9%) | 03 (3c) | High | New |
 | I18 | 16%+ EPS growth after a normal year: 0 of 9 since 2008 | 05 | Medium-high | New |
@@ -129,6 +130,13 @@ Mar to Oct 2026: OPPI manufacturing +8.0% vs trial IPPI manufacturing +7.2% (spr
 - *Confidence:* Low-medium (IPPI is trial, revised, 8 months; basic vs purchaser prices)
 - *Pillars:* 3, 2, 4
 - *Status:* New; awaiting Sai. Track monthly from the 14th; IPPI y/y from Mar 2027
+
+**I30. The 3b split is the right WPI construction, and now we can show why.**
+Moving refined fuel (WPI Mineral oils) to output flips today's spread to +3 to +6.5pp, calls 2022 harmless, and has zero correlation with RBI margin changes (3b: 0.51; deep-squeeze hit rate 4 of 12 vs 7 of 9). WPI weights follow domestic production, so imported crude is almost absent; counting refined fuel as an input is what brings the oil cost in.
+- *Backed by:* Test 03 follow-up 3e, chart 8
+- *Confidence:* Medium (12 years, overlapping quarters)
+- *Pillars:* 3, 4
+- *Status:* New; awaiting Sai
 
 **I22. Margins are normal across all listed companies, not only manufacturing.**
 Adding RBI's services (ex-IT, ~1,000 cos) and IT (~210 cos) to manufacturing: the all-companies operating margin is 15.7% in Q2 FY27 vs a 12-year median of 15.9%. Services ex-IT 18.5% vs 19.6% (a weak Q2 after 20.9% in Q1); IT 22.8% vs 24.8%, but IT has sat at 21–23% since FY23. So I10 holds for the whole market: no depressed margins to recover.

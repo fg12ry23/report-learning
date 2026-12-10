@@ -326,3 +326,9 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Result:** Mar–Oct 2026, official spread +0.8pp (about −2pp without refined petroleum) vs our −8.3pp. Most of the gap is refined fuel (an output in OPPI, an input for us) and intermediate goods (factories buy steel and chemicals, which rose far less than crude).
 **Lesson 58 (provisional):** A home-made proxy encodes a guess about who buys what. When the official input-output weights arrive, check the proxy against them before trusting its size; the sign can survive while the magnitude does not.
 **Sai's reaction:** *(pending)*
+
+## 10 Dec 2026: Test 03e, what if refined fuel is an output?
+**Sai's question:** how do we defend WPI manufactured vs primary + fuel? Try moving refined fuel to output, and keep both.
+**Result:** the 3e spread says today is a tailwind (+3 to +6.5pp) and 2022 was harmless; correlation with RBI margin change 0.00 vs 0.51 for 3b. Reason: WPI weights follow domestic production, so imported crude is nearly absent (0.7 of 100); with refined fuel on the output side, oil shocks look like price gains, not costs.
+**Lesson 59 (provisional):** Check what a weight measures before reclassifying. A "more correct" boundary can be worse if the weights leave out the real cost (here, imported crude). Let the outcome series (margins) be the referee.
+**Sai's reaction:** *(pending)*

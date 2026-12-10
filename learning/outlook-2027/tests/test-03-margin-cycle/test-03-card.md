@@ -221,3 +221,30 @@ Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.pn
 **f) Data notes.** The ex-refined-petroleum figures remove one group from a fixed-weight index (approximate, assumes IPPI group weights sum to 100). OEA's methodology manual and metadata PDFs could not be read as text in the browser; definitions above are from the PIB releases and the OEA download page.
 
 **g) Sai's reaction:** *(to add)*
+
+
+## 14. Follow-up 3e (10 Dec 2026): refined fuel moved from input to output
+*Sai, 10 Dec: "try it but keep both analyses in the excel the old and the new". The 3b sheets are unchanged; 3e sits next to them.*
+
+**a) Question.** Refiners are manufacturers. If refined fuel (WPI "Mineral oils") is counted as factory output instead of a cost, does the spread still explain RBI margins, and what does it say now?
+
+**b) Data and why.** WPI "Fuel & power" sub-groups from eSankhyiki: Coal, Mineral oils (petrol, diesel, LPG, ATF, naphtha, furnace oil, bitumen…), Electricity; in the 2022-23 base also Crude petroleum & natural gas (in the 2011-12 base crude sits inside primary articles). File `raw/wpi_fuel_subgroups_monthly_esankhyiki.csv`. Weights: 2022-23 from PIB PRID 2272872 (coal 0.741, mineral oils 8.192, electricity 4.463, crude & NG 0.717); 2011-12 coal 2.138, mineral oils 7.950, electricity 3.064 (a refit of the fuel index from its sub-groups gives the same weights for both bases).
+
+**c) Steps.** Output = manufactured + mineral oils; Input = primary + coal + electricity (+ crude & NG in the new base), each at official weights; same splice (Apr 2024), quarters and thresholds as 3b. Sheets *Spread3e_monthly*, *Spread3e_quarterly*, *Spread3e_summary*; script `build-test-03e-refined-fuel.py`; chart `build-charts-test-03e.py`.
+
+**d) Results.** Chart: [chart8-refined-fuel-as-output.png](charts/chart8-refined-fuel-as-output.png)
+
+| | 3b (fuel = input) | 3e (refined fuel = output) |
+|---|---|---|
+| Spread Q1 / Q2 FY27 / Oct 2026 | −6.5 / −5.0 / −8.7pp | **+6.5 / +4.6 / +3.0pp** |
+| Worst of 2022 (Q1 FY23) | −17.8pp | −0.1pp |
+| Deep squeeze quarters: margin fell | 7 of 9 | 4 of 12 |
+| Tailwind quarters: margin rose/held | 8 of 11 | 7 of 13 |
+| Correlation with margin change | 0.51 | 0.00 |
+
+- 3e turns today's squeeze into a tailwind and says 2022 was harmless, when RBI margins fell 2–5pp. It has no link to margins over 12 years.
+- **Why it fails:** WPI weights measure what India *produces*, not what factories *buy*. Crude is mostly imported, so it barely appears in WPI (0.7 of 100 in the new base). Once refined fuel moves to output, an oil shock shows up only as higher selling prices and almost not at all as a cost.
+
+**e) What this means (the defence of 3b).** The "right" sector boundary (refiners as manufacturers) gives the wrong answer with WPI weights, because the true external cost (imported crude) is missing. Counting refined fuel as an input is, in effect, our proxy for imported crude reaching factories. That is why 3b tracks margins (0.51) and 3e does not (0.00). So 3b stays, and the defence is now empirical as well as conceptual. The size caveat from 3d stands: the official PPIs say the squeeze on the average manufacturer is smaller (about flat, or −2pp ex-oil), because 3b's fuel share (37%) is higher than factories' real fuel cost share.
+
+**f) Sai's reaction:** *(to add)*
