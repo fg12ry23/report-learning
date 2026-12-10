@@ -4,17 +4,31 @@
 
 ---
 
-## A. The story in one breath (proposed, for Sai's reaction)
-Consensus wants FY28 EPS to grow 16–18%. Earnings can grow from two places: more sales, or a bigger slice of each sale. The slice isn't coming: margins are already at their 12-year median, raw materials take their biggest share of sales in 12 years, and input costs are rising faster than the prices companies charge. That holds for manufacturing without refiners too. So FY28 has to be carried by sales and by profits taking an even bigger share of the economy, which is already at a record. History says that's a boom-year ask. And because India isn't cheap against bonds, a cut to earnings has no valuation cushion.
+## A. The story in one breath (revised 11 Dec after Sai's NSE200 data; no targets in this section)
+Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales only 7.7% and 8.4% (ex-financials 6.5% and 7.6%), below nominal GDP. So FY28 is a margin story: EBITDA margin +129bp to 18.3%, then +57bp to 18.9%, the second-highest in the series after FY21, and spread across almost every sector. That is the same set-up as FY26, when +225bp of margin was baked in and PAT growth was later cut from 18% to ~13%. Our evidence says the margin is not coming: margins are already at their 12-year median, raw materials take a record share of sales, and input costs are rising faster than output prices, including for manufacturers without refiners. Without the margin, FY28 looks like a high-single to low-double digit year, which is also what history says is normal (EPS ≈ nominal GDP; profits already a record share of GDP).
 
 ## B. Proposed flow (one paragraph group each, drafted one at a time)
-1. **What consensus is asking for.** FY27 ~14%, FY28 16–18%; how much of that is margin vs sales. *(Bloomberg)*
-2. **Margins have no room to recover.** Median margins, record raw-material share, input costs outrunning output prices; same ex-refiners. *(Test 03, I10, I22, I31; chart 1 and chart 4a)*
-3. **So it has to come from the topline and the profit pool.** EPS has tracked nominal GDP over 26 years; profits at a record ~5.2% of GDP, consensus needs ~5.7%. *(Test 05)*
-4. **Is it possible? The base rate.** Since 2008 no year after a normal 10%+ year reached 16%. Plus how often FY+2 consensus has been delivered. *(Test 05 + Bloomberg)*
-5. **Who carries FY28.** Sector contribution: oil and gas, financials, PSUs vs the core. *(Bloomberg)*
-6. **Why it matters for the market.** Not cheap against bonds; earnings must deliver. India vs EM revisions. *(Test 07 + Bloomberg)*
-7. **What we expect / what would change our mind.** Likely range, signposts (Feb results, PPI spread, crude).
+1. **What consensus is asking for.** PAT +13.9% / +15.3% / +12.5% (FY27–29) on sales of +18.4% / +7.7% / +8.4%. FY27 sales are inflated by crude (energy +23.5%, metals +20.4%); FY28–29 sales are below nominal GDP. So the gap is margin.
+2. **The margin ask.** +129bp in FY28 and +57bp in FY29 to 18.9%, near the FY21 peak (19.6%), broad-based (only metals down). Echo of the FY26 miss.
+3. **Why margins can't do it.** Median margins, record raw-material share, input costs outrunning output prices, also ex-refiners. *(Test 03, I10, I22, I31; charts 1 and 4a)*
+4. **Is it possible? The base rate.** 0 of 9 years since 2008 after a 10%+ year reached 16%; EPS ≈ nominal GDP over 26 years; profits a record 5.2% of GDP, consensus needs ~5.7%. *(Test 05)*
+5. **What's realistic and what would change our mind.** Margins flat → growth roughly topline plus a little. Signposts: Q3 results, the official PPI spread, crude.
+*(Test 07 / valuation and any Nifty target are out of scope for this section, per Sai, 11 Dec.)*
+
+## B2. Consensus data (Sai's Bloomberg file "Earnings Driver_2026", NSE200; screenshots in [inputs/](inputs/))
+
+| NSE200 | FY15–20 | FY22 | FY23 | FY24 | FY25 | FY26E | FY27E | FY28E | FY29E |
+|---|---|---|---|---|---|---|---|---|---|
+| Revenue growth, total % | 6.1 | 30.3 | 22.0 | 6.3 | 5.0 | 8.9 | 18.4 | 7.7 | 8.4 |
+| Revenue growth, ex-financials % | 5.3 | 36.0 | 25.2 | 3.2 | 4.6 | 8.9 | 20.2 | 6.5 | 7.6 |
+| PAT growth, total % | 1.2 | 49.6 | 9.6 | 31.8 | 6.0 | 13.4 | 13.9 | 15.3 | 12.5 |
+| PAT growth, ex-financials % | 1.1 | 54.0 | −4.9 | 34.3 | −0.1 | 16.0 | 13.5 | 16.0 | 12.4 |
+
+EBITDA margin, total (non-financial sectors): FY19 16.1, FY20 16.1, FY21 19.6, FY22 18.3, FY23 15.1, FY24 17.9, FY25 17.6, FY26 18.2, FY27E 17.0, FY28E 18.3, FY29E 18.9. Change: FY27E −113bp, FY28E +129bp, FY29E +57bp.
+FY28E margin change by sector (bp): Autos +133, Cement +127, Communication +114, Digital +192, Discretionary −48, Energy +193, Healthcare +100, Industrials +121, IT +11, Materials +85, Metals −39, Real Estate +145, Staples +38, Utilities +161.
+*Transcribed from phone photos; check against the file before publishing. FY26 column labelled FY26E in growth table, FY26 in margin table.*
+
+**Open point:** part of the FY27 dip (−113bp) and FY28 rebound (+129bp) may be arithmetic: crude lifts energy/metals sales and lowers margin %, and when crude falls sales shrink and margin % rises without more profit. Worth checking the margin ex-energy and metals.
 
 ## C. Bloomberg data needed (tied to each claim)
 
@@ -33,7 +47,7 @@ Consensus wants FY28 EPS to grow 16–18%. Earnings can grow from two places: mo
 
 ---
 
-## C2. Time periods: which EPS, which multiple, which growth (10 Dec, Sai's question)
+## C2. Time periods for a target (10 Dec; background only, targets are out of scope for this section)
 House method in past outlooks (Parts 1–3): **Dec-end target = P/E multiple × two-year-forward EPS**, both counted from the January publication.
 - Jan 2025 outlook: Dec-25 target = 19.5x × FY27 EPS → 26,500.
 - Jan 2026 outlook: Dec-26 target = 19x × FY28 EPS (FY27 +15%, FY28 +12%, "13.5% CAGR to FY28") → 28,100. Start point was 20.4x one-year-forward (FY27).
