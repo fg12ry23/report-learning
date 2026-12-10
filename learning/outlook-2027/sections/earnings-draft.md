@@ -7,7 +7,33 @@
 ## A. The story in one breath (revised 11 Dec after Sai's NSE200 data; no targets in this section)
 Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales only 7.7% and 8.4% (ex-financials 6.5% and 7.6%), below nominal GDP. So FY28 is a margin story: EBITDA margin +129bp to 18.3%, then +57bp to 18.9%, the second-highest in the series after FY21, and spread across almost every sector. That is the same set-up as FY26, when +225bp of margin was baked in and PAT growth was later cut from 18% to ~13%. Our evidence says the margin is not coming: margins are already at their 12-year median, raw materials take a record share of sales, and input costs are rising faster than output prices, including for manufacturers without refiners. Without the margin, FY28 looks like a high-single to low-double digit year, which is also what history says is normal (EPS ≈ nominal GDP; profits already a record share of GDP).
 
-## B. Proposed flow (one paragraph group each, drafted one at a time)
+## A2. Section plan v2 (11 Dec, after Test 08). Side discussions (RBI vs consensus FY27, data quirks) stay in the Test 08 card, not in the section.
+
+**Possible framings considered**
+1. *"Margin recovery isn't there"* (original). Weaker now: consensus only takes margins back to the top of their range, not to a record.
+2. *"The 15% is really a 20% ask on the core."* Concentration: a third is financials, 2pp an OMC bounce, the rest needs core companies to go from +8% to +20%.
+3. *"FY28 needs every lever to work at once."* Sales above GDP, margins at the top of their range, lower costs below EBITDA, profits at a record share of GDP. Each is plausible alone; together it is a boom-year outcome. **Recommended: 3, using 2 as the way in.**
+
+**Working title:** FY28 earnings: a 15% headline that needs every lever to work
+
+**Points and sub-points**
+1. *What consensus asks for.* PAT +14% / +15% / +12.5% (FY27–29E) looks ordinary, but a third is financials and 2pp is OMCs bouncing back; the rest asks core companies to lift profit growth from 8% (FY26) to 18% and 20%. → Ex 1, Ex 2
+2. *Lever 1, margins.* Consensus takes core margins back to the top of their range by FY28. But margins are already at their median while raw materials take a record share of sales; input costs are rising faster than output prices, for manufacturers without refiners too; in 7 of 9 past squeezes margins fell. → Ex 3, Ex 4
+3. *Lever 2, prices.* Core sales +12.6% (above nominal GDP) while commodity prices fall only works if companies keep their prices as costs ease. That is the same bet as lever 1, so the two fail together. → text
+4. *Lever 3, below EBITDA.* ~2.5pp of core growth from lower interest, depreciation and tax relative to EBITDA, after the 2026 rate hikes and during a capex cycle. → text
+5. *Is it possible? The base rate.* EPS has grown with nominal GDP over 26 years; profits are a record 5.2% of GDP and consensus needs ~5.7%; since 2008 no year after a normal 10%+ year reached 16%. → Ex 5, Ex 6
+6. *What we expect.* If core margins only hold, FY28 is ~13%; if below-EBITDA gains don't come either, ~12%; if the OMC bounce is half, ~11%. A normal year, not a bad one, but downgrades through 2027. Signposts: Q3/Q4 FY27 margins, the official output vs input PPI, crude. → Ex 7
+
+**Exhibits (simple, one message each)**
+- Ex 1: Where FY28's 15.3% comes from: four bars (financials 5.5, OMC bounce 2.0, core 8.1, other commodities −0.4). *(new, simplified from Test 08 chart 2)*
+- Ex 2: Core profit growth by year, FY24–FY29E, with sales / margin / below-EBITDA parts. *(Test 08 chart 5)*
+- Ex 3: Margins at their median while raw materials take a record share of sales. *(Test 03 chart 1)*
+- Ex 4: Input costs outrunning output prices vs margin change, manufacturing ex-refiners. *(Test 03 chart 4a)*
+- Ex 5: Profits as a share of GDP, with the FY28 consensus point. *(Test 05 chart 3)*
+- Ex 6: Nifty EPS growth each year, 16%+ years marked. *(Test 05 chart 1)*
+- Ex 7: Table: FY28 growth if each lever fails: consensus 15.3% → core margins flat 13.4% → also no below-EBITDA gain 12.2% → also half the OMC bounce 11.2%. *(new, from Test 08)*
+
+## B. Proposed flow (earlier version, kept for history) (one paragraph group each, drafted one at a time)
 1. **What consensus is asking for.** PAT +13.9% / +15.3% / +12.5% (FY27–29) on sales of +18.4% / +7.7% / +8.4%. FY27 sales are inflated by crude (energy +23.5%, metals +20.4%); FY28–29 sales are below nominal GDP. So the gap is margin.
 2. **The margin ask.** +129bp in FY28 and +57bp in FY29 to 18.9%, near the FY21 peak (19.6%), broad-based (only metals down). Echo of the FY26 miss.
 3. **Why margins can't do it.** Median margins, record raw-material share, input costs outrunning output prices, also ex-refiners. *(Test 03, I10, I22, I31; charts 1 and 4a)*
