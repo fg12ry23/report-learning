@@ -219,7 +219,17 @@ Return arithmetic: now = P/E on FY28 × FY28 EPS; target = m × FY29 EPS. Return
 Our own tests use December trailing EPS (roughly Oct–Sep), not fiscal years. Fine for base rates and 5-year comparisons; for the target itself use Bloomberg fiscal-year consensus.
 
 ## D. Draft text
-### Title, lead-in and para 1 (draft v3, 11 Dec: "a bit more dialed up")
+### Title, lead-in and para 1 (draft v4, 11 Dec: "humanise")
+
+**Earnings: the easy part is done**
+
+If 2027 is the year that decides the India story, earnings will have a lot to say about how it ends. We think companies go into the year in decent shape. What worries us is how much the market is now asking of them.
+
+Credit where it's due. NSE200 profits have more than doubled since FY21, and over the last three years they've grown roughly in line with the economy. This year was a real test. When crude pushed up input costs, we expected margins to give. They didn't. Companies raised prices, customers paid, and margins held. That tells us pricing power is real, and it's the best thing going for corporate India right now.
+
+*Exhibit: none here. Exhibit 1 (margins vs the input-output price gap) comes with para 2.*
+
+### Title, lead-in and para 1 (draft v3, superseded)
 
 **Earnings: the easy part is done**
 
