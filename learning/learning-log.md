@@ -337,4 +337,4 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Sai's ask:** check whether RBI has a petroleum products line, to strip refiners out of manufacturing.
 **Result:** it does (industry tables 5A/5B; private refiners only, ~12% of manufacturing sales). Without them, 3b's squeeze signal is unchanged (7 of 9 quarters margins fell) and the correlation dips from 0.50 to 0.43. FY27 ex-refiner margins slipped a little more (−0.25pp in Q2), so refiners slightly cushioned the total.
 **Lesson 60 (provisional):** When a proxy is challenged, test it on the cleanest version of the outcome too. If the signal survives, you can defend it with evidence, not just logic.
-**Sai's reaction:** *(pending)*
+**Sai's reaction (10 Dec):** "Yeah lets take this as the outcome from the test." Chart 4a (spread vs ex-refiner margin change) is the kept result.

@@ -275,4 +275,4 @@ Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.pn
 
 **e) Meaning for the defence.** 3b now holds up three ways: it tracks margins (0.50), the "correct" refined-fuel-as-output version does not (3e, 0.00), and it still works on manufacturers who buy fuel rather than sell it (3f, 7 of 9). The open caveat is size (3d): the official PPIs say the current squeeze is smaller than 3b shows.
 
-**f) Sai's reaction:** *(to add)*
+**f) Sai's reaction (10 Dec):** "Yeah lets take this as the outcome from the test." Kept: the 3b spread on manufacturing ex-refiners (chart 4a) is the outcome of 3b–3f. Deep squeezes have come with lower margins (7 of 9 quarters); the spread is negative now and ex-refiner margins are slipping slightly; no price tailwind for the FY28 +80bp. Size caveat from 3d stays.
