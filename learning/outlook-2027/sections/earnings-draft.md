@@ -260,7 +260,24 @@ Another way to see the ask is against the size of the economy. Over the last thr
 
 *Exhibit 4: NSE200 profits as a share of the economy: flat for three years, rising in consensus* - tests/test-08-consensus-profit-pool/charts/chart9-profits-share-of-gdp.png. NSE200 PAT / nominal GDP (MoSPI 2022-23 base): FY23 3.6%, FY24 4.2%, FY25 4.1%, FY26 4.2%, FY27E 4.4%, FY28E 4.6%, FY29E 4.7%; nominal GDP +10% a year assumed from FY27. Goods-making margin FY23 14.4% -> FY24 16.3% (Test 08 Step 6).
 
-### Para 6 (draft v2, 11 Dec: angle A, breadth) + Exhibit 4
+### Para 6 (draft v3, 11 Dec: our view) + Exhibit 4
+
+**OUR VIEW - A DECENT YEAR, NOT A GREAT ONE**
+
+We think FY28 is more likely to be a low-teens year for earnings than the 15% consensus has today. If margins of the companies outside financials and commodities simply hold at this year's level, NSE200 profit growth comes to about 13%, and closer to 12% if net profits do not run ahead of operating profits (Exhibit 4). That is still a decent year, but it does suggest estimates will drift lower through 2027, as they did this year. What would change our mind is a clear easing of input costs while companies hold on to their prices. Until then, we would watch the December and March quarter results, the gap between input and output prices, and credit growth, which decides how much the banks and NBFCs can carry.
+
+*Exhibit 4: What FY28 profit growth looks like if things go less right* (table)
+
+| NSE200 FY28E PAT growth | % |
+|---|---|
+| Consensus | 15.3 |
+| If core margins stay at FY27 levels | 13.4 |
+| ...and net profits grow in line with operating profits | 12.2 |
+| ...and the oil-marketer recovery is half of what is expected | 11.2 |
+
+Core = companies outside financials, energy, OMCs and metals. Source: Bloomberg consensus, NSE200; Test 08 what-if (B3/B4).
+
+### Para 6 (draft v2, DROPPED by Sai 11 Dec: too granular; we don't go to sub-sector level, and the story is financials + OMCs + everyone else)
 
 What makes FY28 demanding is not any one sector, but how many of them have to deliver at the same time. Ten of the sixteen non-financial sectors in the NSE200 are expected to grow profits by about 20% or more, from autos and cement to healthcare, industrials and real estate (Exhibit 4). Some of this is recovery - margins in autos and cement would still be below their FY24-25 peaks - but it needs demand, pricing and costs to turn in their favour at about the same time. In a normal year some sectors beat and others fall short, and consensus is leaving little room for the second.
 
