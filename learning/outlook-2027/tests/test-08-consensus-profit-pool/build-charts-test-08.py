@@ -98,3 +98,19 @@ ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylim(13,23.5); style(ax); ax.s
 title(fig,'Step 6. Consensus takes margins back to the top of their range, not to a new record','EBITDA / sales, NSE200 ex-financials. Core peak 21.9% (FY21); goods-making core peak 16.5% (FY25). Dashed = consensus.')
 fig.savefig(OUT+'chart6-core-margins.png',dpi=200); plt.close(fig)
 print('charts done')
+
+# 7 Exhibit 2 for the section: FY28E growth in four blocks
+ws=wb['Step2_Contribution']; v={ws.cell(r,1).value:ws.cell(r,6).value for r in range(8,22)}
+fin=v['Banks']+v['NBFCs & insurance']; omc=v['OMCs']; oc=v['Energy ex-OMCs']+v['Metals']
+core=sum(v.values())-fin-omc-oc; tot=sum(v.values())
+blocks=[('Banks, NBFCs\n& insurance',fin,BLUE),('Oil marketing cos\n(recovery from FY27)',omc,ORANGE),('Other energy\n& metals',oc,GREY),('All other\ncompanies',core,AQUA)]
+fig,ax=plt.subplots(figsize=(9,5)); fig.subplots_adjust(top=0.80,bottom=0.16,left=0.07,right=0.98)
+run=0
+for i,(n,val,c) in enumerate(blocks):
+    b=run if val>=0 else run+val
+    ax.bar(i,abs(val),bottom=b,color=c,width=0.6); ax.text(i,max(run,run+val)+0.25,f'{val:+.1f}',ha='center',fontsize=10,color=TXT,weight='bold'); run+=val
+ax.bar(len(blocks),tot,color=TXT2,width=0.6); ax.text(len(blocks),tot+0.25,f'{tot:.1f}',ha='center',fontsize=10,color=TXT,weight='bold')
+ax.set_xticks(range(len(blocks)+1)); ax.set_xticklabels([b[0] for b in blocks]+['NSE200\nFY28E']); ax.set_ylim(0,18); style(ax); ax.set_ylabel('Points of FY28E profit growth')
+title(fig,'A third of FY28 profit growth comes from financials; the rest leans on everyone else','Contribution to NSE200 consensus PAT growth in FY28E, percentage points.\n"All other companies" need profit growth of ~20%, up from 8% in FY26.')
+fig.savefig(OUT+'chart7-fy28-growth-in-four-blocks.png',dpi=200); plt.close(fig)
+print('chart7 done')

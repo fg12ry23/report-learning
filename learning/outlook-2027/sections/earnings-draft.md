@@ -237,6 +237,16 @@ The bigger concern is that costs are still running ahead of prices. So far in FY
 
 *Data: FY27 spread −6.2pp (Apr–Oct 2026 avg); FY22 −7.3pp, margin −0.1pp; FY23 −11.6pp, margin −3.2pp; ex-refiner margin FY26 14.5% vs 12-year median 14.1% (RBI annual).*
 
+### Para 4 (draft v1, 11 Dec) + Exhibit 2
+
+**FY28: A LOT HAS TO GO RIGHT**
+
+Against this backdrop, consensus expects NSE200 profits to grow 15% in FY28, a little faster than this year. At the headline level this does not look demanding, but the mix tells a different story. About a third of the growth comes from banks and NBFCs, and a good part of the rest from oil marketing companies recovering from a weak FY27 (Exhibit 2). Take these out, and the remaining companies need profit growth to rise from 8% in FY26 to about 20% in FY28. For that, consensus is counting on sales growing faster than the economy, margins going back to their FY24-25 highs, and lower interest and depreciation costs, all in the same year.
+
+**EXHIBIT 2: A third of FY28 profit growth comes from financials; the rest leans on everyone else.** Chart: tests/test-08-consensus-profit-pool/charts/chart7-fy28-growth-in-four-blocks.png (Test 08, sheet Step2_Contribution).
+
+*Data: NSE200 FY28E PAT +15.3%; financials 5.5pp, OMCs 2.0pp, other energy & metals −0.4pp, all other companies 8.2pp; core PAT +7.8% FY26 → +20.2% FY28E (Test 08).*
+
 ### Title, lead-in and para 1 (draft v4, superseded)
 
 **Earnings: the easy part is done**
