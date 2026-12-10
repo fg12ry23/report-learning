@@ -7,6 +7,26 @@
 ## A. The story in one breath (revised 11 Dec after Sai's NSE200 data; no targets in this section)
 Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales only 7.7% and 8.4% (ex-financials 6.5% and 7.6%), below nominal GDP. So FY28 is a margin story: EBITDA margin +129bp to 18.3%, then +57bp to 18.9%, the second-highest in the series after FY21, and spread across almost every sector. That is the same set-up as FY26, when +225bp of margin was baked in and PAT growth was later cut from 18% to ~13%. Our evidence says the margin is not coming: margins are already at their 12-year median, raw materials take a record share of sales, and input costs are rising faster than output prices, including for manufacturers without refiners. Without the margin, FY28 looks like a high-single to low-double digit year, which is also what history says is normal (EPS ≈ nominal GDP; profits already a record share of GDP).
 
+## A3. Definitions and tone (11 Dec, Sai: "what margins, growth, EPS are we talking about and why?" and "shouldn't read like a clinical dissection of consensus")
+
+**What we measure, and why**
+
+| Term in the text | Exactly what | Universe | Why this one |
+|---|---|---|---|
+| "Profits", "earnings growth" | Aggregate net profit (PAT) growth, same companies both years, fiscal years | NSE200 (Bloomberg) | Where the forward numbers are; broad enough (200 cos) and has sector detail. Not EPS: aggregate PAT is what the economy and sector story is about |
+| "Margins" | EBITDA ÷ sales, ex-financials | NSE200 for forecasts; RBI listed private manufacturers (operating profit ÷ sales) for actuals to Q2 FY27 | EBITDA margin is where input costs show up; PAT margin mixes in interest and tax. RBI is the only source with costs (raw materials) and quarterly actuals |
+| "Costs vs prices" | Input vs output price inflation (WPI split; official PPIs as cross-check) | Economy-wide | The earliest read on margin pressure |
+| Long history of earnings | Nifty 50 EPS (index ÷ P/E), Dec to Dec | Nifty 50 (NSE) | The only free series back to 1999; used only for base rates |
+| Profits vs economy | Nifty 500 PAT ÷ nominal GDP | NSE, MoSPI | Profit share of the economy |
+
+**Tone, revised.** The section tells the story of Indian companies, not of the consensus spreadsheet. Consensus appears once, as "the market expects", and the rest is about what companies have done and what has to happen next.
+
+Story beats (draft):
+1. *The run.* Indian companies have had a remarkable five years: profits outgrew the economy and are now a record share of it. Through the 2026 cost spike they held margins by passing costs on.
+2. *The catch.* That resilience used up the cushion. Margins are at normal levels with raw materials at their highest share of sales in 12 years, and costs are still rising faster than prices. The easy sources of growth (margin repair, cheaper money, commodity windfalls) are behind us.
+3. *What has to carry the next leg.* Demand and pricing power: banks' lending, autos, capex-linked industrials, telecom. The market expects ~15% for FY28, which needs these to fire together.
+4. *Our view.* A normal year in the low teens is more likely than a boom-year mid-teens; what would change our mind.
+
 ## A2. Section plan v2 (11 Dec, after Test 08). Side discussions (RBI vs consensus FY27, data quirks) stay in the Test 08 card, not in the section.
 
 **Possible framings considered**
