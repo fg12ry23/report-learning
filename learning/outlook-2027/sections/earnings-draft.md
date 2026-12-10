@@ -229,6 +229,14 @@ That said, companies have handled the cost pressure better than one would have f
 
 *Data: Jan 2026 outlook (FY27E revenue 10.3%, PAT 16%); NSE200 consensus now FY27E revenue 18.4%, PAT 13.9% (Sai's Bloomberg file); RBI listed manufacturers H1 FY27 margin flat y/y. Exhibit 1 (margin change vs the input-output price gap, annual) follows para 2 or 3.*
 
+### Para 3 (draft v1, 11 Dec) + Exhibit 1
+
+The bigger concern is that costs are still running ahead of prices. So far in FY27, wholesale prices of what factories buy have risen about 6pp faster than prices of what they sell. The last time the gap was this wide, in FY22, margins held up for the year but then fell by about 3pp in FY23 as the squeeze carried on (Exhibit 1). We are not suggesting a repeat, and the newer official producer price indices point to a narrower gap than the wholesale price data does. But it does mean costs offer no help for now, and with margins already around their long-run average, there is no depressed base for a recovery to build from.
+
+**EXHIBIT 1: When costs run well ahead of prices, margins eventually give way.** Listed manufacturers excluding refiners, fiscal years: output minus input price inflation vs change in operating margin. Chart: tests/test-03-margin-cycle/charts/chart9-annual-spread-vs-margin-ex-refiners.png (sheet Spread_annual_exRef, Test 03g).
+
+*Data: FY27 spread −6.2pp (Apr–Oct 2026 avg); FY22 −7.3pp, margin −0.1pp; FY23 −11.6pp, margin −3.2pp; ex-refiner margin FY26 14.5% vs 12-year median 14.1% (RBI annual).*
+
 ### Title, lead-in and para 1 (draft v4, superseded)
 
 **Earnings: the easy part is done**

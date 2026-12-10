@@ -276,3 +276,11 @@ Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.pn
 **e) Meaning for the defence.** 3b now holds up three ways: it tracks margins (0.50), the "correct" refined-fuel-as-output version does not (3e, 0.00), and it still works on manufacturers who buy fuel rather than sell it (3f, 7 of 9). The open caveat is size (3d): the official PPIs say the current squeeze is smaller than 3b shows.
 
 **f) Sai's reaction (10 Dec):** "Yeah lets take this as the outcome from the test." Kept: the 3b spread on manufacturing ex-refiners (chart 4a) is the outcome of 3b–3f. Deep squeezes have come with lower margins (7 of 9 quarters); the spread is negative now and ex-refiner margins are slipping slightly; no price tailwind for the FY28 +80bp. Size caveat from 3d stays.
+
+
+## 16. Follow-up 3g (11 Dec 2026): the spread and ex-refiner margins by fiscal year
+*Sai, 11 Dec: use annual data; quarterly only as a data point.* Sheet *Spread_annual_exRef*; scripts `build-test-03g-annual.py`, `build-charts-test-03g.py`; chart [chart9-annual-spread-vs-margin-ex-refiners.png](charts/chart9-annual-spread-vs-margin-ex-refiners.png).
+- Spread = average of the 12 monthly spreads; margin = 4-quarter sums; FY27 = H1 vs H1 FY26.
+- Annual data shows the link in the big years only: FY21 (+4.6pp spread, margin +3.0pp) and FY22–23 (−7.3pp then −11.6pp; margins −0.1pp then −3.2pp). In small-spread years margins often move the other way (FY17, FY19, FY26).
+- FY27 so far: −6.2pp, the third-widest gap since FY15; ex-refiner margin −0.2pp vs H1 FY26.
+- Used as Exhibit 1 in the earnings section draft.
