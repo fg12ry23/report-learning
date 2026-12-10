@@ -19,6 +19,10 @@ Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales on
 | Long history of earnings | Nifty 50 EPS (index ÷ P/E), Dec to Dec | Nifty 50 (NSE) | The only free series back to 1999; used only for base rates |
 | Profits vs economy | Nifty 500 PAT ÷ nominal GDP | NSE, MoSPI | Profit share of the economy |
 
+**Data rule (Sai, 11 Dec):** NSE200 annual data everywhere possible; quarterly only as a single data point if at all. RBI is used for one thing: showing that margin changes (y/y) follow the input-output price spread (Test 03 chart 4a, ex-refiners). So:
+- Margin level and "at the median" come from NSE200 annual (Test 08 chart 6): FY26 core 20.4% vs median 20.4%; goods-making core 15.7% vs 15.4%. Replaces Test 03 chart 1.
+- "Raw materials at their highest share of sales" is RBI-only. Either get raw-material cost (or COGS) for NSE200 from Bloomberg, or drop it from the text.
+
 **Tone, revised.** The section tells the story of Indian companies, not of the consensus spreadsheet. Consensus appears once, as "the market expects", and the rest is about what companies have done and what has to happen next.
 
 Story beats (draft):
