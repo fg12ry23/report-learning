@@ -38,6 +38,8 @@ FY28E margin change by sector (bp): Autos +133, Cement +127, Communication +114,
 5. Concentration: how much of the FY28 increase comes from a few sectors (needs sector PAT levels from the PAT sheet).
 Then the base-rate check (Test 05) sits on top.
 
+**Order agreed (Sai, 11 Dec): profit pool first, drivers second.** Step 1: each sector's share of FY27E PAT and its contribution to FY28E (and FY29E) PAT growth (share × growth). Step 2: drivers only for the 4–5 sectors that carry most of the growth. Waiting on sector PAT levels (FY26, FY27E, FY28E, FY29E) from the PAT sheet.
+
 **Open point:** part of the FY27 dip (−113bp) and FY28 rebound (+129bp) may be arithmetic: crude lifts energy/metals sales and lowers margin %, and when crude falls sales shrink and margin % rises without more profit. Worth checking the margin ex-energy and metals.
 
 ## C. Bloomberg data needed (tied to each claim)
