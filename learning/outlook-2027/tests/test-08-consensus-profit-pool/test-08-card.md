@@ -30,6 +30,23 @@ Worked example in the workbook: Automobiles FY28E, +27.8%, adds 1.3pp.
 - Consensus doesn't need a record margin. It needs margins to **reverse the FY26–27 dip** and get back to the top of their range, while sales keep growing above GDP and interest/depreciation/tax fall relative to EBITDA.
 - Test 03 (RBI, to Q2 FY27) says margins are at their median and costs are outrunning prices, so there is no tailwind yet. It does not make the consensus margin impossible.
 
+## Reconciliation with RBI (Test 03 data) and disconnects (11 Dec, Sai's question)
+
+| | RBI listed mfg: sales g | RBI: op. profit g | RBI margin (ex-refiners) | NSE200 goods core: sales g | NSE200 goods core: EBITDA g | NSE200 goods-core margin |
+|---|---|---|---|---|---|---|
+| FY24 | 3.5% | 13.0% | 14.4% (14.5%) | 12.1% | 26.5% | 16.3% |
+| FY25 | 5.9% | 5.0% | 14.3% (14.8%) | 7.8% | 8.5% | 16.5% |
+| FY26 | 10.1% | 9.7% | 14.1% (14.5%) | 11.9% | 6.2% | 15.7% |
+| FY27 H1 actual (RBI) / FY27E (consensus) | 23.4% | 23.9% | 14.4% (14.6%), flat y/y | 18.7% | 12.8% | 14.9% |
+
+*RBI: ~1,800 listed private non-financial manufacturers, standalone, sums of quarters; growth like-for-like. NSE200: consolidated, includes PSUs. Levels differ by universe; compare directions.*
+
+- **History agrees.** FY24 margins up, FY25 flat, FY26 down a little in both. NSE200 moves more (bigger, consolidated companies).
+- **Disconnect 1: FY27.** RBI's H1 FY27 actuals show operating profit growing as fast as sales (+24% vs +23%), margins flat. Consensus FY27E has the goods-making core's EBITDA growing far slower than sales (+12.8% vs +18.7%), margin −0.8pp. For both to be right, H2 FY27 margins must fall ~1.5pp. Either H2 really is squeezed, or FY27E is stale and too low. **Either way FY28's +110bp "recovery" is mostly a bounce from that FY27 dip: the FY28E level (16.0%) is only +0.3pp above FY26.** So judge the level, not the change.
+- **Disconnect 2: sales vs prices.** RBI H1 sales +23% are price-led (WPI manufactured +9.5%, fuel +33%). Consensus FY28E has commodity sales falling (prices ease) but core sales still +12.6% and core margins wider. That only works if core companies keep their prices while their inputs get cheaper. If they pass savings on, sales slow and margins don't widen.
+- **Disconnect 3: below EBITDA.** Consensus has PAT beating EBITDA by ~2.5pp in FY28E (lower interest, depreciation, tax relative to EBITDA), after the RBI hiked rates in 2026 and during a capex cycle. To check.
+- **Data quirks (not errors):** banks have no EBITDA before FY27E (excluded anyway); a few companies have actuals but no FY27 estimate (banks ~Rs 22k cr, NBFC ~Rs 12k cr PAT in FY26), and autos' FY26 base differs from its end figure, likely a demerger. These shift single-year growth by tenths, not the picture.
+
 ## Data notes
 - Growth uses Sai's file's convention: END sum (companies with the previous year) ÷ BASE sum (companies with the next year). EBITDA blocks use EBITDA availability, so the Step 5 split is approximate by a few tenths.
 - NSE200 is today's membership applied back in time.
