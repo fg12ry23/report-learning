@@ -28,6 +28,8 @@ EBITDA margin, total (non-financial sectors): FY19 16.1, FY20 16.1, FY21 19.6, F
 FY28E margin change by sector (bp): Autos +133, Cement +127, Communication +114, Digital +192, Discretionary −48, Energy +193, Healthcare +100, Industrials +121, IT +11, Materials +85, Metals −39, Real Estate +145, Staples +38, Utilities +161.
 *Transcribed from phone photos; check against the file before publishing. FY26 column labelled FY26E in growth table, FY26 in margin table.*
 
+**Reframe (Sai, 11 Dec: "what if crude falls? margins can expand, right?").** Yes, they can. Our data describes the starting point, not FY28. So the claim is not "margins can't expand" but "FY28 consensus is a bet that crude falls *and* companies keep the savings". Points for that paragraph: (i) margins held when costs rose because firms passed costs on, so when costs fall they may pass savings on too (prices fall); (ii) past recoveries started 2–3pp below median, today there is no gap; (iii) Test 01: the government takes the first slice of a crude fall via excise, so pump-price relief is slow; (iv) part of any margin % rise is arithmetic (smaller energy/metals sales), not more profit. Needs: the crude assumption behind consensus (house/Bloomberg crude forecast for FY28).
+
 **Open point:** part of the FY27 dip (−113bp) and FY28 rebound (+129bp) may be arithmetic: crude lifts energy/metals sales and lowers margin %, and when crude falls sales shrink and margin % rises without more profit. Worth checking the margin ex-energy and metals.
 
 ## C. Bloomberg data needed (tied to each claim)
