@@ -125,3 +125,23 @@ ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylim(13.5,17.5); style(ax); ax
 title(fig,'Consensus takes margins of goods-making companies back to their FY24-25 highs','EBITDA / sales, NSE200 goods-making companies (autos, auto comps, cement, chemicals, consumer,\nhealthcare, industrials, logistics). Dashed = consensus.')
 fig.savefig(OUT+'chart8-goods-margins-back-to-highs.png',dpi=200); plt.close(fig)
 print('chart8 done')
+
+# 9 Exhibit 4 for the section: NSE200 PAT as % of nominal GDP (MoSPI 2022-23 base), FY23-FY29E
+import csv
+gdp={r['fy']:float(r['gdp_2022_23_base_cr']) for r in csv.DictReader(open(HERE+'/../test-05-eps-growth-base-rate/raw/gdp_nominal_fy.csv')) if r['gdp_2022_23_base_cr']}
+for y in ('FY27E','FY28E','FY29E'): gdp[y]=gdp[{'FY27E':'FY26','FY28E':'FY27E','FY29E':'FY28E'}[y]]*1.10
+pat={}
+for r in csv.DictReader(open(HERE+'/raw/nse200_pat_revenue_bloomberg.csv')):
+    if r['series']=='PAT' and r['basis'].startswith('base'):
+        for k,v in r.items():
+            if k.startswith('FY') and v: pat[k]=pat.get(k,0)+float(v)
+lab=['FY23','FY24','FY25','FY26','FY27E','FY28E','FY29E']
+key=lambda l: l.rstrip('E')
+v=[pat[key(l)]/10/gdp[l]*100 for l in lab]
+fig,ax=plt.subplots(figsize=(9,5)); fig.subplots_adjust(top=0.80,bottom=0.13,left=0.07,right=0.98)
+for i,(l,val) in enumerate(zip(lab,v)):
+    ax.bar(i,val,width=0.6,color=BLUE if not l.endswith('E') else 'white',edgecolor=BLUE,lw=1.5); ax.text(i,val+0.06,f'{val:.1f}',ha='center',fontsize=10,color=TXT,weight='bold' if l=='FY28E' else 'normal')
+ax.set_xticks(range(len(lab))); ax.set_xticklabels(lab); ax.set_ylim(0,5.5); style(ax); ax.set_ylabel('% of nominal GDP')
+title(fig,'NSE200 profits as a share of the economy: flat for three years, rising in consensus','NSE200 PAT / nominal GDP (MoSPI, 2022-23 base). Hollow = consensus PAT, with nominal GDP\nassumed to grow 10% a year from FY27.',src='Source: Bloomberg consensus (BEST), NSE200; MoSPI; analysis Test 08. E = estimate.')
+fig.savefig(OUT+'chart9-profits-share-of-gdp.png',dpi=200); plt.close(fig)
+print('chart9', [round(x,2) for x in v])

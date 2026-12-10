@@ -254,6 +254,12 @@ Of these, the margin assumption is the one we find hardest to back. For companie
 *Exhibit 3: Consensus takes margins of goods-making companies back to their FY24-25 highs* - tests/test-08-consensus-profit-pool/charts/chart8-goods-margins-back-to-highs.png. Goods-making core EBITDA margin: FY26 15.7%, FY27E 14.9%, FY28E 16.0%, FY29E 16.4%; FY24-25 16.3-16.5%. Source: NSE200, Bloomberg consensus.
 Check with Sai: the 2026 rate hikes and the capex pick-up are stated from the pillar notes; confirm before final.
 
+### Para 6 (draft v1, 11 Dec) + Exhibit 4
+
+Another way to see the ask is against the size of the economy. Over the last three years, NSE200 profits have grown broadly in line with nominal GDP, holding at about 4.2% of it. Consensus has this share rising every year from here, to about 4.6% in FY28 (Exhibit 4), which means profits growing around 5pp faster than the economy for three years running. The last time the share stepped up like this, in FY24, margins were recovering from a low base. This time they are starting close to their highs, so the step-up would have to come mostly from sales and lower costs below the operating line - the two levers we are least sure of.
+
+*Exhibit 4: NSE200 profits as a share of the economy: flat for three years, rising in consensus* - tests/test-08-consensus-profit-pool/charts/chart9-profits-share-of-gdp.png. NSE200 PAT / nominal GDP (MoSPI 2022-23 base): FY23 3.6%, FY24 4.2%, FY25 4.1%, FY26 4.2%, FY27E 4.4%, FY28E 4.6%, FY29E 4.7%; nominal GDP +10% a year assumed from FY27. Goods-making margin FY23 14.4% -> FY24 16.3% (Test 08 Step 6).
+
 ### Title, lead-in and para 1 (draft v4, superseded)
 
 **Earnings: the easy part is done**
