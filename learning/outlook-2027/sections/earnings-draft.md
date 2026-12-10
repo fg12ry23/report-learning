@@ -42,6 +42,31 @@ Then the base-rate check (Test 05) sits on top.
 
 **Open point:** part of the FY27 dip (−113bp) and FY28 rebound (+129bp) may be arithmetic: crude lifts energy/metals sales and lowers margin %, and when crude falls sales shrink and margin % rises without more profit. Worth checking the margin ex-energy and metals.
 
+
+## B3. Step 1 result: who carries the profit growth (11 Dec)
+*Data: Sai's Bloomberg file (NSE200 PAT and revenue by sub-sector, ₹ mn, FY19–FY29E), transcribed from 4 photos into [inputs/nse200_pat_revenue_bloomberg.csv](inputs/nse200_pat_revenue_bloomberg.csv). Every column checked against the sheet's own Total and Total ex-Financials rows: all within ±3 (display rounding). Growth = end-year sum (prev-year PAT not NA) ÷ base-year sum (next-year PAT not NA), as in Sai's file; it reproduces the file's growth table.*
+
+**Contribution to FY28E PAT growth (15.3%), pp:** Banks 3.75 · OMCs 2.03 · NBFC 1.43 · Automobiles 1.31 · Industrials 1.15 · Communication 1.03 · Health Care 0.84 · Transport 0.61 · IT 0.59 · Utilities 0.49 · Staples 0.45 · others ≤0.35 each · Energy ex-OMCs −0.51. Financials (banks, NBFCs, insurance) = 5.5pp, about 36% of the increase.
+**FY29E (12.5%):** Banks 3.53 · NBFC 0.91 · Industrials 0.88 · Communication 0.82 · Automobiles 0.82 · Utilities 0.71 · Health Care 0.64 · IT 0.57.
+
+**PAT growth by slice, %:**
+
+| Slice | FY24 | FY25 | FY26 | FY27E | FY28E | FY29E |
+|---|---|---|---|---|---|---|
+| Total | 31.8 | 6.0 | 13.4 | 13.9 | 15.3 | 12.5 |
+| Ex-OMCs | 23.5 | 10.5 | 9.5 | 20.3 | 13.4 | 12.6 |
+| Ex-financials | 34.3 | −0.1 | 16.0 | 13.5 | 16.0 | 12.4 |
+| Ex-financials, ex-energy, OMCs, metals ("core") | 32.1 | 10.9 | 7.8 | 17.7 | 20.2 | 15.7 |
+| Core, also ex-communication and digital | 27.2 | 7.8 | 2.2 | 18.2 | 17.8 | 13.7 |
+
+Ex-financials PAT/revenue: FY24 8.9%, FY25 8.5%, FY26 9.1%, FY27E 8.6%, FY28E 9.4%, FY29E 9.8% (highest in the series).
+
+**What it says:**
+- The 15% headline hides two different stories. Commodities (energy, metals) are flat to down in FY28 and drag the total; OMCs add 2pp, but only by bouncing from a crash in FY27 (still below FY26).
+- The real ask is the core: non-financial, non-commodity companies at **+18% in FY27 and +20% in FY28, after +8% in FY26**, on sales growth well below that. That is where the margin assumption sits, and it is the group our RBI ex-refiner evidence speaks to.
+- Financials are about a third of the growth at ~14–15% a year: a separate check (credit growth, lending margins, credit costs).
+- So step 2 (drivers) should cover: (1) banks and NBFCs, (2) the core (autos, industrials incl. transport, healthcare, telecom), (3) the OMC bounce as a one-off.
+
 ## C. Bloomberg data needed (tied to each claim)
 
 | # | Claim it supports | Data | Bloomberg (suggested) | Priority |
