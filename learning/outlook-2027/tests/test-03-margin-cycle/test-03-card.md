@@ -186,3 +186,38 @@ Chart: [chart6-margins-all-companies.png](charts/chart6-margins-all-companies.pn
 **f) Meaning.** The kept finding (I10) now holds for the broad market (I22): no depressed margins to recover for FY28. IT is the only group below its history, and that is structural (since FY23), not a cyclical dip.
 
 **g) Sai's reaction:** *(to add)*
+
+
+## 13. Follow-up 3d (10 Dec 2026): the new official Output PPI and trial Input PPI vs our 3b construction
+*Sai, 10 Dec: "What are output producer price index and trial input producer price index introduced recently, add those time series and evaluate if those are more relevant than the construction we did ... rely on official docs only".*
+
+**a) What they are (official docs only).** With the move of WPI to base 2022-23 (2026), the Office of the Economic Adviser (OEA, DPIIT) launched Producer Price Indices (PIB release PRID 2272872; monthly releases e.g. PRID 2323098; files and notes at eaindustry.nic.in/download_data_2223.asp).
+- **Output PPI (OPPI):** prices producers *receive* for what they make, at basic prices (no taxes), weighted by the Supply Table of 2022-23. Monthly from Apr 2023. Groups follow the industry code (NIC): manufacturing is 69.94 of 100 and *includes coke & refined petroleum (7.15)*, which WPI puts in "fuel & power".
+- **Trial Input PPI (IPPI):** prices manufacturers *pay* for everything they use, at purchaser prices (incl. taxes, transport), weighted by the Use Table of 2022-23. Manufacturing only. OEA: "published on an experimental basis March 2026 onwards to examine the data quality and also receive feedback". Revisions are real (Aug 2026: 104.2 provisional, 105.1 now).
+- OEA's stated purpose: having both "gives a better understanding of the price movements of output produced vis-a-vis inputs being used in an industry". WPI runs in parallel for 5 years, then stops.
+
+**b) Data.** `raw/oea_output_ppi_monthly_2223.csv` (OPPI all, agriculture, mining, manufacturing, coke & refined petroleum, electricity; Apr 2023–Oct 2026) and `raw/oea_trial_input_ppi_mfg_monthly_2223.csv` (IPPI manufacturing plus coke, basic metals, food, chemicals; Mar–Oct 2026), from OEA's Nov 2026 files, pulled through the browser on Sai's computer. Sheets *PPI_vs_WPI* and *PPI_worked_example*; script `build-test-03d-ppi.py`; chart `build-charts-test-03d.py`.
+
+**c) Method.** IPPI has only 8 months, so no year-on-year rate yet. Compare the change from Mar to Oct 2026 for both pairs: official (OPPI mfg vs IPPI mfg) and ours (WPI manufactured vs WPI primary + fuel at 2022-23 weights).
+
+**d) Results.** Chart: [chart7-official-ppi-vs-wpi-split.png](charts/chart7-official-ppi-vs-wpi-split.png)
+
+| Mar → Oct 2026 | Output | Input | Spread |
+|---|---|---|---|
+| Official pair (OPPI mfg / IPPI mfg) | +8.0% | +7.2% | **+0.8pp** |
+| Our 3b (WPI mfg / primary + fuel) | +5.3% | +13.6% | **−8.3pp** |
+| Official, ex refined petroleum (approx.) | +5.4% | +7.5% | **≈ −2pp** |
+
+- The gap is almost all **refined fuel**: OPPI counts refiners as manufacturers, and their prices rose +34% (92.7 → 124.2). Take them out and OPPI manufacturing (+5.4%) matches WPI manufactured (+5.3%).
+- On the input side, IPPI rose half as fast as our composite because factories mostly buy *other factories' output* (steel +6.6%, chemicals +13.5%, food products +8.7%, refined fuel +5.0%), not raw crude and farm goods. Our composite is 37% fuel & power, which rose +24% over the period.
+- OPPI manufacturing is +12.9% y/y in Oct 2026 vs WPI manufactured +9.5%; again, the difference is refined petroleum.
+
+**e) Are they more relevant? Verdict.**
+- **For the concept, yes.** IPPI is built for exactly our question (what manufacturers pay, weighted by what they actually buy), and the OPPI/IPPI pair is the official output-vs-input comparison. Our 3b input proxy is a choice we made; it overweights raw fuel and ignores intermediate goods.
+- **For use today, not yet on its own.** IPPI is trial, revised, 8 months long, and has no year-on-year rate until Mar 2027, so it cannot be tested against RBI margins (our 3b spread can, from 2012). Basic vs purchaser prices also means the pair is not an exact margin measure.
+- **What changes:** our −5 to −9pp squeeze likely *overstates* the pressure on the average manufacturer. The official pair says about flat (whole manufacturing) to about −2pp (non-oil manufacturing). So the 3b sign (costs at least keeping pace with prices, no tailwind for +80bp in FY28) holds, but the size of the squeeze shrinks a lot. That fits RBI margins holding flat (−0.1pp) in FY27 so far better than our 3b number did.
+- **Plan:** keep 3b as the long-history tool; track the official pair monthly (14th of each month) as the primary read on the current spread; switch to IPPI y/y from Mar 2027.
+
+**f) Data notes.** The ex-refined-petroleum figures remove one group from a fixed-weight index (approximate, assumes IPPI group weights sum to 100). OEA's methodology manual and metadata PDFs could not be read as text in the browser; definitions above are from the PIB releases and the OEA download page.
+
+**g) Sai's reaction:** *(to add)*

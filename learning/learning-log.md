@@ -319,3 +319,10 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Lesson 56 (provisional):** "Cheaper" needs a "than what". A falling P/E is not a cheaper market if the alternative (bonds) re-priced by as much.
 **Lesson 57 (provisional):** When a series breaks (the 2021 P/E switch), the raw full history can give the wrong answer (55th percentile here vs 26th like for like). Compare within the clean stretch, and use the scaled full history only as a check.
 **Sai's reaction:** *(pending)*
+
+## 10 Dec 2026: Test 03d, the new official producer price indices vs our WPI split
+**Sai's ask:** what are the new Output PPI and trial Input PPI, add them, and are they more relevant than our primary + fuel vs manufactured construction? Official docs only.
+**What they are:** OEA (DPIIT) launched them with the 2022-23 WPI base. Output PPI = prices producers receive (basic prices, Supply-Table weights, from Apr 2023). Trial Input PPI = prices manufacturers pay for everything they use (purchaser prices, Use-Table weights, manufacturing only, experimental since Mar 2026). WPI is to be discontinued after 5 years.
+**Result:** Mar–Oct 2026, official spread +0.8pp (about −2pp without refined petroleum) vs our −8.3pp. Most of the gap is refined fuel (an output in OPPI, an input for us) and intermediate goods (factories buy steel and chemicals, which rose far less than crude).
+**Lesson 58 (provisional):** A home-made proxy encodes a guess about who buys what. When the official input-output weights arrive, check the proxy against them before trusting its size; the sign can survive while the magnitude does not.
+**Sai's reaction:** *(pending)*
