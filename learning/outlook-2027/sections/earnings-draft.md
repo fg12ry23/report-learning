@@ -14,6 +14,21 @@ Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales on
 2. *"The 15% is really a 20% ask on the core."* Concentration: a third is financials, 2pp an OMC bounce, the rest needs core companies to go from +8% to +20%.
 3. *"FY28 needs every lever to work at once."* Sales above GDP, margins at the top of their range, lower costs below EBITDA, profits at a record share of GDP. Each is plausible alone; together it is a boom-year outcome. **Recommended: 3, using 2 as the way in.**
 
+**Consistency audit (11 Dec, Sai: "is the data consistent across overlapping charts?")**
+
+| Exhibit | Universe | Measure | Period |
+|---|---|---|---|
+| Ex 1, 2, 7 | NSE200, consolidated, incl. PSUs (Bloomberg) | PAT, sales, EBITDA; consensus | FY19–FY29E |
+| Ex 3, 4 | RBI: ~1,800 listed private non-financial manufacturers, standalone | Operating margin, raw-material share; WPI spread | Q1 FY15–Q2 FY27 actuals |
+| Ex 5 | Nifty 500 total PAT (NSE) vs nominal GDP (MoSPI) | Profit/GDP | FY00–FY26 (6 points) |
+| Ex 6 | Nifty 50 trailing EPS from P/E (NSE) | Dec-to-Dec EPS growth | 2000–2025 |
+
+Where they overlap and what we found:
+1. **Base rate threshold (fix needed).** Ex 6 used "16%" from the secondary-report consensus (16–18%). NSE200 consensus is 15.3%. At 15%, 2 of 9 years since 2008 that followed a 10%+ year got there (2022: 15.4%, 2024: 15.7%), not 0 of 9. Use the NSE200 number as the bar and say 2 of 9. Still rare, less dramatic.
+2. **Profit/GDP point (fix needed).** Test 05's FY28 point (~5.7%) used 14% / 17%. With NSE200 consensus (13.9% / 15.3%) and nominal GDP +10% a year, it is ~5.6%. Same message, right inputs.
+3. **Margins, RBI vs NSE200 (consistent on levels, not on FY27).** FY26 level: both at their median (RBI mfg 14.1% vs 14.2%; NSE200 goods core 15.7% vs 15.4%). FY27: RBI H1 actuals flat, consensus full year −0.8pp. Rule for the text: RBI for what has happened (to Q2 FY27), NSE200 for what consensus expects; never put both on the same year in one sentence.
+4. **Universes.** Four different universes. Rule: every consensus claim in NSE200 only; every history claim labelled with its universe in the exhibit title.
+
 **Working title:** FY28 earnings: a 15% headline that needs every lever to work
 
 **Points and sub-points**
@@ -21,7 +36,7 @@ Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales on
 2. *Lever 1, margins.* Consensus takes core margins back to the top of their range by FY28. But margins are already at their median while raw materials take a record share of sales; input costs are rising faster than output prices, for manufacturers without refiners too; in 7 of 9 past squeezes margins fell. → Ex 3, Ex 4
 3. *Lever 2, prices.* Core sales +12.6% (above nominal GDP) while commodity prices fall only works if companies keep their prices as costs ease. That is the same bet as lever 1, so the two fail together. → text
 4. *Lever 3, below EBITDA.* ~2.5pp of core growth from lower interest, depreciation and tax relative to EBITDA, after the 2026 rate hikes and during a capex cycle. → text
-5. *Is it possible? The base rate.* EPS has grown with nominal GDP over 26 years; profits are a record 5.2% of GDP and consensus needs ~5.7%; since 2008 no year after a normal 10%+ year reached 16%. → Ex 5, Ex 6
+5. *Is it possible? The base rate.* EPS has grown with nominal GDP over 26 years; profits are a record 5.2% of GDP and consensus needs ~5.7%; since 2008 only 2 of 9 years after a normal 10%+ year reached 15% (and none 16%); profits ~5.6% of GDP in FY28E. → Ex 5, Ex 6
 6. *What we expect.* If core margins only hold, FY28 is ~13%; if below-EBITDA gains don't come either, ~12%; if the OMC bounce is half, ~11%. A normal year, not a bad one, but downgrades through 2027. Signposts: Q3/Q4 FY27 margins, the official output vs input PPI, crude. → Ex 7
 
 **Exhibits (simple, one message each)**
