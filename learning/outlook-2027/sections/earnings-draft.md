@@ -7,6 +7,35 @@
 ## A. The story in one breath (revised 11 Dec after Sai's NSE200 data; no targets in this section)
 Consensus has NSE200 profits growing 15% in FY28 and 12.5% in FY29, but sales only 7.7% and 8.4% (ex-financials 6.5% and 7.6%), below nominal GDP. So FY28 is a margin story: EBITDA margin +129bp to 18.3%, then +57bp to 18.9%, the second-highest in the series after FY21, and spread across almost every sector. That is the same set-up as FY26, when +225bp of margin was baked in and PAT growth was later cut from 18% to ~13%. Our evidence says the margin is not coming: margins are already at their 12-year median, raw materials take a record share of sales, and input costs are rising faster than output prices, including for manufacturers without refiners. Without the margin, FY28 looks like a high-single to low-double digit year, which is also what history says is normal (EPS ≈ nominal GDP; profits already a record share of GDP).
 
+## A4. The section in layers (11 Dec)
+
+**Level 1 (one line).** Indian companies have done the easy part; next year's earnings need everything to go right at once, so expect good, not great, growth.
+
+**Level 2 (four sentences).**
+1. Companies have had a strong run, and they protected margins through the 2026 cost spike by raising prices.
+2. That leaves no cushion: margins are only normal, raw materials take their biggest bite in over a decade, and costs are still rising faster than prices.
+3. Yet the market expects profit growth to speed up to about 15% in FY28, which needs margins back at their recent highs, prices held as costs ease, and lower interest and depreciation, all at once.
+4. That rarely happens, so a normal low-teens year is more likely, and the risk through 2027 is downgrades.
+
+**Level 3 (with the facts).**
+1. *The run.* (a) Listed profits have outgrown the economy since FY20 and are a record ~5.2% of GDP. (b) In 2026 input costs jumped with crude, but margins held because companies passed costs on.
+2. *The catch.* (a) Manufacturing margins are at their 12-year median (14.1% vs 14.2%, RBI). (b) Raw materials take their highest share of sales in over a decade. (c) Input costs are rising faster than output prices; in the past, that has usually meant lower margins a year on.
+3. *The ask.* (a) NSE200 profits are expected to grow 14%, 15% and 12.5% in FY27–29. (b) About a third of FY28 comes from banks and NBFCs and 2pp from oil marketers recovering; the rest needs the other companies' profit growth to go from 8% to about 20%. (c) For them that means sales up ~12.6%, margins back at FY24–25 highs, and ~2.5pp from lower interest and depreciation. (d) Holding prices while costs fall is the same bet as margins rising, so these fail together.
+4. *Our view.* (a) Since 2008, only 2 of 9 years after a 10%+ year reached 15%; over 26 years EPS grew with nominal GDP; FY28 consensus takes profits to ~5.6% of GDP. (b) If margins just hold, FY28 is ~13%; ~12% without lower interest and depreciation; ~11% if the oil-marketer recovery is half. (c) Watch: Q3/Q4 FY27 results, the output vs input price gap, crude, credit growth.
+
+**Level 4 (exhibits, where they sit).**
+
+| Beat | Exhibit | Source | Status |
+|---|---|---|---|
+| 1 | Profits as a share of GDP, FY00–FY26 and FY28E | Test 05 chart 3 | Update FY28 point to NSE200 consensus (~5.6%) |
+| 2 | Input-output price gap vs y/y margin change, manufacturing ex-refiners, **annual** | Test 03 chart 4a | Redo annually (Sai: no quarterly) |
+| 3 | Where FY28's 15% comes from: banks & NBFCs, oil marketers, everyone else, other commodities | Test 08 | New, 4 bars |
+| 3 | Core margins: back to FY24–25 highs | Test 08 chart 6 | Drop median lines |
+| 4 | EPS growth each year since 2000, 15%+ years marked, FY28E bar | Test 05 chart 1 | Redo with 15.3% bar |
+| 4 | Table: FY28 growth if each lever falls short (15.3 → 13.4 → 12.2 → 11.2) | Test 08 | New |
+
+Optional: core profit bridge (Test 08 chart 5) as a back-up or appendix.
+
 ## A3. Definitions and tone (11 Dec, Sai: "what margins, growth, EPS are we talking about and why?" and "shouldn't read like a clinical dissection of consensus")
 
 **What we measure, and why**
