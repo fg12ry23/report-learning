@@ -239,7 +239,7 @@ The bigger concern is that costs are still running ahead of prices. So far in FY
 
 ### Para 4 (draft v1, 11 Dec) + Exhibit 2
 
-**FY28 ESTIMATES BANK ON YHPRUM'S LAW - EVERYTHING THAT CAN WORK, WILL WORK**
+**FY28: CONSENSUS HAS READ MURPHY BACKWARDS**
 
 Against this backdrop, consensus expects NSE200 profits to grow 15% in FY28, a little faster than this year. At the headline level this does not look demanding, but the mix tells a different story. About a third of the growth comes from banks and NBFCs, and a good part of the rest from oil marketing companies recovering from a weak FY27 (Exhibit 2). Take these out, and the remaining companies need profit growth to rise from 8% in FY26 to about 20% in FY28. For that, consensus is counting on sales growing faster than the economy, margins going back to their FY24-25 highs, and lower interest and depreciation costs, all in the same year.
 
