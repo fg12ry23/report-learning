@@ -219,7 +219,17 @@ Return arithmetic: now = P/E on FY28 × FY28 EPS; target = m × FY29 EPS. Return
 Our own tests use December trailing EPS (roughly Oct–Sep), not fiscal years. Fine for base rates and 5-year comparisons; for the target itself use Bloomberg fiscal-year consensus.
 
 ## D. Draft text
-### Para 1 (draft v1, 11 Dec)
+### Title, lead-in and para 1 (draft v2, 11 Dec)
+
+**Earnings: the easy part is done**
+
+Whether 2027 decides the India story well depends a lot on earnings. Companies come into the year in good shape. The harder question is what the market now expects of them.
+
+Indian companies have had a strong few years. NSE200 profits have more than doubled since FY21 and, for the last three years, have kept pace with the economy. This year tested them. Input costs jumped with crude, yet companies held their margins by raising prices. That is real pricing power, and it is the good news.
+
+*Exhibit: none here. Exhibit 1 (margins vs the input-output price gap) comes with para 2.*
+
+### Para 1 (draft v1, superseded)
 Indian companies have had a good run. Profits of the NSE200 companies have more than doubled since FY21, from Rs5.7 lakh crore to Rs14.6 lakh crore in FY26. For the last three years they have grown in step with the economy, at about 4% of GDP. This year tested them. Crude and other input costs jumped, but companies held on to their margins by raising prices. In the first half of FY27, manufacturers' operating profits grew as fast as their sales, about 23%. That is the good news: companies have pricing power.
 
 *Facts: NSE200 PAT FY21 5,677,230 and FY26 14,561,025 (INR mn, Test 08); NSE200 PAT ÷ nominal GDP FY24–26 ~4.2%; RBI listed manufacturers H1 FY27 sales +23.4%, operating profit +23.9%.*
