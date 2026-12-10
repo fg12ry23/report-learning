@@ -20,9 +20,9 @@
 | I10 | Manufacturing margins aren't depressed | 03 | High | Reviewed (keep: the margin-level chart) |
 | I11 | ~~Consensus +80bp FY28 margin gain needs crude ≈ $76~~ | 03 | – | Dropped (Sai: prediction not sound) |
 | I12 | ~~H2 FY27 margins carry a downside risk consensus isn't pricing~~ | 03 | – | Dropped (Sai: prediction not sound) |
-| I13 | Nov 2026 is the biggest buying burst after a selling spell in 20 years | 04 | High | New |
-| I14 | After past bursts, foreigners kept buying (6 of 6 over the next year) | 04 | Medium (6 cases) | New |
-| I15 | But a burst says nothing about returns: India beat EM in only 3 of 6 | 04 | Medium (6 cases) | New |
+| I13 | Nov 2026 is the biggest buying burst after a selling spell in 20 years (4.0σ above normal) | 04 (4c) | High | Strengthened 10 Dec |
+| I14 | After past bursts, foreigners kept buying overall (4 of 4 on mean + 2σ), but not on the exchange (0 of 2) | 04 (4c) | Low (4 cases) | Weakened 10 Dec |
+| I15 | But a burst says nothing about returns: India beat EM in only 2 of 4 (mean + 2σ) | 04 (4c) | Medium (4 cases) | Strengthened 10 Dec |
 | I16 | November's burst was real exchange buying, not an IPO/QIP rush | 04 | High | New |
 | I17 | Since 2021 foreigners buy new paper and sell old | 04 | High | New |
 | I21 | Costs are outrunning factory prices again (spread −5 to −8pp); +80bp FY28 isn't showing in prices | 03 (3b) | Medium | Revised 10 Dec: size overstated (see I29) |
@@ -177,19 +177,22 @@ $16.8bn, 3.7× the usual monthly swing, after $10.9bn of net selling over May–
 - *Confidence:* High
 - *Pillars:* 1
 - *Status:* New; awaiting Sai. **Confirmed by the split (9 Dec):** 93% was exchange buying; on that alone it is still 3.5×, still the record.
+**Strengthened by the mean + 2σ re-run (10 Dec, §12):** measured from the average month (which was −$1.1bn), November is 4.0σ; the next biggest is 2.7σ.
 
 **I14. After past bursts, foreigners stayed net buyers for the next year: 6 of 6 times, median $13bn against $8.5bn in an ordinary year.**
 In half the cases (2016, 2017, 2019) the buying was no bigger than normal.
 **Weakened by the split (9 Dec):** on the exchange alone, buying continued after only 3 of 5 bursts (median +$6.8bn vs +$3.9bn normally). After 2017 and 2019 foreigners were net sellers on the exchange; new-issue buying kept the total positive. See I16.
-- *Backed by:* Test 04, chart 2; follow-up chart 5
-- *Confidence:* Low-medium (5 cases, split 3–2)
+**Weakened again by the mean + 2σ re-run (10 Dec, §12):** Feb 2012 and Mar 2016 are no longer bursts (the 3 years before them were already net buying). Total flows stayed positive after all 4 left (median +$11.0bn vs +$8.5bn normal), but the only past bursts on exchange buying alone (2017, 2019) were both followed by a year of exchange selling (0 of 2). Follow-through now rests on 2009 and 2020, both global liquidity waves.
+- *Backed by:* Test 04, chart 2; follow-up charts 5, 6, 7
+- *Confidence:* Low (4 cases; 2 on the exchange)
 - *Pillars:* 1, 7
 - *Status:* New; awaiting Sai
 
 **I15. A burst says nothing about returns.**
 Twelve months on, the Nifty in dollars ranged from −32% to +50%, and India (Nifty) beat EM in only 3 of 6, which is no better than an ordinary year. Whether foreigners are rewarded in 2027 depends on earnings (pillar 2), not on the size of November's buying.
-- *Backed by:* Test 04, chart 3
-- *Confidence:* Medium (only 6 cases; 2019 was hit by Covid)
+**Strengthened by the mean + 2σ re-run (10 Dec):** after the 4 remaining bursts India beat EM in 2 of 4, median −5pp, against +4pp (60%) in an ordinary year.
+- *Backed by:* Test 04, chart 3; follow-up chart 7
+- *Confidence:* Medium (only 4–6 cases; 2019 was hit by Covid)
 - *Pillars:* 1, 2
 - *Status:* New; awaiting Sai
 

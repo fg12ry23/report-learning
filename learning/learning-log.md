@@ -338,3 +338,9 @@ File: [outlook-2027/analysis/fpi-active-vs-passive-nov2026.xlsx](outlook-2027/an
 **Result:** it does (industry tables 5A/5B; private refiners only, ~12% of manufacturing sales). Without them, 3b's squeeze signal is unchanged (7 of 9 quarters margins fell) and the correlation dips from 0.50 to 0.43. FY27 ex-refiner margins slipped a little more (−0.25pp in Q2), so refiners slightly cushioned the total.
 **Lesson 60 (provisional):** When a proxy is challenged, test it on the cleanest version of the outcome too. If the signal survives, you can defend it with evidence, not just logic.
 **Sai's reaction (10 Dec):** "Yeah lets take this as the outcome from the test." Chart 4a (spread vs ex-refiner margin change) is the kept result.
+
+## 10 Dec 2026: Test 04c, bursts measured from normal (mean + 2σ)
+**Sai's ask:** should a burst be "> 2σ" or "> mean + 2σ"? Re-run on mean + 2σ, keep the old version beside it, and reuse the saved data (no fresh pulls).
+**Result:** no new bursts; Feb 2012 (1.8σ) and Mar 2016 (1.5σ) drop out because the 3 years before were already net buying. Nov 2026 grows from 3.7× to 4.0σ because the average month before was selling. On the 4 left, total flows stayed positive in all, but India beat EM in 2 of 4 (median −5pp), and the two exchange-only bursts (2017, 2019) were both followed by a year of exchange selling. Card §12: [test-04-card.md](outlook-2027/tests/test-04-fpi-buying-bursts/test-04-card.md).
+**Lesson 61 (provisional):** "Unusual" needs a baseline. Dividing by the standard deviation without subtracting the mean quietly assumes normal is zero; that flatters months in a buying regime and understates months in a selling regime. Check what a z-score is measured from.
+**Sai's reaction:** *(pending)*

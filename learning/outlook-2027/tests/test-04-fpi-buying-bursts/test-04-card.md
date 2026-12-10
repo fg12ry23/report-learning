@@ -2,13 +2,14 @@
 
 *Card written 9 Dec 2026 before any data was pulled (sections 1–5); run on 9 Dec (sections 6–9). Pillar 1 (India vs EM flows) → the hook. Menu item 1a.*
 
-**Files:** [test-04-data.xlsx](test-04-data.xlsx) (explained workbook; split in sheets *Split_data*, *Split_bursts*) · [build-test-04.py](build-test-04.py) · [build-test-04b-split.py](build-test-04b-split.py) · [build-charts-test-04.py](build-charts-test-04.py) · [raw/](raw/) · [charts/](charts/)
+**Files:** [test-04-data.xlsx](test-04-data.xlsx) (explained workbook; split in sheets *Split_data*, *Split_bursts*; mean + 2σ re-run in *MeanAdj_data*, *MeanAdj_bursts*) · [build-test-04.py](build-test-04.py) · [build-test-04b-split.py](build-test-04b-split.py) · [build-test-04c-mean-adjusted.py](build-test-04c-mean-adjusted.py) · [build-charts-test-04.py](build-charts-test-04.py) · [raw/](raw/) · [charts/](charts/)
 
 ---
 
 ## Takeaway (one line)
 **Past bursts like November's were followed by more foreign buying, but not by better returns. "Foreigners are back" says something about flows in 2027, and almost nothing about whether India beats EM.**
 **Follow-up (§11): November was real exchange buying (93% secondary), not an IPO/QIP rush. But on the exchange alone, buying carried on after only 3 of 5 past bursts, so "flows persist" is weaker than it first looked.**
+**Re-run (§12, 10 Dec): measuring bursts from the average month instead of from zero, Nov 2026 is even bigger (4.0σ), but Feb 2012 and Mar 2016 drop out. What is left is weaker: India beat EM in 2 of 4, and both bursts that pass on exchange buying alone (2017, 2019) were followed by a year of exchange selling.**
 
 ## What we did, step by step (plain English)
 1. **Data.** We took NSDL's monthly record of foreign (FPI) buying and selling of Indian shares since 2002, the Nifty 50 (Sensex as a cross-check), the rupee, and an emerging-markets index (the EEM fund). All are free.
@@ -27,6 +28,8 @@
 | [chart3-returns-after-bursts.png](charts/chart3-returns-after-bursts.png) | Nifty in US$ and Nifty minus EM, 12 months after each burst | Returns were a coin toss: Nifty in US$ from −32% to +50%. India beat EM in 3 of 6, which is no better than a normal year. |
 | [chart4-primary-vs-secondary.png](charts/chart4-primary-vs-secondary.png) | Each burst split into exchange buying and new issues | Nov 2026 is 93% exchange buying. Aug 2020 was the IPO/QIP rush (61% primary). |
 | [chart5-flows-after-bursts-secondary.png](charts/chart5-flows-after-bursts-secondary.png) | Next-12-month flows, all vs exchange only | On the exchange, buying continued after 3 of 5 bursts. In 2017 and 2019 only new-issue buying kept the total positive. |
+| [chart6-old-vs-new-burst-size.png](charts/chart6-old-vs-new-burst-size.png) | Each burst's size on the old yardstick (from zero) and the new one (from the 3-year average) | Feb 2012 and Mar 2016 are no longer bursts; Nov 2026 gets bigger (3.7× → 4.0σ). |
+| [chart7-after-bursts-mean-adjusted.png](charts/chart7-after-bursts-mean-adjusted.png) | What followed, with the dropped bursts greyed | Feb 2012, the best flow year, drops out; among the 4 left, India beat EM in 2. |
 
 ---
 
@@ -176,3 +179,63 @@ After 2017 and 2019, foreigners were **net sellers on the exchange** over the ne
 - **Sai's question:** the November burst is genuine. It is not an IPO/QIP rush.
 - **I14 is weakened:** on the exchange, buying carried on after 3 of 5 bursts, not 6 of 6. The flow call for 2027 moves from "it continues" to "more likely than not, but not a given".
 - **I15 is unchanged:** returns still depend on earnings. If anything, the two bad-return cases (2017, 2019) are exactly the two where exchange buying reversed, so flows and returns move together. The burst alone doesn't tell you which you'll get.
+
+---
+
+## 12. Re-run (10 Dec, Sai asked): should a burst be "> 2σ" or "> mean + 2σ"?
+
+*An extension of Test 04, not a new test. No new data: built from the same raw files and sheets (Monthly_data, Split_data). The original version is kept unchanged above; the new one sits beside it in sheets MeanAdj_data and MeanAdj_bursts.*
+
+**What we test.** The original test called a month a burst when its buying was more than 2× the usual swing (standard deviation) of the previous 3 years: **flow ÷ swing > 2**. That measures distance from **zero**. Sai's question: should it be distance from **normal** instead, **(flow − average month) ÷ swing > 2**, i.e. above the 3-year mean + 2σ?
+
+**Why it matters.** A burst means "unusual compared with normal", and normal FPI flows are not zero. If foreigners were buying on average in the 3 years before, the old test sets the bar too low (a month looks big only because every month is positive). If they were selling on average, as in 2023–26, it sets the bar too high. Mean + 2σ is the right definition; the old one is a shortcut that works only when the average month is near zero.
+
+**Data.** Same as §6: NSDL monthly FPI equity flows in US$ (Monthly_data F), and the NSDL exchange/primary split (Split_data). Same settings: 2 swings, 36-month look-back, 6 months of net selling before.
+
+**Method, step by step.**
+1. For each month, take the 36 months before it. Work out their **average** (new) and their **usual swing**, i.e. standard deviation (as before).
+2. New size = (this month's flow − the average) ÷ the swing. New bar in dollars = average + 2 × swing.
+3. Burst if the new size is above 2 **and** the 6 months before were net selling (unchanged).
+4. Do the same for exchange (secondary) flows alone, against their own average and swing.
+5. Compare which months change, then re-do the "what followed" table on the new set.
+
+### Results
+
+**a) Which bursts change.** No new month qualifies. Two drop out:
+
+| Burst | Flow, US$ bn | Average month before, US$ bn | Usual swing, US$ bn | Old size (×) | **New size (σ)** | Still a burst? |
+|---|---|---|---|---|---|---|
+| May 2009 | 4.3 | +0.3 | 2.0 | 2.15 | 2.01 | Yes, just |
+| Feb 2012 | 5.1 | **+1.4** | 2.1 | 2.49 | **1.82** | **No** |
+| Mar 2016 | 3.2 | +0.8 | 1.6 | 2.01 | **1.52** | **No** |
+| Mar 2017 | 4.8 | +0.7 | 1.5 | 3.12 | 2.69 | Yes |
+| Mar 2019 | 4.9 | +0.3 | 1.8 | 2.76 | 2.59 | Yes |
+| Aug 2020 | 6.4 | +0.2 | 2.4 | 2.69 | 2.60 | Yes |
+| **Nov 2026** | **16.8** | **−1.1** | **4.5** | **3.75** | **4.00** | **Yes, and bigger** |
+
+- **Feb 2012 drops** because 2009–11 was a strong buying period (+$1.4bn in an average month). A $5.1bn month was only $3.8bn above normal.
+- **Mar 2016 drops.** It was already borderline (2.01×).
+- **Nov 2026 grows.** The average month before was *selling* (−$1.1bn), so November was $18bn above normal: 4.0 swings. The next biggest is 2.7.
+
+**b) Exchange buying alone.** On the new rule only **Mar 2017 (2.6σ), Mar 2019 (3.3σ) and Nov 2026 (3.9σ)** are bursts. Aug 2020 still isn't (1.2σ, the QIP month), and Mar 2016 falls to 1.6σ.
+
+**c) What followed: old set vs new set.**
+
+| Next 12 months | Old set (6 bursts): median | positive | **New set (4): median** | **positive** | Ordinary 12m: median | positive |
+|---|---|---|---|---|---|---|
+| Foreign flows (all) | +$13.3bn | 6 of 6 | **+$11.0bn** | **4 of 4** | +$8.5bn | 73% |
+| Nifty in US$ | +13% | 4 of 6 | +13% | 3 of 4 | +6% | 65% |
+| Nifty − EM | +0pp | 3 of 6 | **−5pp** | **2 of 4** | +4pp | 60% |
+| Exchange-only flows | +$6.8bn (5 with a split) | 3 of 5 | **−$4.6bn** (2017, 2019) | **0 of 2** | +$3.9bn | 62% |
+
+### Data notes
+- **Very few cases.** 4 past bursts on total flows, 2 on exchange flows. Read these as a warning sign, not a rule. May 2009 only just passes (2.01σ); at 2.05σ it would drop too.
+- The average and the swing use the same 36 months, so they move together. A different look-back (Assumptions B6) changes both.
+- The trailing average is itself pulled up by past bursts. That is intended: a burst should stand out from the recent regime, not from zero.
+- Same price-return, US$ basis as §6. Nothing re-downloaded: every number traces back to raw/ through Monthly_data and Split_data.
+
+### What it changes
+- **I13 is stronger.** Nov 2026 is the biggest burst on either yardstick, and by a wider margin on the right one (4.0σ vs 2.7σ).
+- **I14 is weaker again.** Total flows still stayed positive after all 4 remaining bursts, but the median falls to $11bn (still above the $8.5bn normal), and the cases dropped include the best one (Feb 2012, +$26bn). On the exchange, the only past bursts left (2017, 2019) were both followed by a year of exchange **selling**. "Flows persist" now rests mostly on 2009 and 2020, which were global liquidity waves.
+- **I15 is stronger.** After the 4 remaining bursts, India beat EM in 2 of 4, with a median of −5pp, worse than an ordinary year (+4pp, 60%).
+- **For the outlook:** the burst says foreigners are willing, but history gives no reason to expect it to carry on by itself. Whether it does depends on what drove it (a global liquidity wave like 2009/2020, or a rotation like 2017/2019). That is a question for pillar 2 and the dollar, not for the flow data.
