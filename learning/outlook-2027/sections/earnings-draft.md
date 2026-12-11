@@ -260,6 +260,14 @@ Another way to see the ask is against the size of the economy. Over the last thr
 
 *Exhibit 4: NSE200 profits as a share of the economy: flat for three years, rising in consensus* - tests/test-08-consensus-profit-pool/charts/chart9-profits-share-of-gdp.png. NSE200 PAT / nominal GDP (MoSPI 2022-23 base): FY23 3.6%, FY24 4.2%, FY25 4.1%, FY26 4.2%, FY27E 4.4%, FY28E 4.6%, FY29E 4.7%; nominal GDP +10% a year assumed from FY27. Goods-making margin FY23 14.4% -> FY24 16.3% (Test 08 Step 6).
 
+### Closing paras (draft v5, 11 Dec: new thinking, three ideas)
+
+We would look at FY28 a little differently. Consensus is in effect assuming the best of two different worlds. If input prices stay high, companies keep the topline from higher prices, but margins stay under pressure, as they have this year. If input prices ease, margins recover, but sales growth slows as selling prices follow costs down. FY28 estimates have sales of companies outside financials and commodities growing about 13% and their margins rising at the same time, which needs prices to stay up while costs come down. That can happen for a quarter or two, but it is hard to sustain for a full year across most of the market.
+
+There is also a cost to the pricing power companies have shown this year. The price increases that protected margins were paid for by households and smaller businesses, and that tends to show up later in slower volumes. So what held margins up in FY27 could be what holds sales back in FY28.
+
+Finally, close to half of FY28's growth depends less on how companies run their businesses than on decisions by the RBI and the government - the rate and liquidity stance for banks and NBFCs, and fuel pricing for oil marketers. That makes FY28 earnings as much a policy call as a business one, which fits our broader view that 2027 is the year that decides the India story.
+
 ### Review of Sai's laid-out version (11 Dec, photo inputs/sai-layout-v1-11dec.jpg)
 Language fixes suggested: "decided"->"decides"; "towline"->"topline"; drop duplicate "input costs rose sharply"; "flat (yoy)"->"flat on a year ago"; "shrinking space"->"little room"; last line of para 2 unclear; Exhibit 7 title "rising spread"->"input costs outpace output prices"; para 4 "lower interest and depreciation" contradicts the corrected para 5; Exhibit 8 "primarily" overstates (financials + OMCs = 7.5 of 15.3pp); para 5 "reluctance to invest" helps PAT (lower depreciation), so it cuts against the argument.
 
