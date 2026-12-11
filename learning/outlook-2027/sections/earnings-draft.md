@@ -260,6 +260,15 @@ Another way to see the ask is against the size of the economy. Over the last thr
 
 *Exhibit 4: NSE200 profits as a share of the economy: flat for three years, rising in consensus* - tests/test-08-consensus-profit-pool/charts/chart9-profits-share-of-gdp.png. NSE200 PAT / nominal GDP (MoSPI 2022-23 base): FY23 3.6%, FY24 4.2%, FY25 4.1%, FY26 4.2%, FY27E 4.4%, FY28E 4.6%, FY29E 4.7%; nominal GDP +10% a year assumed from FY27. Goods-making margin FY23 14.4% -> FY24 16.3% (Test 08 Step 6).
 
+### Review of Sai's laid-out version (11 Dec, photo inputs/sai-layout-v1-11dec.jpg)
+Language fixes suggested: "decided"->"decides"; "towline"->"topline"; drop duplicate "input costs rose sharply"; "flat (yoy)"->"flat on a year ago"; "shrinking space"->"little room"; last line of para 2 unclear; Exhibit 7 title "rising spread"->"input costs outpace output prices"; para 4 "lower interest and depreciation" contradicts the corrected para 5; Exhibit 8 "primarily" overstates (financials + OMCs = 7.5 of 15.3pp); para 5 "reluctance to invest" helps PAT (lower depreciation), so it cuts against the argument.
+
+### Closing paras (draft v4, 11 Dec: with thinking)
+
+We think FY28 is more likely to be a low-teens year for earnings than the 15% consensus has today, and the reasons go beyond the arithmetic. First, the cost squeeze of FY27 has not yet run its course. Margins tend to feel a wide gap between input and output prices with a lag - the last time the gap was this wide, in FY22, margins held for the year and fell in the next - and consensus is asking them to rise in exactly the year that lag would show up. Second, even a fall in crude may help less than it seems. Companies that raised prices this year will face pressure from customers, competitors and, in fuels, the government to pass some of the relief back, so margins are unlikely to keep all of it. Third, the part of the growth that looks safest is not without risk. Banks and NBFCs are expected to deliver a third of FY28's growth in a year when the RBI is tightening, which usually raises funding costs and slows credit rather than speeding it up.
+
+None of this makes FY28 a bad year. Low-teens earnings growth is still respectable. But it does mean the gap between what is expected and what is delivered is more likely to be closed by estimates coming down through 2027, as they did this year, than by companies surprising on the upside. For investors, that argues for paying for earnings that are already visible rather than for a recovery that has to be assumed.
+
 ### Para 6 (draft v3, 11 Dec: our view) + Exhibit 4
 
 **OUR VIEW - A DECENT YEAR, NOT A GREAT ONE**
