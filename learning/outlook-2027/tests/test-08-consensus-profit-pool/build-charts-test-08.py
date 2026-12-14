@@ -1,5 +1,5 @@
 # Charts for Test 08. Reads the cached values in test-08-data.xlsx (after LibreOffice recalculation).
-import os, openpyxl, matplotlib
+import os, csv, openpyxl, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+'/charts/'; os.makedirs(OUT,exist_ok=True)
 wb=openpyxl.load_workbook(HERE+'/test-08-data.xlsx',data_only=True)
@@ -116,7 +116,12 @@ fig.savefig(OUT+'chart7-fy28-growth-in-four-blocks.png',dpi=200); plt.close(fig)
 print('chart7 done')
 
 # 8 Exhibit 3 for the section: EBITDA margin ex-financials ex-commodities, FY19-FY28E
-d=rows('Step6_Margins',7,16,5); lab=[r[0] for r in d]; x=list(range(len(d))); v=[r[2]*100 for r in d]
+_S=['Auto Comps','Automobiles','Banks','Cement','Chemicals','Communication','Digital','Discretionary','Energy','Health Care','Industrials','Insurance','IT','Metals','NBFC','OMCs','Real Estate','Staples','Transport & Logistics','Utilities','Utility Equipment']
+_core=[s for s in _S if s not in ('Banks','Insurance','NBFC','Energy','Metals','OMCs')]
+_ld=lambda fn: {r['sub_sector']:r for r in csv.DictReader(open(HERE+'/raw/'+fn)) if r['basis'].startswith('base')}
+_E=_ld('nse200_ebitda_bloomberg_v2_FY06-29.csv'); _R=_ld('nse200_revenue_bloomberg_v2_FY06-29.csv')
+lab=['FY19','FY20','FY21','FY22','FY23','FY24','FY25','FY26','FY27E','FY28E']; x=list(range(len(lab)))
+v=[100*sum(float(_E[s][l.rstrip('E')]) for s in _core)/sum(float(_R[s][l.rstrip('E')]) for s in _core) for l in lab]
 fig,ax=plt.subplots(figsize=(9,5)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.07,right=0.95)
 ax.plot(x[:8],v[:8],color=BLUE,lw=2,marker='o',ms=5); ax.plot(x[7:],v[7:],color=BLUE,lw=2,ls='--'); ax.plot(x[8:],v[8:],ls='none',marker='o',ms=6,mfc='white',color=BLUE)
 for i in range(len(v)): ax.text(i,v[i]+(-0.45 if lab[i] in ('FY19','FY20','FY23','FY27E') else 0.22),f'{v[i]:.1f}',ha='center',fontsize=9,color=TXT,weight='bold' if lab[i]=='FY28E' else 'normal')
