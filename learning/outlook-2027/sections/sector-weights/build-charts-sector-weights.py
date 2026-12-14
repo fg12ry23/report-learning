@@ -16,18 +16,18 @@ SHORT={'Discretionary ex-autos (incl. durables)':'Discretionary ex-autos','Consu
 sh=lambda n:SHORT.get(n,n)
 # Chart 1: growth vs valuation, rows with usable history (leaf level: sectors without subs + sub-sectors)
 leaf=['Core IT','Ex-OMCs','Real Estate','Other financials','Consumer Staples','Industrials','Autos','Discretionary ex-autos (incl. durables)','Cement','Chemicals','Metals','Utilities','Health Care']
-fig,ax=plt.subplots(figsize=(10,6.2)); fig.subplots_adjust(top=0.80,bottom=0.12,left=0.09,right=0.97)
+fig,ax=plt.subplots(figsize=(10,6.2)); fig.subplots_adjust(top=0.77,bottom=0.12,left=0.09,right=0.95)
 ax.axhline(0,color=TXT2,lw=0.8); ax.axvline(0,color=TXT2,lw=0.8)
 for n in leaf:
     x=g1[n][4]; y=g2[n][4]; st=calls[n][8]
     ax.scatter(x,y,s=90,color=COL[st],zorder=3,edgecolor='white')
     ax.annotate(sh(n),(x,y),xytext=(6,4),textcoords='offset points',fontsize=9,color=TXT)
-ax.set_xlim(right=9.8); ax.set_xlabel('Earnings growth FY27-29 (CAGR) minus NSE100 bottom-up (11.9%), pp   →  faster than the market'); ax.set_ylabel('FY27 P/E gap to own FY16-24 average, minus the market gap, pp\n↑ dearer than usual vs the market')
+ax.set_xlim(right=12.5); ax.set_xlabel('Earnings growth FY27-29 (CAGR) minus NSE100 bottom-up (11.9%), pp   →  faster than the market'); ax.set_ylabel('FY27 P/E gap to own FY16-24 average, minus the market gap, pp\n↑ dearer than usual vs the market')
 ax.text(0.99,0.02,'Faster and cheaper than usual',transform=ax.transAxes,ha='right',fontsize=9,color=TXT2); ax.text(0.01,0.97,'Slower and dearer than usual',transform=ax.transAxes,fontsize=9,color=TXT2,va='top')
 for k,c in COL.items(): ax.scatter([],[],color=c,s=60,label=f'{k} (our 2027 call)')
 ax.legend(frameon=False,loc='center left',fontsize=9,bbox_to_anchor=(0.0,0.62)); ax.grid(color=GRID,lw=0.6); ax.set_axisbelow(True)
-title(fig,'Chart 1. Utilities and health care are dear for their growth',
- 'NSE100 sectors whose P/E history is usable (banks, telecom, digital and OMCs left out: loss or trough years inflate their averages).\nToday\'s price on FY27 profit vs FY16-24 average; the market (NSE100 bottom-up) is 10.4% below its average, so 0 = de-rated as much as the market.')
+title(fig,'Chart 1. Health care, utilities and cement are dear; discretionary ex-autos and core IT are cheap',
+ 'NSE100 sectors whose P/E history is usable (banks, telecom, digital and OMCs left out: loss or trough years inflate their averages).\nVertical: today\'s price on FY27 profit vs the FY16-24 average. The market (NSE100 bottom-up) is 10.4% below its\naverage, so 0 = de-rated as much as the market.')
 fig.savefig(OUT+'chart1-growth-vs-valuation.png',dpi=200); plt.close(fig)
 
 # Chart 2: estimate risk, two panels
