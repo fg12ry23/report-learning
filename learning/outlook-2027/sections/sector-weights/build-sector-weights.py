@@ -63,27 +63,27 @@ for k,L in MAP.items():
 # ---- Our calls: stance, tilt (pp vs index weight), macro score and one-line reason, estimate-risk policy note
 C={
 'IT':('Over',None,'+','Rupee weakness from the crude shock helps; no input-cost exposure.'),
-'Core IT':('Over',0.7,'+','Slowest growth, but nothing in FY28 needs a margin rebound and it has de-rated more than the market (17.3x vs 22.8x history). Visible earnings in a year we expect downgrades. Largest Over by weight; tilt cut from +1.3 to +0.7 after the benchmark fix, to fund chemicals and telecom.'),
+'Core IT':('Over',0.6,'+','Slowest growth, but nothing in FY28 needs a margin rebound and it has de-rated more than the market (18.0x FY27 vs 22.8x history, -21% vs the market\'s -10%). Visible earnings in a year we expect downgrades. Largest Over by weight; tilt cut from +1.3 to +0.6 after the benchmark and P/E fixes, to fund chemicals, telecom and other financials.'),
 'Digital Services':('Under',-0.4,'0','Override: the growth + is losses turning to profits (FY28 +82% at 110x FY28), not a trend, so we do not count it; that leaves -1. The most estimate-dependent pocket in the index.'),
 'Energy':('Under',None,'-','Earnings follow crude and fuel-price policy, not business choices.'),
 'OMCs':('Equal',0.0,'0','Override: the growth + is a bounce after FY27 -73%, so we do not count it; that leaves 0. The bounce depends on fuel pricing (Test 01: the government takes the first slice of a crude fall). FY29 profits still about half of FY26. Downgrade from Over.'),
-'Ex-OMCs':('Under',-0.4,'-','Close to zero growth over two years; cheap, but lower crude hurts upstream realisations.'),
+'Ex-OMCs':('Under',-0.4,'-','Close to zero growth over two years; cheap (12.1x vs 15.8x), but lower crude hurts upstream realisations.'),
 'Financials':('Equal',None,'0','Rate hikes cut both ways: floating-rate loans reprice up first, but credit growth slows and wholesale funding costs rise.'),
 'Banks':('Equal',0.0,'0','Growth in line with the index and no margin ask, at 0.71x the index P/E. But about a third of FY28 index growth sits in financials in a tightening year, so no reason to go bigger than the index.'),
 'Real Estate':('Over',0.2,'-','Strong growth and the deepest de-rating vs its own history; rate hikes are the risk. Tilt capped at a third of its 0.6% weight.'),
-'Other financials':('Equal',0.0,'-','Growth close to the index (13% CAGR), de-rated a little more than the market, and FY28 (+11%) asks less than history; NBFC funding costs rise with rates. Scores net to 0. Upgrade from Under.'),
+'Other financials':('Over',0.3,'-','Growth slightly above the bottom-up index (13% vs 12%), de-rated more than the market (15.4x vs 18.4x history, -16% vs -10%), and FY28 (+11%) asks less than history. Against: NBFC funding costs rise with RBI hikes. Scores net to +1. Upgrade from Under.'),
 'Consumer Staples':('Over',0.6,'0','Consensus has FY28 margins below FY26, so little to downgrade, and the sector de-rated with the market. Price hikes may cost volumes; cheaper inputs help if crude falls. The kind of earnings we would pay for in a downgrade year. Upgrade from Under.'),
-'Industrials':('Equal',0.0,'0','Override: scores net to -1 (premium to the market widened from 1.52x to 1.73x; FY28 +27% is 11pp above history). Not Under because the growth is sales-led (margin +0.2pp only), so less exposed to the margin risk. Downgrade from Over (+2.4pp last year).'),
+'Industrials':('Equal',0.0,'0','Override: scores net to -1 (premium to the market widened from 1.52x to 1.90x on FY27 P/E; FY28 +27% is 11pp above history). Not Under because the growth is sales-led (margin +0.2pp only), so less exposed to the margin risk. Downgrade from Over (+2.4pp last year).'),
 'Consumer Discretionary':('Equal',None,'-','Split call: autos Under, the rest Over.'),
-'Autos':('Under',-0.4,'-','FY28 +21% is 9pp above its history and needs margins up vs FY26; rate hikes hit auto loans after a tax-cut-led buying cycle.'),
-'Discretionary ex-autos (incl. durables)':('Over',0.6,'-','Second most de-rated group (-33% vs its history) and consensus has margins falling in FY28, so growth is not margin-led. Demand is the risk.'),
+'Autos':('Under',-0.6,'-','Barely de-rated (31.3x FY27 vs 32.3x history, -3% vs the market\'s -10%); FY28 +21% is 9pp above its history and needs margins up vs FY26; rate hikes hit auto loans after a tax-cut-led buying cycle.'),
+'Discretionary ex-autos (incl. durables)':('Over',0.6,'-','Deeply de-rated (63.7x FY27 vs 85.5x, -25% vs the market\'s -10%) and consensus has margins falling in FY28, so growth is not margin-led. Demand is the risk.'),
 'Media/Telecom':('Over',0.4,'0','Highest growth (27% CAGR) at the lowest P/E-to-growth (1.0x vs 1.6x for the bottom-up index). Against: FY28 needs tariff hikes (margin +2pp, growth 20pp above history). Scores net to +1. Upgrade from Equal.'),
 'Materials':('Under',None,'0','Split call: metals Under, cement Equal, chemicals Over.'),
-'Cement':('Equal',0.0,'0','Growth now above the bottom-up index (16% vs 12% CAGR) but at 38x it has barely de-rated (-5% vs history, the market -18%). Scores net to 0. Upgrade from Under.'),
-'Chemicals':('Over',0.3,'0','Growth above the bottom-up index (15% vs 12% CAGR), de-rated slightly more than the market (5.1pp, just past the line), and FY28 asks no more than history. Scores net to +2. Upgrade from Under.'),
-'Metals':('Under',-0.6,'0','Low P/E (11x) sits on peak profits (FY27 +69%, FY27E margin the highest in the series); FY28-29 growth near zero. Downgrade from Equal.'),
-'Utilities':('Under',-1.0,'-','All four checks negative: low growth, one of the few sectors above its own P/E history (+16%) while the market is 18% below, the biggest FY28 margin ask (+3pp), and rate hikes raise the cost of capital for leveraged capex. Downgrade from Equal.'),
-'Health Care':('Equal',0.0,'+','Laggard trade worked: now 20% above its own P/E history (2.0x the market vs 1.4x). FY28 +27% is close to three times its 10% history. Rupee helps. Scores net to 0. Downgrade from Over; closest call between Equal and Under.'),
+'Cement':('Equal',0.0,'0','Growth above the bottom-up index (16% vs 12% CAGR) but dearer than its own history (44x FY27 vs 40.5x) while the market is 10% below. Scores net to 0. Upgrade from Under.'),
+'Chemicals':('Over',0.3,'0','Growth above the bottom-up index (15% vs 12% CAGR), valuation in line with its usual place vs the market, and FY28 asks no more than history. Scores net to +1. Upgrade from Under.'),
+'Metals':('Under',-0.6,'0','Override on size: scores net to -1, but the valuation + is the low P/E (11.2x FY27) on peak profits (FY27 +69%, FY27E margin the highest in the series), so we size it like a -2 (-0.6pp). FY28-29 growth near zero. Downgrade from Equal.'),
+'Utilities':('Under',-1.0,'-','All four checks negative: low growth, above its own P/E history (19.0x FY27 vs 15.9x, +20%) while the market is 10% below, the biggest FY28 margin ask (+3pp), and rate hikes raise the cost of capital for leveraged capex. Downgrade from Equal.'),
+'Health Care':('Equal',0.0,'+','Laggard trade worked: now 42% above its own P/E history on FY27 (45.6x vs 32.1x; 2.2x the market vs 1.4x). FY28 +27% is close to three times its 10% history. Rupee helps. Scores net to 0. Downgrade from Over; closest call between Equal and Under.'),
 }
 # Sector tilt = sum of its sub-sector tilts (or its own tilt if it has no subs)
 order=[t[0] for t in T]; lvl={t[0]:t[1] for t in T}
@@ -121,12 +121,12 @@ L=[('Sector weights for 2027: how we reason each Weight Stance and Reco Weight',
 ('THE QUESTION',1),('For each NSE100 sector: should we hold more than the index (Over), the same (Equal) or less (Under), and by how many points?',0),('',0),
 ('THE METHOD: FOUR CHECKS PER SECTOR, THEN JUDGMENT',1),
 ('Check 1, Growth (sheet Check1_Growth): consensus earnings growth FY27-29 (two-year CAGR) vs the NSE100 bottom-up CAGR (11.9%, sum of sector net income; corrected 14 Dec 13:00 from the index BEST EPS row, 14.6%, which uses a different source). + if 3pp or more above, - if 3pp or more below, 0 in between. Why: over a year, sectors whose earnings grow faster than the market tend to do better, if the estimate holds.',0),
-('Check 2, Valuation (Check2_Valuation): 12M forward P/E vs the sector\'s own FY16-24 average, compared with the same gap for the index (-17.7%). + if the sector has de-rated 5pp or more beyond the market, - if 5pp or more less. Why: the whole market de-rated in 2026; what matters is whether a sector is cheap or dear relative to its usual place. Where the FY16-24 average is distorted by loss years (banks, telecom, digital, OMCs, and so financials) we use P/E-to-growth vs the index instead, or call it n/a.',0),
+('Check 2, Valuation (Check2_Valuation): current-year P/E (today\'s market cap / FY27E net income) vs the sector\'s own FY16-24 average, compared with the same gap for the bottom-up index (20.7x vs 23.1x, -10.4%). Like for like: each FY16-24 P/E is the March market cap on that same fiscal year\'s profit, so today\'s analogue is today\'s price on FY27 profit (the year ending March 2027). The 12M forward P/E was used until 14 Dec 13:30 IST; Sai pointed out it is a forward multiple against a trailing-type history, which flatters fast growers. + if the sector has de-rated 5pp or more beyond the market, - if 5pp or more less. Why: the whole market de-rated in 2026; what matters is whether a sector is cheap or dear relative to its usual place. Where the FY16-24 average is distorted by loss years (banks, telecom, digital, OMCs, and so financials) we use P/E-to-growth vs the index instead, or call it n/a.',0),
 ('Check 3, Estimate risk (Check3_EstimateRisk): does FY28 need things that our earnings section doubts? - if FY28 growth is 8pp or more above the sector\'s FY16-24 CAGR, or if consensus needs FY28 EBITDA margin more than 1pp above FY26 (NSE200). + if neither, and margin is flat or lower. Why: our earnings view is that FY28 consensus is too high and the margin assumption is the weakest link, so downgrades should land where the margin and growth ask is biggest.',0),
 ('Check 4, Macro fit (Check4_Macro): does our 2027 view help or hurt? Crude (the master variable), RBI tightening, the rupee, consumers paying for price hikes, govt capex room. Judgment, one line each, tied to our tests.',0),
-('Calls (sheet Calls): add the four scores (+1, 0, -1; n/a counts 0). Net +1 or more = Over, 0 = Equal, -1 or less = Under. Where we override the score we say so and why (digital, OMCs, industrials).',0),('',0),
+('Calls (sheet Calls): add the four scores (+1, 0, -1; n/a counts 0). Net +1 or more = Over, 0 = Equal, -1 or less = Under. Where we override the score we say so and why (digital, OMCs, industrials; metals on size).',0),('',0),
 ('HOW WEIGHTS ARE SET',1),
-('Reco weight = index weight + tilt. Unders get -0.4 to -0.6pp for a net -1 or -2, and -1.0pp for Utilities, where all four checks are negative. No tilt is more than a third of the sub-sector\'s index weight. The Unders add to -2.8pp, so the Overs must add to +2.8pp: Core IT +0.7, Staples +0.6, Discretionary ex-autos +0.6, Telecom +0.4, Chemicals +0.3, Real Estate +0.2 (capped). Sub-sector tilts add to the sector tilt; all tilts add to zero. Last year\'s tilts were similar in size, except Industrials at +2.4pp.',0),('',0),
+('Reco weight = index weight + tilt. Unders get -0.4pp for a net -1, -0.6pp for -2 (and metals, see Calls), and -1.0pp for Utilities, where all four checks are negative. No tilt is more than a third of the sub-sector\'s index weight. The Unders add to -3.0pp, so the Overs must add to +3.0pp: Core IT +0.6, Staples +0.6, Discretionary ex-autos +0.6, Telecom +0.4, Chemicals +0.3, Other financials +0.3, Real Estate +0.2 (capped). Sub-sector tilts add to the sector tilt; all tilts add to zero. Last year\'s tilts were similar in size, except Industrials at +2.4pp.',0),('',0),
 ('DATA NOTES (read before using)',1),
 ('1. Universe. Weights, growth and P/E are NSE100 from Sai\'s sheet. Margins (Check 3) come from NSE200 (Test 08), the only sector margin data we have. NSE200 sub-sectors are mapped to Sai\'s rows in Check3_EstimateRisk; in the 14 Dec morning table they disagreed on cement FY28 (-5% vs +22%); the updated table (+21%) now agrees.',0),
 ('2. The NSE100 total row shows FY27 growth of 5.0%. That is the index-level BEST EPS on a trailing base (rows 30-44 of Sai\'s sheet), not a sum of the sectors, and the NSE200 aggregate is +13.8%. Do not quote the 5%. FY28 (14.5%) and FY29 (14.7%) are close to NSE200 (15.2%, 12.5%).',0),
@@ -184,17 +184,17 @@ widths(ws,[34,8,8,10,10,7,10,12,45])
 # ---------------- Check 2
 ws=wb.create_sheet('Check2_Valuation')
 box(ws,['Check 2. Valuation: is the sector cheap or dear compared with its usual place?',
- 'Plain English: the whole index trades 17.7% below its FY16-24 average P/E. So a sector 18% below its own average is just moving with the market. We look at the sector\'s gap minus the index gap. Negative = de-rated more than the market (cheaper than usual).',
+ 'Plain English: each past P/E is the March price on that year\'s profit. Today\'s like-for-like is today\'s price on FY27 profit (year to March 2027). On that basis the whole market (bottom-up NSE100) is 20.7x vs 23.1x, 10.4% below its average. A sector 10% below its own average is just moving with the market. We look at the sector\'s gap minus the market\'s. Negative = cheaper than usual vs the market.',
  'Score: + if the sector has de-rated 5pp or more beyond the index, - if 5pp or more less. Where the FY16-24 average is distorted by loss years we use P/E-to-growth (12M fwd P/E / CAGR) vs the bottom-up index (19.0 / 11.9 = 1.6x), or n/a.'],12)
-header(ws,5,['Sector','P/E avg FY16-24','P/E 12M fwd','Gap to own avg %','Gap minus index gap, pp','Relative P/E now (x index)','Relative P/E FY16-24 avg','P/E-to-growth (fwd P/E / CAGR)','History usable?','Score','How scored'])
-explain(ws,6,['','From Inputs','From Inputs','=fwd/avg-1','Negative = cheaper than usual vs the market','Sector fwd P/E / index fwd P/E (19.0)','Sector avg / index avg (23.1)','Lower = more growth per unit of P/E. Bottom-up index 1.6','No where loss or trough years inflate the average','+ / 0 / -',''],60)
+header(ws,5,['Sector','P/E avg FY16-24','P/E FY27E (current-year)','Gap to own avg %','Gap minus index gap, pp','Relative P/E now (x index)','Relative P/E FY16-24 avg','P/E-to-growth (12M fwd P/E / CAGR)','History usable?','Score','How scored'])
+explain(ws,6,['','From Inputs (average of March mkt cap / that year\'s profit)','From Inputs: today\'s mkt cap / FY27E profit','=FY27 P/E / avg - 1','Negative = cheaper than usual vs the market','Sector FY27 P/E / index FY27 P/E (20.7)','Sector avg / index avg (23.1)','Lower = more growth per unit of P/E. Bottom-up index 1.6','No where loss or trough years inflate the average','+ / 0 / -',''],60)
 r=7; C2={}
 for t in T+[IDX,IDX2]:
     n=t[0]; i=IN[n]; label(ws,r,n); ir=8+len(T)
-    ws.cell(r,2,f'=Inputs_SectorWts!N{i}'); ws.cell(r,3,f'=Inputs_SectorWts!O{i}')
+    ws.cell(r,2,f'=Inputs_SectorWts!N{i}'); ws.cell(r,3,f'=Inputs_SectorWts!P{i}')
     ws.cell(r,4,f'=ROUND((C{r}/B{r}-1)*100,1)'); ws.cell(r,5,f'=ROUND(D{r}-D${ir},1)')
     ws.cell(r,6,f'=ROUND(C{r}/C${ir},2)'); ws.cell(r,7,f'=ROUND(B{r}/B${ir},2)')
-    ws.cell(r,8,f'=IF(Check1_Growth!D{C1[n]}>0,ROUND(C{r}/Check1_Growth!D{C1[n]},1),"n/a")')
+    ws.cell(r,8,f'=IF(Check1_Growth!D{C1[n]}>0,ROUND(Inputs_SectorWts!O{i}/Check1_Growth!D{C1[n]},1),"n/a")')
     usable='No' if n in DIST else 'Yes'; ws.cell(r,9,usable)
     if n=='Media/Telecom': ws.cell(r,10,f'=IF(H{r}<H${ir}-0.3,"+",IF(H{r}>H${ir}+0.3,"-","0"))'); ws.cell(r,11,'P/E-to-growth vs index (history distorted)')
     elif usable=='No': ws.cell(r,10,'n/a'); ws.cell(r,11,{'Banks':'Average inflated by FY18-20 losses','Financials':'Driven by banks','OMCs':'P/E on trough FY27-28 profits','Digital Services':'Loss-making history'}[n])
@@ -293,8 +293,8 @@ ws=wb.create_sheet('Worked_example')
 L=['Worked example: Health Care, by hand',
 'Last year: Over at 5.1% (index now 5.6%), "laggard trade and has started catching momentum".',
 '',
-'Check 1, growth. FY28 +27%, FY29 +16%. Two-year CAGR = ((1.27 x 1.16)^0.5) - 1 = 21.4%. Index = ((1.145 x 1.147)^0.5) - 1 = 14.6%. Gap +6.8pp, so +.',
-'Check 2, valuation. 12M fwd P/E 38.5x vs FY16-24 average 32.1x: 19.9% above its own history. The index is 19.0x vs 23.1x, 17.7% below. Gap minus index gap = 19.9 - (-17.7) = +37.6pp, so -. Put another way: health care used to trade at 1.39x the market (32.1/23.1) and now trades at 2.03x (38.5/19.0).',
+'Check 1, growth. FY28 +27%, FY29 +16%. Two-year CAGR = ((1.27 x 1.16)^0.5) - 1 = 21.4%. NSE100 bottom-up = ((1.123 x 1.115)^0.5) - 1 = 11.9%. Gap +9.5pp, so +.',
+'Check 2, valuation. Like for like with the FY16-24 history (March price on that year\'s profit), today\'s price on FY27 profit: 45.6x vs the FY16-24 average 32.1x, 42.1% above its own history. The market (bottom-up NSE100) is 20.7x vs 23.1x, 10.4% below. Gap minus market gap = 42.1 - (-10.4) = +52.5pp, so -. Put another way: health care used to trade at 1.39x the market (32.1/23.1) and now trades at 2.20x (45.6/20.7).',
 'Check 3, estimate risk. FY28 +27% vs FY16-24 CAGR 10%: 17pp above its own history, more than the 8pp limit, so -. (NSE200 margin FY28E 24.9% vs FY26 24.5%, +0.4pp, which on its own would pass.)',
 'Check 4, macro. A weaker rupee from the crude shock helps exporters, so +.',
 '',
