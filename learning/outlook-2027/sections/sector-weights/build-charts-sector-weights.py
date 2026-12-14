@@ -22,7 +22,7 @@ for n in leaf:
     x=g1[n][4]; y=g2[n][4]; st=calls[n][8]
     ax.scatter(x,y,s=90,color=COL[st],zorder=3,edgecolor='white')
     ax.annotate(sh(n),(x,y),xytext=(6,4),textcoords='offset points',fontsize=9,color=TXT)
-ax.set_xlim(right=9.8); ax.set_xlabel('EPS growth FY27-29 (CAGR) minus the index, pp   →  faster than the market'); ax.set_ylabel('P/E gap to own FY16-24 average, minus the index gap, pp\n↑ dearer than usual vs the market')
+ax.set_xlim(right=9.8); ax.set_xlabel('Earnings growth FY27-29 (CAGR) minus NSE100 bottom-up (11.9%), pp   →  faster than the market'); ax.set_ylabel('P/E gap to own FY16-24 average, minus the index gap, pp\n↑ dearer than usual vs the market')
 ax.text(0.99,0.02,'Faster and cheaper than usual',transform=ax.transAxes,ha='right',fontsize=9,color=TXT2); ax.text(0.01,0.97,'Slower and dearer than usual',transform=ax.transAxes,fontsize=9,color=TXT2,va='top')
 for k,c in COL.items(): ax.scatter([],[],color=c,s=60,label=f'{k} (our 2027 call)')
 ax.legend(frameon=False,loc='center left',fontsize=9,bbox_to_anchor=(0.0,0.62)); ax.grid(color=GRID,lw=0.6); ax.set_axisbelow(True)
@@ -57,9 +57,9 @@ for i,n in enumerate(order):
     ax.text(t[i]+(0.04 if t[i]>=0 else -0.04),i,f'{t[i]:+.1f}' if t[i] else '0',va='center',ha='left' if t[i]>=0 else 'right',fontsize=8.5)
     ax.text(1.02,i,f'{calls[n][6]} → {calls[n][8]}   {calls[n][1]:.1f}% → {calls[n][10]:.1f}%',transform=ax.get_yaxis_transform(),va='center',fontsize=8.5,color=TXT2)
 ax.text(1.02,-1.1,'Last year → 2027    index wt → reco wt',transform=ax.get_yaxis_transform(),fontsize=8.5,color=TXT,weight='bold')
-ax.set_yticks(list(yy)); ax.set_yticklabels([sh(n) for n in order]); ax.invert_yaxis(); ax.set_xlim(-1.1,1.6)
+ax.set_yticks(list(yy)); ax.set_yticklabels([sh(n) for n in order]); ax.invert_yaxis(); ax.set_xlim(-1.3,1.0)
 ax.set_xlabel('Tilt vs NSE100 weight, pp'); ax.grid(axis='x',color=GRID,lw=0.6); ax.set_axisbelow(True); ax.tick_params(length=0)
 title(fig,'Chart 3. Draft 2027 tilts vs the NSE100',
- 'Over core IT, staples, discretionary ex-autos. Under utilities, autos, metals, energy ex-OMCs, digital, cement.\nSub-sector level; blue Over, grey Equal, orange Under. Tilts add to zero; the largest is 1.3pp.')
+ 'Over core IT, staples, discretionary ex-autos, telecom, chemicals. Under utilities, metals, autos, energy ex-OMCs, digital.\nSub-sector level; blue Over, grey Equal, orange Under. Tilts add to zero; the largest is -1.0pp (utilities).')
 fig.savefig(OUT+'chart3-tilts.png',dpi=200); plt.close(fig)
 print('ok')
