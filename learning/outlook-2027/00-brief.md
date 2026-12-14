@@ -54,5 +54,5 @@ I split it into two questions:
 ## 7. What's next
 Sai's review of Tests 05–07. Then the sector split of the profit share, 7c (supply), and a rewrite of the running thesis.
 
-**Sector weights (14 Dec, draft):** four checks per sector (growth, valuation vs own history relative to the market, FY28 estimate risk, macro fit). Draft: Over core IT, staples, discretionary ex-autos; Under utilities, autos, metals, energy ex-OMCs, digital, cement; industrials and health care cut to Equal; financials Equal. See [sections/sector-weights/sector-weights-card.md](sections/sector-weights/sector-weights-card.md).
+**Sector weights (14 Dec, draft v5):** built up from 99 NSE100 companies. Four checks per sector (growth, valuation against its own history relative to the market, FY28 estimate risk, macro), and a score counts only if it holds on two measures. Rules handle one-company sectors and one-offs. Over: discretionary ex-autos, core IT, other financials, staples, telecom, cement, chemicals, real estate. Under: autos, utilities, digital, metals, ex-OMCs. Equal: banks, industrials, health care, OMCs. The crude view moves four calls. See [sections/sector-weights/sector-weights-card.md](sections/sector-weights/sector-weights-card.md).
 
