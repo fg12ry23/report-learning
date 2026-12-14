@@ -73,12 +73,16 @@ We stay at index weight in financials. Rate hikes help banks first, as floating-
 
 ## 3. Earnings: making "every lever at once" concrete
 
-**What was vague.** The current text lists the three levers (sales above GDP, margins at recent highs, lower interest and depreciation) and says they must all happen "in the same year", but it never shows how unusual that is. The new content is a count: how often did all three happen together in the past? The answer is once in seven years. The new exhibit, *chart-levers.png*, is a tick table with one row per year.
+**What was vague.** The current text lists the three levers (sales above GDP, margins at recent highs, lower interest and depreciation) and says they must all happen "in the same year", but it never shows how unusual that is. The new content is a count: how often did all three happen together in the past? The answer is once in eleven years (FY16-FY26; extended 14 Dec 16:10 at Sai's request). The new exhibit, *chart-levers.png*, is a tick table with one row per year.
 
 **How it is built.** It uses NSE200 core companies (everything except banks, NBFCs, insurance, energy, OMCs and metals), from your Bloomberg file, with the same companies in both years. Sales growth is compared with nominal GDP growth: MoSPI to FY26, and your fiscal table for FY27-28 [FY27 current trend 382,161 ÷ FY26 346,356 = +10.3%; FY28 base 420,377 ÷ 382,161 = +10.0%]. The margin lever is the change in EBITDA ÷ sales. The below-EBITDA lever is PAT growth minus EBITDA growth.
 
 | | Sales vs GDP | Margin | PAT growth minus EBITDA growth | All three |
 |---|---|---|---|---|
+| FY16 | 6.2% vs 10.5% ✗ | +80bp ✓ | +1.5pp ✓ | No |
+| FY17 | 5.7% vs 11.8% ✗ | -3bp ✗ | -1.0pp ✗ | No |
+| FY18 | 6.2% vs 11.0% ✗ | -93bp ✗ | +0.6pp ✓ | No |
+| FY19 | 12.3% vs 10.6% ✓ | -111bp ✗ | -13.6pp ✗ | No |
 | FY20 | 1.7% vs 6.4% ✗ | +164bp ✓ | -23.8pp ✗ | No |
 | FY21 | -0.1% vs -1.2% ✓ | +231bp ✓ | +9.5pp ✓ | **Yes** |
 | FY22 | 22.1% vs 18.9% ✓ | -135bp ✗ | +27.6pp ✓ | No |
@@ -96,10 +100,10 @@ On paper, FY28 looks like an ordinary year. Consensus expects NSE200 profits to 
 
 There are only three ways to get there, and consensus is counting on all three. First, sales have to outgrow the economy: 12.5% against nominal GDP growth of about 10% [core sales FY28E ÷ FY27E; GDP from our fiscal table, FY28 base]. Second, EBITDA margins have to rise by around 80bp, back near their recent highs [core EBITDA ÷ sales 20.0% FY27E to 20.9% FY28E; FY25 was 21.1%]. Third, interest and depreciation have to grow more slowly than operating profit, adding close to 3pp [PAT growth 19.9% minus EBITDA growth 17.2%].
 
-Each of these has happened before. What has almost never happened is all three at once. In the seven years to FY26, core sales outgrew the economy in four, margins rose in four, and the line below EBITDA helped in six. All three came together only once, in FY21, a pandemic year in which sales simply shrank less than the economy did [-0.1% vs -1.2%]. More telling is that in every other year when sales beat GDP (FY22, FY23 and FY26), margins fell [-135bp, -175bp, -59bp]. Those were years when companies grew sales by passing on higher costs, and the costs grew faster still. Faster sales and fatter margins have been alternatives, not partners.
+Each of these has happened before. What has almost never happened is all three at once. In the eleven years to FY26, core sales outgrew the economy in five, margins rose in five, and the line below EBITDA helped in eight. All three came together only once, in FY21, a pandemic year in which sales simply shrank less than the economy did [-0.1% vs -1.2%]. More telling is that in every other year when sales beat GDP (FY19, FY22, FY23 and FY26), margins fell [-111bp, -135bp, -175bp, -59bp]. Those were years when companies grew sales by passing on higher costs, and the costs grew faster still. Faster sales and fatter margins have been alternatives, not partners.
 
 That is the bet FY28 makes: that companies keep the price increases they took in 2026 while their input costs ease. It can happen, but it is not something to build a base case on. With the RBI raising rates and companies slow to commit capital, even the help below EBITDA looks hard to count on. We think FY28 is more likely a low-teens year than the 15% the market expects.
 
-**Why it reads differently.** It follows your macro section's pattern: the headline first ("on paper"), then the catch, with one hard count doing the work. The count is "once in seven years". The second point, that faster sales and rising margins have not come together, is new content. It also links to the margin exhibit (Exhibit 13), since FY22-23 are the years that chart shows margins being squeezed.
+**Why it reads differently.** It follows your macro section's pattern: the headline first ("on paper"), then the catch, with one hard count doing the work. The count is "once in eleven years". The second point, that faster sales and rising margins have not come together, is new content. It also links to the margin exhibit (Exhibit 13), since FY22-23 are the years that chart shows margins being squeezed.
 
-**Caveat.** Seven years is a short history. We are only using FY19 onwards because earlier NSE200 years would be today's companies run backwards. The FY21 "yes" is a Covid quirk, so in the text it is better to call it once, and a freak.
+**Caveat.** FY16-FY26 uses today's NSE200 companies run backwards, with growth on the same companies in both years. The coverage is consistent from FY16: core sales in FY16 are 38.8% of the FY26 level, which is what the year-by-year growth implies, so no big names drop in or out. The bias is survivorship. Today's constituents are the ones that did well, so if anything the table overstates how often the levers fired. Going back to FY10 adds two near misses, FY11 and FY14, when sales and margins rose together but interest and depreciation grew faster than EBITDA. It adds no year with all three. The FY21 "yes" is a Covid quirk, so in the text it is better to call it once, and a freak.
