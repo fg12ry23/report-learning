@@ -22,12 +22,12 @@ for n in leaf:
     x=g1[n][4]; y=g2[n][4]; st=calls[n][8]
     ax.scatter(x,y,s=90,color=COL[st],zorder=3,edgecolor='white')
     ax.annotate(sh(n),(x,y),xytext=(6,4),textcoords='offset points',fontsize=9,color=TXT)
-ax.set_xlim(right=9.8); ax.set_xlabel('Earnings growth FY27-29 (CAGR) minus NSE100 bottom-up (11.9%), pp   →  faster than the market'); ax.set_ylabel('P/E gap to own FY16-24 average, minus the index gap, pp\n↑ dearer than usual vs the market')
+ax.set_xlim(right=9.8); ax.set_xlabel('Earnings growth FY27-29 (CAGR) minus NSE100 bottom-up (11.9%), pp   →  faster than the market'); ax.set_ylabel('FY27 P/E gap to own FY16-24 average, minus the market gap, pp\n↑ dearer than usual vs the market')
 ax.text(0.99,0.02,'Faster and cheaper than usual',transform=ax.transAxes,ha='right',fontsize=9,color=TXT2); ax.text(0.01,0.97,'Slower and dearer than usual',transform=ax.transAxes,fontsize=9,color=TXT2,va='top')
 for k,c in COL.items(): ax.scatter([],[],color=c,s=60,label=f'{k} (our 2027 call)')
 ax.legend(frameon=False,loc='center left',fontsize=9,bbox_to_anchor=(0.0,0.62)); ax.grid(color=GRID,lw=0.6); ax.set_axisbelow(True)
 title(fig,'Chart 1. Utilities and health care are dear for their growth',
- 'NSE100 sectors whose P/E history is usable (banks, telecom, digital and OMCs left out: loss or trough years inflate their averages).\nThe index is 17.7% below its FY16-24 P/E, so 0 on the vertical axis means "de-rated as much as the market".')
+ 'NSE100 sectors whose P/E history is usable (banks, telecom, digital and OMCs left out: loss or trough years inflate their averages).\nToday\'s price on FY27 profit vs FY16-24 average; the market (NSE100 bottom-up) is 10.4% below its average, so 0 = de-rated as much as the market.')
 fig.savefig(OUT+'chart1-growth-vs-valuation.png',dpi=200); plt.close(fig)
 
 # Chart 2: estimate risk, two panels
