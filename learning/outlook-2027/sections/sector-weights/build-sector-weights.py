@@ -14,30 +14,30 @@ BLUE=Font(color='1F4E9E')
 # ---- Sai's SectorWts sheet (NSE100). level 1 = sector, 2 = sub-sector
 # name, lvl, mcap, ffmcap, idxwt, old stance, old reco wt, FY16-24 CAGR, FY25..FY29 growth, PE FY16-24 avg, 12M fwd, PE FY27, FY28, FY29, last year's rationale
 T=[
-('IT',1,310,134,9.4,'Over',8.5, 9,5,9,10,7,8, 23.8,20.3,21.2,19.9,18.4,''),
-('Core IT',2,258,95,6.7,'Over',6.5, 9,5,8,10,5,6, 23.0,17.3,18.0,17.1,16.1,''),
-('Digital Services',2,52,38,2.7,'Over',2.0, 29,10,72,13,86,65, 133.6,127.5,205.0,110.3,66.7,''),
-('Energy',1,282,106,7.5,'Equal',7.5, 16,-22,29,-5,3,6, 13.9,12.2,12.4,12.0,11.4,'Heavy correction and downward revisions'),
-('OMCs',2,37,11,0.7,'Over',1.1, 20,-59,159,-67,54,8, 10.2,10.9,14.5,9.4,8.7,'Sharp earnings cut for BPCL, HPCL and IOCL'),
-('Ex-OMCs',2,245,96,6.7,'Under',6.4, 15,-5,4,24,-3,5, 16.1,12.4,12.2,12.6,12.0,'Crude has already hit the peak, and fuel price hikes to help'),
-('Financials',1,892,517,36.2,'Equal',36.2, 30,18,8,16,11,15, 24.7,14.1,16.7,13.5,12.0,'Too many sub-sectors with different underlying'),
-('Banks',2,544,390,27.4,'Equal',27.4, 35,15,4,15,13,14, 44.6,13.5,16.5,12.9,11.3,'Cheap but no catalysts, also headwinds in form of rate hikes'),
-('Real Estate',2,34,9,0.6,'Over',0.8, 24,66,4,23,25,19, 47.9,29.9,35.2,28.1,23.6,''),
-('Other financials',2,314,117,8.2,'Under',8.1, 20,21,15,18,8,15, 19.1,14.3,16.0,13.9,12.6,'Neither cheap nor many catalysts in sight'),
-('Consumer Staples',1,211,89,6.3,'Under',6.0, 14,2,8,1,14,12, 44.5,36.2,39.9,35.0,31.3,'Expensive. Inflation linked headwinds and revision still lesser'),
-('Industrials',1,316,129,9.0,'Over',11.4, 18,18,-7,26,26,18, 35.2,32.9,36.6,30.9,26.3,'Data center play is a major catalyst. Good momentum'),
-('Consumer Discretionary',1,316,139,9.8,'Under',9.3, 16,12,18,20,22,15, 38.9,31.5,37.7,29.9,26.1,'Neither cheap nor momentum. Heavy FY27 growth priced in + rates'),
-('Autos',2,237,102,7.2,'Under',6.9, 14,11,18,16,22,14, 32.6,27.2,32.9,25.8,22.6,'All catalysts have played out now. No further tax boosts. Buying cycle peak'),
-('Discretionary ex-autos (incl. durables)',2,79,37,2.6,'Under / Over',2.4, 39,18,20,44,17,19, 87.8,57.3,64.2,55.0,46.1,'Ex-autos Under, durables Over'),
-('Media/Telecom',1,137,59,4.2,'Equal',4.2, 15,38,54,45,33,21, 75.3,26.9,33.2,24.9,20.6,'No near term catalyst in sight'),
-('Materials',1,272,110,7.7,'Under',7.4, 20,-3,40,64,2,8, 24.5,18.4,18.3,18.1,16.8,''),
-('Cement',2,82,37,2.6,'Under',2.4, 16,-14,30,51,-5,12, 42.5,38.4,34.5,36.5,32.4,'Expensive, input price, infra spend risk, heavy revisions yet 12% growth factored in still'),
-('Chemicals',2,65,24,1.7,'Under',1.5, 16,-14,19,35,16,14, 65.4,50.5,56.2,48.4,42.3,''),
-('Metals',2,125,50,3.5,'Equal',3.5, 22,2,46,71,1,6, 15.2,11.0,11.1,10.9,10.3,''),
-('Utilities',1,174,64,4.5,'Equal',4.5, 18,-3,2,16,5,12, 16.4,18.4,19.0,18.1,16.2,''),
-('Health Care',1,172,79,5.5,'Over',5.1, 12,15,1,6,27,16, 32.9,38.5,45.6,36.0,31.0,'Laggard trade and has started catching momentum. Drug pricing ease. INR impact'),
+('IT',1,310,134,9.4,'Over',8.5, 8,5,9,10,7,8, 23.4,20.3,21.2,19.9,18.4,''),
+('Core IT',2,258,95,6.7,'Over',6.5, 8,5,8,10,5,6, 22.8,17.3,18.0,17.1,16.1,''),
+('Digital Services',2,52,38,2.7,'Over',2.0, 25,10,72,15,82,65, 120.3,127.5,200.8,110.3,66.7,''),
+('Energy',1,282,106,7.5,'Equal',7.5, 14,-22,29,-7,5,6, 13.7,12.2,12.6,12.0,11.4,'Heavy correction and downward revisions'),
+('OMCs',2,37,11,0.7,'Over',1.1, 17,-59,159,-73,89,8, 10.6,10.9,17.7,9.4,8.7,'Sharp earnings cut for BPCL, HPCL and IOCL'),
+('Ex-OMCs',2,245,96,6.7,'Under',6.4, 13,-5,4,25,-3,5, 15.8,12.4,12.1,12.6,12.0,'Crude has already hit the peak, and fuel price hikes to help'),
+('Financials',1,892,517,36.4,'Equal',36.4, 26,18,8,13,14,15, 24.5,14.1,15.4,13.5,12.0,'Too many sub-sectors with different underlying'),
+('Banks',2,544,390,27.5,'Equal',27.5, 30,15,4,12,15,14, 44.6,13.5,14.9,12.9,11.3,'Cheap but no catalysts, also headwinds in form of rate hikes'),
+('Real Estate',2,34,9,0.6,'Over',0.8, 21,66,4,23,25,19, 49.6,29.9,35.2,28.1,23.6,''),
+('Other financials',2,314,117,8.3,'Under',8.1, 17,21,15,15,11,15, 18.4,14.3,15.4,13.9,12.6,'Neither cheap nor many catalysts in sight'),
+('Consumer Staples',1,211,89,6.3,'Under',6.0, 12,2,8,1,14,12, 44.1,36.2,39.7,35.0,31.3,'Expensive. Inflation linked headwinds and revision still lesser'),
+('Industrials',1,316,129,9.0,'Over',11.2, 16,18,-7,29,27,18, 35.2,32.9,39.3,30.9,26.3,'Data center play is a major catalyst. Good momentum'),
+('Consumer Discretionary',1,305,134,9.4,'Under',9.3, 14,12,18,22,20,15, 38.5,31.5,36.0,29.9,26.1,'Neither cheap nor momentum. Heavy FY27 growth priced in + rates'),
+('Autos',2,226,97,6.8,'Under',6.9, 12,11,18,18,21,14, 32.3,27.2,31.3,25.8,22.6,'All catalysts have played out now. No further tax boosts. Buying cycle peak'),
+('Discretionary ex-autos (incl. durables)',2,79,37,2.6,'Under / Over',2.4, 33,18,20,46,16,19, 85.5,57.3,63.7,55.0,46.1,'Ex-autos Under, durables Over'),
+('Media/Telecom',1,137,59,4.2,'Equal',4.2, 13,38,54,45,33,21, 73.8,26.9,33.2,24.9,20.6,'No near term catalyst in sight'),
+('Materials',1,272,110,7.8,'Under',7.4, 17,-3,40,57,6,8, 22.9,18.4,19.2,18.1,16.8,''),
+('Cement',2,82,37,2.6,'Under',2.4, 14,-14,30,18,21,12, 40.5,38.4,44.0,36.5,32.4,'Expensive, input price, infra spend risk, heavy revisions yet 12% growth factored in still'),
+('Chemicals',2,65,24,1.7,'Under',1.5, 14,-14,19,35,16,14, 65.4,50.5,56.2,48.4,42.3,''),
+('Metals',2,125,50,3.5,'Equal',3.5, 19,2,46,69,3,6, 13.8,11.0,11.2,10.9,10.3,''),
+('Utilities',1,174,64,4.5,'Equal',4.5, 16,-3,2,16,5,12, 15.9,18.4,19.0,18.1,16.2,''),
+('Health Care',1,172,79,5.6,'Over',5.1, 10,15,1,6,27,16, 32.1,38.5,45.6,36.0,31.0,'Laggard trade and has started catching momentum. Drug pricing ease. INR impact'),
 ]
-IDX=('NSE100',0,3081,1427,100,'',100, 11.4,21.2,3.3,5.0,14.5,14.7, 23.1,19.0,21.6,18.9,16.6,'')
+IDX=('NSE100',0,3070,1421,100,'',100, 11.4,21.2,3.3,5.0,14.5,14.7, 23.1,19.0,21.6,18.9,16.6,'')
 DIST={'Digital Services','Banks','Financials','Media/Telecom','OMCs'}   # FY16-24 avg P/E not usable (loss or trough years)
 
 # ---- NSE200 (Test 08 raw, v2): EBITDA margin and growth, mapped to Sai's rows
@@ -61,27 +61,27 @@ for k,L in MAP.items():
 # ---- Our calls: stance, tilt (pp vs index weight), macro score and one-line reason, estimate-risk policy note
 C={
 'IT':('Over',None,'+','Rupee weakness from the crude shock helps; no input-cost exposure.'),
-'Core IT':('Over',1.3,'+','Slowest growth, but nothing in FY28 needs a margin rebound and it has de-rated more than the market (17x vs 23x history). Visible earnings in a year we expect downgrades. Largest Over, so it funds most of the Unders.'),
-'Digital Services':('Under',-0.4,'0','Override: the growth + is losses turning to profits (FY28 +86% at 110x FY28), not a trend, so we do not count it; that leaves -1. The most estimate-dependent pocket in the index.'),
+'Core IT':('Over',1.3,'+','Slowest growth, but nothing in FY28 needs a margin rebound and it has de-rated more than the market (17.3x vs 22.8x history). Visible earnings in a year we expect downgrades. Largest Over, so it funds most of the Unders.'),
+'Digital Services':('Under',-0.4,'0','Override: the growth + is losses turning to profits (FY28 +82% at 110x FY28), not a trend, so we do not count it; that leaves -1. The most estimate-dependent pocket in the index.'),
 'Energy':('Under',None,'-','Earnings follow crude and fuel-price policy, not business choices.'),
-'OMCs':('Equal',0.0,'0','Override: the growth + is a bounce after FY27 -67%, so we do not count it; that leaves 0. The bounce depends on fuel pricing (Test 01: the government takes the first slice of a crude fall). FY29 profits still about half of FY26. Downgrade from Over.'),
+'OMCs':('Equal',0.0,'0','Override: the growth + is a bounce after FY27 -73%, so we do not count it; that leaves 0. The bounce depends on fuel pricing (Test 01: the government takes the first slice of a crude fall). FY29 profits still about half of FY26. Downgrade from Over.'),
 'Ex-OMCs':('Under',-0.4,'-','Close to zero growth over two years; cheap, but lower crude hurts upstream realisations.'),
 'Financials':('Equal',None,'0','Rate hikes cut both ways: floating-rate loans reprice up first, but credit growth slows and wholesale funding costs rise.'),
 'Banks':('Equal',0.0,'0','Growth in line with the index and no margin ask, at 0.71x the index P/E. But about a third of FY28 index growth sits in financials in a tightening year, so no reason to go bigger than the index.'),
 'Real Estate':('Over',0.2,'-','Strong growth and the deepest de-rating vs its own history; rate hikes are the risk. Tilt capped at a third of its 0.6% weight.'),
-'Other financials':('Equal',0.0,'-','Growth below the index, but now cheaper than usual vs the market and FY28 asks less than history; NBFC funding costs rise with rates. Scores net to 0. Upgrade from Under.'),
+'Other financials':('Equal',0.0,'-','Growth close to the index (13% CAGR), de-rated a little more than the market, and FY28 (+11%) asks less than history; NBFC funding costs rise with rates. Scores net to 0. Upgrade from Under.'),
 'Consumer Staples':('Over',0.6,'0','Consensus has FY28 margins below FY26, so little to downgrade, and the sector de-rated with the market. Price hikes may cost volumes; cheaper inputs help if crude falls. The kind of earnings we would pay for in a downgrade year. Upgrade from Under.'),
-'Industrials':('Equal',0.0,'0','Override: scores net to -1 (premium to the market widened from 1.52x to 1.73x; FY28 +26% is 8pp above history). Not Under because the growth is sales-led (margin +0.2pp only), so less exposed to the margin risk. Downgrade from Over (+2.4pp last year).'),
+'Industrials':('Equal',0.0,'0','Override: scores net to -1 (premium to the market widened from 1.52x to 1.73x; FY28 +27% is 11pp above history). Not Under because the growth is sales-led (margin +0.2pp only), so less exposed to the margin risk. Downgrade from Over (+2.4pp last year).'),
 'Consumer Discretionary':('Equal',None,'-','Split call: autos Under, the rest Over.'),
-'Autos':('Under',-0.4,'-','FY28 +22% is 8pp above its history and needs margins up vs FY26; rate hikes hit auto loans after a tax-cut-led buying cycle.'),
-'Discretionary ex-autos (incl. durables)':('Over',0.6,'-','Most de-rated sector (-35% vs its history) and consensus has margins falling in FY28, so growth is not margin-led. Demand is the risk.'),
+'Autos':('Under',-0.4,'-','FY28 +21% is 9pp above its history and needs margins up vs FY26; rate hikes hit auto loans after a tax-cut-led buying cycle.'),
+'Discretionary ex-autos (incl. durables)':('Over',0.6,'-','Second most de-rated group (-33% vs its history) and consensus has margins falling in FY28, so growth is not margin-led. Demand is the risk.'),
 'Media/Telecom':('Equal',0.0,'0','Highest growth (27% CAGR) at the lowest P/E-to-growth, but FY28 needs tariff hikes (margin +2pp). Scores net to 0. No change.'),
 'Materials':('Under',None,'0','Commodity earnings at a cyclical high.'),
-'Cement':('Under',-0.3,'0','Low growth at 38x, de-rated less than the market.'),
+'Cement':('Under',-0.3,'0','Growth close to the index (16% CAGR) but at 38x it has barely de-rated (-5% vs history, the market -18%), and FY28 +21% after +18% is 7pp above its history.'),
 'Chemicals':('Equal',0.0,'0','Override: scores net to +1, but the valuation + is borderline (5.1pp beyond the market vs a 5pp line) and growth is only in line. Upgrade from Under to Equal, not Over.'),
-'Metals':('Under',-0.4,'0','Low P/E sits on peak profits (FY27 +71%, FY27E margin the highest in the series); FY28-29 growth near zero. Downgrade from Equal.'),
-'Utilities':('Under',-0.8,'-','All four checks negative: low growth, one of three sectors above its own P/E history while the market is 18% below, the biggest FY28 margin ask (+3pp), and rate hikes raise the cost of capital for leveraged capex. Downgrade from Equal.'),
-'Health Care':('Equal',0.0,'+','Laggard trade worked: now 17% above its own P/E history (2.0x the market vs 1.4x). FY28 +27% is more than double its history. Rupee helps. Scores net to 0. Downgrade from Over; closest call between Equal and Under.'),
+'Metals':('Under',-0.4,'0','Low P/E (11x) sits on peak profits (FY27 +69%, FY27E margin the highest in the series); FY28-29 growth near zero. Downgrade from Equal.'),
+'Utilities':('Under',-0.8,'-','All four checks negative: low growth, one of the few sectors above its own P/E history (+16%) while the market is 18% below, the biggest FY28 margin ask (+3pp), and rate hikes raise the cost of capital for leveraged capex. Downgrade from Equal.'),
+'Health Care':('Equal',0.0,'+','Laggard trade worked: now 20% above its own P/E history (2.0x the market vs 1.4x). FY28 +27% is close to three times its 10% history. Rupee helps. Scores net to 0. Downgrade from Over; closest call between Equal and Under.'),
 }
 # Sector tilt = sum of its sub-sector tilts (or its own tilt if it has no subs)
 order=[t[0] for t in T]; lvl={t[0]:t[1] for t in T}
@@ -126,12 +126,12 @@ L=[('Sector weights for 2027: how we reason each Weight Stance and Reco Weight',
 ('HOW WEIGHTS ARE SET',1),
 ('Reco weight = index weight + tilt. Unders get -0.3 to -0.4pp for a net -1 or -2, and -0.8pp for Utilities, where all four checks are negative. No tilt is more than a third of the sub-sector\'s index weight. The Unders add to -2.7pp, so the Overs must add to +2.7pp: Staples +0.6, Discretionary ex-autos +0.6, Real Estate +0.2 (capped), and Core IT +1.3 as the largest Over. Sub-sector tilts add to the sector tilt; all tilts add to zero. Last year\'s tilts were similar in size, except Industrials at +2.4pp.',0),('',0),
 ('DATA NOTES (read before using)',1),
-('1. Universe. Weights, growth and P/E are NSE100 from Sai\'s sheet. Margins (Check 3) come from NSE200 (Test 08), the only sector margin data we have. NSE200 sub-sectors are mapped to Sai\'s rows in Check3_EstimateRisk; where the two universes disagree we say so (cement FY28: NSE100 -5%, NSE200 +22%).',0),
+('1. Universe. Weights, growth and P/E are NSE100 from Sai\'s sheet. Margins (Check 3) come from NSE200 (Test 08), the only sector margin data we have. NSE200 sub-sectors are mapped to Sai\'s rows in Check3_EstimateRisk; in the 14 Dec morning table they disagreed on cement FY28 (-5% vs +22%); the updated table (+21%) now agrees.',0),
 ('2. The NSE100 total row shows FY27 growth of 5.0%. That is the index-level BEST EPS on a trailing base (rows 30-44 of Sai\'s sheet), not a sum of the sectors, and the NSE200 aggregate is +13.8%. Do not quote the 5%. FY28 (14.5%) and FY29 (14.7%) are close to NSE200 (15.2%, 12.5%).',0),
-('3. In several rows the FY27 and FY28 P/Es imply a different FY28 growth than the growth column (banks 28% vs 13%, financials 24% vs 11%, other financials 15% vs 8%, industrials 18% vs 26%, autos 28% vs 22%). Probably different company sets or bases. Sheet DataChecks lists them. We use only the 12M forward P/E and the growth columns, so the calls do not depend on this, but the table should be fixed before it is published.',0),
-('4. FY16-24 average P/Es for banks (44.6x), telecom (75.3x), digital (133.6x) are inflated by loss or trough years; we do not use them.',0),
+('3. P/E vs growth columns: in the first table several rows disagreed (banks, financials, industrials, autos); in the updated table (v3, 12:30 IST) they all agree except other financials FY29 (P/Es imply +10%, growth column +15%). Sheet DataChecks.',0),
+('4. FY16-24 average P/Es for banks (44.6x), telecom (73.8x), digital (120.3x) are inflated by loss or trough years; we do not use them.',0),
 ('5. Missing: sector price performance in 2026 and estimate revisions. Both would sharpen Check 2 (what is priced in). Sai can add them from Bloomberg.',0),('',0),
-('SOURCES',1),('Sai\'s Bloomberg workbook, sheet SectorWts (NSE100, BEST consensus), photographed 14 Dec 2026 (sections/inputs/sectorwts-v2-14dec.jpg; v1 photo has the old P/E columns). NSE200 EBITDA and revenue: Test 08 raw files (v2, 14 Dec). Build script: build-sector-weights.py.',0)]
+('SOURCES',1),('Sai\'s Bloomberg workbook, sheet SectorWts (NSE100, BEST consensus), photographed 14 Dec 2026, 12:30 IST (sections/inputs/sectorwts-v3-14dec.jpg). Earlier photos: v1 (old P/E columns), v2 (used for draft v1, workbook sector-weights_v1_14dec.xlsx). Sheet Compare_v1 shows what moved. NSE200 EBITDA and revenue: Test 08 raw files (v2, 14 Dec). Build script: build-sector-weights.py.',0)]
 for i,(t,b) in enumerate(L,1):
     c=ws.cell(i,1,t); c.alignment=WRAP
     if b: c.font=Font(bold=True,size=12 if i==1 else 11)
@@ -139,7 +139,7 @@ ws.column_dimensions['A'].width=150
 
 # ---------------- Inputs
 ws=wb.create_sheet('Inputs_SectorWts')
-box(ws,['Inputs_SectorWts: Sai\'s SectorWts sheet, NSE100 (typed in from the 14 Dec photo)',
+box(ws,['Inputs_SectorWts: Sai\'s SectorWts sheet, NSE100 (typed in from the 14 Dec 12:30 IST photo, v3)',
  'Blue numbers are typed in. Stance, reco weight and rationale columns are LAST YEAR\'S (Jan 2026 outlook); everything else is current consensus. Market cap in US$ bn; growth in %; P/E in x.',
  'The NSE100 row is the index. Its FY27 growth (5.0%) is index-level EPS on a trailing base; see README note 2.'],20)
 cols=['Sector','Level','Mkt cap $bn','FF mkt cap $bn','Index wt %','Last yr stance','Last yr reco wt %','EPS CAGR FY16-24 %','FY25 %','FY26 %','FY27 %','FY28 %','FY29 %','P/E avg FY16-24','P/E 12M fwd','P/E FY27','P/E FY28','P/E FY29','Last yr rationale']
@@ -207,7 +207,7 @@ box(ws,['Check 3. Estimate risk: does FY28 ask for what our earnings section dou
  'Margins are NSE200 (Test 08 v2, Bloomberg consensus) because Sai\'s NSE100 sheet has no margins. Financials have no EBITDA. Score: - if (a) or (b) fails; + if both pass and the FY28 margin is at or below FY26; 0 otherwise. Policy-dependent growth is noted.'],12)
 header(ws,5,['Sector','NSE200 sub-sectors used','EBITDA margin FY26 %','FY27E %','FY28E %','FY28E minus FY26, pp','NSE200 sales growth FY28E %','NSE200 PAT growth FY28E %','FY28 growth minus FY16-24 (NSE100), pp','Score','Policy or other note'])
 explain(ws,6,['','Mapping from NSE200 sub-sectors','EBITDA / sales, same companies','Consensus','Consensus','The margin ask vs the last actual year','Shows whether growth is sales-led','Cross-check vs NSE100 growth','From Check 1','+ / 0 / -',''],60)
-POL={'OMCs':'Bounce depends on fuel pricing policy','Banks':'Depends on RBI rates, credit growth and credit costs','Other financials':'Funding costs rise with RBI hikes','Financials':'A third of FY28 index growth; RBI-dependent','Media/Telecom':'Depends on tariff hike timing','Cement':'NSE100 FY28 -5% vs NSE200 +22%: universes disagree','Metals':'Margins at series high in FY27E','Utilities':'Biggest margin rise of any sector','Digital Services':'Losses to profits','Real Estate':'Rate-sensitive demand'}
+POL={'OMCs':'Bounce depends on fuel pricing policy','Banks':'Depends on RBI rates, credit growth and credit costs','Other financials':'Funding costs rise with RBI hikes','Financials':'A third of FY28 index growth; RBI-dependent','Media/Telecom':'Depends on tariff hike timing','Metals':'Margins at series high in FY27E','Utilities':'Biggest margin rise of any sector','Digital Services':'Losses to profits','Real Estate':'Rate-sensitive demand'}
 r=7; C3={}
 for t in T:
     n=t[0]; label(ws,r,n)
@@ -289,19 +289,41 @@ widths(ws,[34,8,8,8,12,10,8,10,10,8])
 # ---------------- Worked example
 ws=wb.create_sheet('Worked_example')
 L=['Worked example: Health Care, by hand',
-'Last year: Over at 5.1% (index 5.5%), "laggard trade and has started catching momentum".',
+'Last year: Over at 5.1% (index now 5.6%), "laggard trade and has started catching momentum".',
 '',
 'Check 1, growth. FY28 +27%, FY29 +16%. Two-year CAGR = ((1.27 x 1.16)^0.5) - 1 = 21.4%. Index = ((1.145 x 1.147)^0.5) - 1 = 14.6%. Gap +6.8pp, so +.',
-'Check 2, valuation. 12M fwd P/E 38.5x vs FY16-24 average 32.9x: 17.0% above its own history. The index is 19.0x vs 23.1x, 17.7% below. Gap minus index gap = 17.0 - (-17.7) = +34.7pp, so -. Put another way: health care used to trade at 1.42x the market (32.9/23.1) and now trades at 2.03x (38.5/19.0).',
-'Check 3, estimate risk. FY28 +27% vs FY16-24 CAGR 12%: 15pp above its own history, more than the 8pp limit, so -. (NSE200 margin FY28E 24.9% vs FY26 24.5%, +0.4pp, which on its own would pass.)',
+'Check 2, valuation. 12M fwd P/E 38.5x vs FY16-24 average 32.1x: 19.9% above its own history. The index is 19.0x vs 23.1x, 17.7% below. Gap minus index gap = 19.9 - (-17.7) = +37.6pp, so -. Put another way: health care used to trade at 1.39x the market (32.1/23.1) and now trades at 2.03x (38.5/19.0).',
+'Check 3, estimate risk. FY28 +27% vs FY16-24 CAGR 10%: 17pp above its own history, more than the 8pp limit, so -. (NSE200 margin FY28E 24.9% vs FY26 24.5%, +0.4pp, which on its own would pass.)',
 'Check 4, macro. A weaker rupee from the crude shock helps exporters, so +.',
 '',
-'Scores: +, -, -, +. Two for, two against. The growth is real but the market already pays for it: the re-rating that justified last year\'s Over has happened, and the FY28 number asks for more than double the sector\'s usual growth.',
-'Call: Equal, tilt 0, reco weight 5.5% (= index weight). Downgrade from Over. It is the closest call between Equal and Under; we would move to Under if FY28 estimates start coming down.']
+'Scores: +, -, -, +. Two for, two against. The growth is real but the market already pays for it: the re-rating that justified last year\'s Over has happened, and the FY28 number asks for close to three times the sector\'s usual growth.',
+'Call: Equal, tilt 0, reco weight 5.6% (= index weight). Downgrade from Over. It is the closest call between Equal and Under; we would move to Under if FY28 estimates start coming down.']
 for i,t in enumerate(L,1):
     c=ws.cell(i,1,t); c.alignment=WRAP
     if i==1: c.font=Font(bold=True,size=12)
 ws.column_dimensions['A'].width=140
+
+
+# ---------------- Compare with draft v1 (table of 14 Dec morning)
+V1=HERE+'/sector-weights_v1_14dec.xlsx'
+if os.path.exists(V1):
+    w1=openpyxl.load_workbook(V1,data_only=True)
+    def grab(sheet,col):
+        ws1=w1[sheet]; return {str(ws1.cell(r,1).value).strip():ws1.cell(r,col).value for r in range(7,30) if ws1.cell(r,1).value}
+    o_wt=grab('Calls',2); o_st=grab('Calls',9); o_tilt=grab('Calls',10); o_net=grab('Calls',14); o_g=grab('Check1_Growth',4); o_f28=grab('Check1_Growth',2); o_pe=grab('Check2_Valuation',5)
+    ws=wb.create_sheet('Compare_v1')
+    box(ws,['Compare_v1: what moved between the 14 Dec morning table (draft v1) and the updated table (v3)',
+     'Plain English: Sai updated the sheet (index weights, FY27-29 growth, FY16-24 history and P/Es). Left block = draft v1, right block = now. Values in v1 columns are copied from sector-weights_v1_14dec.xlsx.',
+     'Result: no stance changed. Some scores moved (ex-OMCs, other financials, discretionary, cement, metals valuation or growth) but each net score stayed on the same side.'],16)
+    header(ws,5,['Sector','Index wt v1','Index wt v3','FY28 growth v1 %','FY28 v3 %','CAGR FY27-29 v1 %','CAGR v3 %','P/E gap vs index v1, pp','P/E gap v3, pp','Net score v1','Net score v3','Stance v1','Stance v3','Tilt v1','Tilt v3'])
+    explain(ws,6,['','','','','','','','Check 2 column E','','Calls column N','','','','',''],30)
+    r=7
+    for t in T:
+        n=t[0]; label(ws,r,n)
+        vals=[o_wt.get(n),f'=Calls!B{CR[n]}',o_f28.get(n),f'=Check1_Growth!B{C1[n]}',o_g.get(n),f'=Check1_Growth!D{C1[n]}',o_pe.get(n),f'=Check2_Valuation!E{C2[n]}',o_net.get(n),f'=Calls!N{CR[n]}',o_st.get(n),f'=Calls!I{CR[n]}',o_tilt.get(n),f'=Calls!J{CR[n]}']
+        for j,v in enumerate(vals,2): ws.cell(r,j,v)
+        r+=1
+    widths(ws,[34]+[9]*14)
 
 wb.move_sheet('Calls',offset=-(len(wb.sheetnames)-2))
 wb.save(OUT); print('saved',OUT)

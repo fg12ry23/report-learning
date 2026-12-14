@@ -6,7 +6,7 @@ wb=openpyxl.load_workbook(HERE+'/sector-weights.xlsx',data_only=True)
 BLUE,ORANGE,GREY='#257de0','#f47230','#9a9a9a'; TXT,TXT2,GRID='#191919','#666666','#e6e6e6'
 COL={'Over':BLUE,'Equal':GREY,'Under':ORANGE}
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.edgecolor':GRID,'axes.labelcolor':TXT2,'xtick.color':TXT2,'ytick.color':TXT2,'axes.spines.top':False,'axes.spines.right':False})
-def title(fig,t,s,src='Source: Bloomberg consensus (BEST), NSE100 sector table (Sai\'s SectorWts sheet, 14 Dec 2026); margins NSE200 (Test 08). Draft analysis, 14 Dec 2026.'):
+def title(fig,t,s,src='Source: Bloomberg consensus (BEST), NSE100 sector table (Sai\'s SectorWts sheet, updated 14 Dec 2026 12:30 IST); margins NSE200 (Test 08). Draft analysis, 14 Dec 2026.'):
     fig.text(0.01,0.97,t,fontsize=13,weight='bold',color=TXT,va='top'); fig.text(0.01,0.91,s,fontsize=10,color=TXT2,va='top'); fig.text(0.01,0.015,src,fontsize=8,color=TXT2)
 def rows(sheet,n=22):
     ws=wb[sheet]; return [[ws.cell(r,c).value for c in range(1,16)] for r in range(7,7+n)]
