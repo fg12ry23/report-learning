@@ -348,3 +348,6 @@ Indian companies have had a good run. Profits of the NSE200 companies have more 
 
 ## E. Sai's reactions and decisions
 *(to add)*
+
+
+### v6 full prose (14 Dec 16:20): see earnings-section-prose-v6-14dec.md. Sai: drop the levers chart, more prose overall.
