@@ -453,7 +453,7 @@ widths(ws,[42,12,26,90])
 # =============== Compare_v4 ===============
 ws=wb.create_sheet('Compare_v4')
 box(ws,['Compare_v4: what moved from v4 (sector-level data, 13:45 IST) to v5 (company-level data, rules instead of overrides)',
- 'v4 workbook kept as sector-weights_v4_14dec.xlsx.'],7)
+ 'v4 workbook kept in archive/sector-weights_v4_14dec.xlsx.'],7)
 header(ws,4,['Call unit','v4 stance','v4 tilt','v5 stance','v5 tilt','Change in tilt','Why it moved'])
 V4={'Core IT':('Over',0.6),'Digital Services':('Under',-0.4),'OMCs':('Equal',0),'Ex-OMCs':('Under',-0.4),'Banks':('Equal',0),'Real Estate':('Over',0.2),
 'Other financials':('Over',0.3),'Consumer Staples':('Over',0.6),'Industrials':('Equal',0),'Autos':('Under',-0.6),'Discretionary ex-autos (incl. durables)':('Over',0.6),
@@ -496,10 +496,60 @@ if os.path.exists(HERE+'/raw/sensitivity_14dec.json'):
         ws.cell(r,5,len(tch)); y=ws.cell(r,6,READ.get(k,'') if ch else ''); y.alignment=WRAP
 widths(ws,[18,11,11,80,12,60])
 
+# =============== Summary (front sheet) ===============
+ws=wb.create_sheet('Summary',0)
+ws.cell(1,1,'Sector calls for 2027: the short version').font=Font(bold=True,size=14)
+ws.cell(2,1,'Four questions per sector. Each yes adds a point (+), each no takes one away (-), 0 = neither. More pluses = Over, more minuses = Under. Tilt = how many points of weight we add or take away versus the NSE100.').alignment=WRAP
+ws.merge_cells('A2:J2'); ws.row_dimensions[2].height=32
+header(ws,4,['Sector','Call','Tilt, pp','Index wt %','Reco wt %','Growth','Valuation','Estimate risk','Macro','In one line'],32)
+explain(ws,5,['','','','','','Is profit growing faster than the market (FY27-29)?','Is it cheaper than usual, compared with the market?','Do FY28 estimates ask for less than history? (+ = safe)','Does our macro view help it?',''],48)
+ONE={'Discretionary ex-autos (incl. durables)':'Grows faster than the market, far cheaper than its history, estimates look safe. Consumer slowdown is the risk.',
+'Core IT':'Slow growth, but much cheaper than usual and a weak rupee helps.',
+'Other financials':'Cheaper than usual and FY28 estimates are modest. RBI hikes raise their funding costs.',
+'Consumer Staples':'Nothing stretched: estimates already assume lower margins. A safe place in a downgrade year.',
+'Media/Telecom':'Fastest growth and cheaper than its recent history. Needs tariff hikes to deliver.',
+'Cement':'Neutral on the numbers; cheaper fuel and freight if crude eases tip it to Over.',
+'Chemicals':'Mostly Asian Paints. Neutral on the numbers; cheaper raw materials if crude eases tip it to Over.',
+'Real Estate':'Cheap and estimates safe, but rate hikes hurt; growth is mostly DLF. Small sector, small tilt.',
+'Banks':'Growth in line, estimates safe, but they have become dearer versus the market. Stay at index weight.',
+'Industrials':'Fast growth, but FY28 estimates ask a lot more than history. Stay at index weight.',
+'Health Care':'Fast growth, but already much dearer than usual and FY28 estimates are stretched. Stay at index weight.',
+'OMCs':'FY27 profits collapsed, so the numbers say little. Stay at index weight.',
+'Ex-OMCs':'Almost no growth (ONGC profit falls). Cheap, but lower crude hurts it.',
+'Metals':'FY27 is a profit peak, then almost no growth. Looks cheap only because profit is at a peak.',
+'Digital Services':'Very expensive (200x), growth is all Eternal, estimates need margins to jump.',
+'Utilities':'Slow growth, FY28 needs the biggest margin jump of any sector, and rate hikes hurt.',
+'Autos':'Not cheaper than usual, FY28 estimates stretched, and both rate hikes and consumer slowdown hurt.'}
+mark=lambda c,r: f'=IF(Calls!{c}{r}>0,"+",IF(Calls!{c}{r}<0,"-","0"))'
+order=['Discretionary ex-autos (incl. durables)','Core IT','Other financials','Consumer Staples','Media/Telecom','Cement','Chemicals','Real Estate','Banks','Industrials','Health Care','OMCs','Ex-OMCs','Metals','Digital Services','Utilities','Autos']
+for i,u in enumerate(order):
+    r=6+i; q=CR[u]
+    ws.cell(r,1,SHORT.get(u,u)).font=B
+    put(ws,r,2,f'=Calls!O{q}',None,B); put(ws,r,3,f'=Calls!W{q}','+0.0;-0.0;0'); put(ws,r,4,f'=Calls!B{q}','0.0'); put(ws,r,5,f'=Calls!X{q}','0.0')
+    for j,c in zip((6,7,8,9),'GHIJ'):
+        x=put(ws,r,j,mark(c,q)); x.alignment=Alignment(horizontal='center')
+    x=ws.cell(r,10,ONE[u]); x.alignment=WRAP; ws.row_dimensions[r].height=30
+r=6+len(order)
+ws.cell(r,1,'Total').font=B; put(ws,r,3,f'=SUM(C6:C{r-1})','+0.0;-0.0;0',B); put(ws,r,4,f'=SUM(D6:D{r-1})','0.0',B); put(ws,r,5,f'=SUM(E6:E{r-1})','0.0',B)
+r+=2
+ws.cell(r,1,'Where each mark comes from').font=Font(bold=True,size=12); r+=1
+header(ws,r,['Lever','Sheet','Columns','What you will see there'],20); r+=1
+SRC=[('Growth','Checks','B to J','Sector profit growth FY27-29 vs the market, on full profits and on free-float profits. The numbers themselves are added up from the companies in the Sectors sheet.'),
+('Valuation','Checks','K to T','P/E on FY27 profit vs the sector\'s own history, compared with the same gap for the market, on two history windows.'),
+('Estimate risk','Checks','U to AA','FY28 growth vs the sector\'s FY16-24 growth, and the FY28 margin vs FY26.'),
+('Macro','Macro','whole sheet','Each sector\'s exposure to rates, rupee, crude, consumer and govt capex, with a reason, times our view.'),
+('Special cases','Company_factors','whole sheet','Where one company carries the growth, or FY27 is a collapse or a peak. These can turn a + or - into 0.'),
+('Call and tilt','Calls','whole sheet','Adds the four marks, sets the call and the tilt. Reasons with numbers in the last column.'),
+('Thresholds','Parameters','whole sheet','Every cut-off (3pp, 5pp, 8pp...) with why we chose it.')]
+for a1,b1,c1,d1 in SRC:
+    ws.cell(r,1,a1).font=B; ws.cell(r,2,b1); ws.cell(r,3,c1); x=ws.cell(r,4,d1); x.alignment=WRAP; ws.merge_cells(start_row=r,start_column=4,end_row=r,end_column=10); ws.row_dimensions[r].height=30; r+=1
+widths(ws,[24,8,8,9,9,11,11,12,9,80])
+ws.freeze_panes='B6'
+
 # =============== README ===============
 ws=wsR
 L=[('Sector weights for 2027: how each Weight Stance and Reco Weight is reached (v5, company level)',1),
-('Built 14 Dec 2026 for the Jan 2027 India outlook. Replaces v4 (kept as sector-weights_v4_14dec.xlsx).',0),('',0),
+('Built 14 Dec 2026 for the Jan 2027 India outlook. Replaces v1-v4 (kept in the archive folder; you do not need them).',0),('',0),
 ('THE QUESTION',1),
 ('For each of the 17 sub-sector rows in Sai\'s SectorWts sheet: hold more than the NSE100 (Over), the same (Equal) or less (Under), and by how many percentage points? Reco weight = index weight + tilt. The tilts add to zero.',0),('',0),
 ('THE FRAMEWORK IN SIX STEPS',1),
