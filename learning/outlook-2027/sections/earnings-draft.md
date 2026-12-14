@@ -277,6 +277,9 @@ We think FY28 is more likely to be a low-teens year for earnings than the 15% co
 
 None of this makes FY28 a bad year. Low-teens earnings growth is still respectable. But it does mean the gap between what is expected and what is delivered is more likely to be closed by estimates coming down through 2027, as they did this year, than by companies surprising on the upside. For investors, that argues for paying for earnings that are already visible rather than for a recovery that has to be assumed.
 
+### Data refresh v2 (14 Dec)
+All Test 08 numbers now use Sai's 14 Dec refresh (Industrials reclassified lower in PAT, revenue and EBITDA; small FY27-29 estimate moves). Headline FY28E PAT 15.2% (was 15.3%), financials 5.5pp (36%), OMCs 2.0pp, core +19.9% (was 20.2%) on sales +12.5%, core EBITDA margin FY27E 20.0% -> FY28E 20.9% (+85bp), core PAT 19.9% vs EBITDA 17.2%. What-if: 15.2 / 13.3 / 12.2 / 11.2. Section wording unchanged (rounded numbers still hold). v1 workbook: tests/test-08-consensus-profit-pool/test-08-data_v1_11dec.xlsx; v1 charts: charts_v1_11dec/.
+
 ### Para 6 (draft v3, 11 Dec: our view) + Exhibit 4
 
 **OUR VIEW - A DECENT YEAR, NOT A GREAT ONE**
@@ -287,8 +290,8 @@ We think FY28 is more likely to be a low-teens year for earnings than the 15% co
 
 | NSE200 FY28E PAT growth | % |
 |---|---|
-| Consensus | 15.3 |
-| If core margins stay at FY27 levels | 13.4 |
+| Consensus | 15.2 |
+| If core margins stay at FY27 levels | 13.3 |
 | ...and net profits grow in line with operating profits | 12.2 |
 | ...and the oil-marketer recovery is half of what is expected | 11.2 |
 

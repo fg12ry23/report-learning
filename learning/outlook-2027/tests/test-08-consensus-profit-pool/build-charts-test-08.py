@@ -25,7 +25,7 @@ for i,r in enumerate(d):
         ax.text(i-w/2,r[1]*100+0.6,f'{r[1]*100:.1f}',ha='center',fontsize=9,color=TXT2); ax.text(i+w/2,r[2]*100+0.6,f'{r[2]*100:.1f}',ha='center',fontsize=9,color=TXT,weight='bold')
 ax.set_xticks(list(x)); ax.set_xticklabels(lab); ax.set_ylim(0,55); style(ax); ax.set_ylabel('% a year'); shade_est(ax,lab)
 ax.legend(frameon=False,loc='upper right')
-title(fig,'Step 1. Consensus has NSE200 profits growing about twice as fast as sales in FY28-29E','Total NSE200, all sectors. FY28E: profits +15.3% on sales +7.7%. FY29E: +12.5% on +8.4%.')
+title(fig,'Step 1. Consensus has NSE200 profits growing about twice as fast as sales in FY28-29E','Total NSE200, all sectors. FY28E: profits +15.2% on sales +7.6%. FY29E: +12.5% on +8.4%.')
 fig.savefig(OUT+'chart1-sales-vs-profit-growth.png',dpi=200); plt.close(fig)
 
 # 2 contribution FY28E
@@ -36,10 +36,10 @@ fig,ax=plt.subplots(figsize=(10,6)); fig.subplots_adjust(top=0.82,bottom=0.1,lef
 cols=[BLUE if n in fin else (ORANGE if n in com else AQUA) for n,_ in g]
 ax.barh([n for n,_ in g],[v for _,v in g],color=cols,height=0.65)
 for i,(n,v) in enumerate(g): ax.text(v+(0.05 if v>=0 else -0.05),i,f'{v:.1f}',va='center',ha='left' if v>=0 else 'right',fontsize=9,color=TXT)
-ax.axvline(0,color=TXT2,lw=0.8); style(ax,'x'); ax.set_xlabel('Points of total PAT growth (total = 15.3)'); ax.set_xlim(-1,4.4)
+ax.axvline(0,color=TXT2,lw=0.8); style(ax,'x'); ax.set_xlabel('Points of total PAT growth (total = 15.2)'); ax.set_xlim(-1,4.4)
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=BLUE,label='Financials: 5.5pp (36%)'),Patch(color=ORANGE,label='Commodities: 1.7pp, all from the OMC bounce'),Patch(color=AQUA,label='Core: 8.1pp')],frameon=False,loc='lower right',fontsize=9)
-title(fig,'Step 2. Who adds the 15.3% of FY28E profit growth','Each bar = the sector group\'s increase in PAT / total FY27E PAT. Bars add up to 15.3. OMCs only bounce back from an FY27E crash.')
+title(fig,'Step 2. Who adds the 15.2% of FY28E profit growth','Each bar = the sector group\'s increase in PAT / total FY27E PAT. Bars add up to 15.2. OMCs only bounce back from an FY27E crash.')
 fig.savefig(OUT+'chart2-who-carries-fy28.png',dpi=200); plt.close(fig)
 
 # 3 slices PAT growth
@@ -51,7 +51,7 @@ for k,(col,c,nm) in enumerate([(1,BLUE,'Financials'),(2,ORANGE,'Commodities (ene
 for i,r in enumerate(d): ax.text(i+w,r[3]*100+0.7,f'{r[3]*100:.0f}',ha='center',fontsize=9,color=TXT,weight='bold')
 ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(list(x)); ax.set_xticklabels(lab); ax.set_ylim(-20,42); style(ax); ax.set_ylabel('PAT growth, %'); shade_est(ax,lab)
 ax.legend(frameon=False,loc='upper right',fontsize=9)
-title(fig,'Step 3. The core has to go from +8% profit growth in FY26 to +18% and +20%','PAT growth by slice, NSE200. Core = everything except financials, energy, OMCs and metals\n(autos, industrials, telecom, healthcare, IT, consumer, utilities, cement, chemicals, real estate).')
+title(fig,'Step 3. The core has to go from +8% profit growth in FY26 to +17% and +20%','PAT growth by slice, NSE200. Core = everything except financials, energy, OMCs and metals\n(autos, industrials, telecom, healthcare, IT, consumer, utilities, cement, chemicals, real estate).')
 fig.savefig(OUT+'chart3-profit-growth-by-slice.png',dpi=200); plt.close(fig)
 
 # 4 sales growth by slice
@@ -64,7 +64,7 @@ for i,r in enumerate(d):
 ax.axhspan(9.5,10.5,color=YEL,alpha=0.25,lw=0,label='Nominal GDP ~10%')
 ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(list(x)); ax.set_xticklabels(lab); ax.set_ylim(-5,26); style(ax); ax.set_ylabel('Sales growth, %'); shade_est(ax,lab)
 ax.legend(frameon=False,loc='upper left',fontsize=9)
-title(fig,'Step 4. Total sales look weak in FY28E only because commodity sales fall','Sales growth by slice. Core sales grow 12.6% in FY28E, above nominal GDP; commodities -1.2% as crude-linked prices ease.')
+title(fig,'Step 4. Total sales look weak in FY28E only because commodity sales fall','Sales growth by slice. Core sales grow 12.5% in FY28E, above nominal GDP; commodities -1.2% as crude-linked prices ease.')
 fig.savefig(OUT+'chart4-sales-growth-by-slice.png',dpi=200); plt.close(fig)
 
 # 5 core bridge
@@ -82,7 +82,7 @@ for i,r in enumerate(d):
     ax.plot(i,r[3]*100,'o',color=TXT,ms=7,zorder=5); ax.text(i+0.3,r[3]*100,f'PAT {r[3]*100:.0f}%',va='center',fontsize=9,color=TXT,weight='bold')
 ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_xlim(-0.6,len(d)-0.1); ax.set_ylim(-6,36); style(ax); ax.set_ylabel('Points of core PAT growth'); shade_est(ax,lab)
 ax.legend(frameon=False,loc='upper right',fontsize=9)
-title(fig,'Step 5. Core profit growth split into sales, margin and below EBITDA','Core = ex-financials, energy, OMCs, metals. FY28E: sales 13pp + margin 4.5pp + below EBITDA 2.7pp = 20%.\nMargins took growth away in FY26 and FY27E; consensus has them adding again from FY28E. Dot = PAT growth.')
+title(fig,'Step 5. Core profit growth split into sales, margin and below EBITDA','Core = ex-financials, energy, OMCs, metals. FY28E: sales 13pp + margin 4.4pp + below EBITDA 2.5pp = 20%.\nMargins took growth away in FY26 and FY27E; consensus has them adding again from FY28E. Dot = PAT growth.')
 fig.savefig(OUT+'chart5-core-profit-bridge.png',dpi=200); plt.close(fig)
 
 # 6 margins
@@ -135,7 +135,7 @@ import csv
 gdp={r['fy']:float(r['gdp_2022_23_base_cr']) for r in csv.DictReader(open(HERE+'/../test-05-eps-growth-base-rate/raw/gdp_nominal_fy.csv')) if r['gdp_2022_23_base_cr']}
 for y in ('FY27E','FY28E','FY29E'): gdp[y]=gdp[{'FY27E':'FY26','FY28E':'FY27E','FY29E':'FY28E'}[y]]*1.10
 pat={}
-for r in csv.DictReader(open(HERE+'/raw/nse200_pat_revenue_bloomberg.csv')):
+for r in csv.DictReader(open(HERE+'/raw/nse200_pat_revenue_bloomberg_v2.csv')):
     if r['series']=='PAT' and r['basis'].startswith('base'):
         for k,v in r.items():
             if k.startswith('FY') and v: pat[k]=pat.get(k,0)+float(v)
@@ -152,7 +152,7 @@ print('chart9', [round(x,2) for x in v])
 
 # 10 Exhibit 4 for the section: FY28E PAT growth by non-financial sector
 sums={}
-for r in csv.DictReader(open(HERE+'/raw/nse200_pat_revenue_bloomberg.csv')):
+for r in csv.DictReader(open(HERE+'/raw/nse200_pat_revenue_bloomberg_v2.csv')):
     k=(r['series'],r['basis'][:3],r['sub_sector'])
     sums[k]={c:float(v) for c,v in r.items() if c.startswith('FY') and v}
 names={'Auto Comps':'Auto components','Automobiles':'Autos','Communication':'Telecom','Health Care':'Healthcare','Transport & Logistics':'Logistics','Utility Equipment':'Power equipment','Discretionary':'Consumer discretionary','Staples':'Consumer staples','Real Estate':'Real estate'}
