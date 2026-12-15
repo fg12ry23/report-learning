@@ -2,7 +2,7 @@
 # Inputs: raw/nse100_companies_14dec.csv (Sai's Earnings Driver_2027 Sheet5, 100 NSE100 names, typed in from photos
 #         sections/inputs/nse100-companies-1b/2b/3b-14dec.jpg); Sai's SectorWts sheet (FY16-24 history, last year's calls),
 #         from build-sector-weights_v4.py; NSE200 margins (Test 08 raw v2).
-# Run: python3 build-sector-calls.py && soffice --headless --convert-to xlsx --outdir /tmp/recalc sector-weights.xlsx && cp /tmp/recalc/sector-weights.xlsx .
+# Run: python3 build-sector-calls.py && python3 add-fwd-pe-check.py && soffice --headless --convert-to xlsx --outdir /tmp/recalc sector-weights.xlsx && cp /tmp/recalc/sector-weights.xlsx .
 import csv, os, openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter as CL
