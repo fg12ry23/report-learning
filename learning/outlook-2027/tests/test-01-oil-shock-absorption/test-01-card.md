@@ -1,6 +1,6 @@
 # Test 01: Who absorbed the 2026 oil shock, and who gets the benefit if crude falls?
 
-*Run 9 Dec 2026. Pillar 4 (crude) → 6 (fiscal), 5 (inflation/RBI), 2 (earnings). Tests cross-link X9. Workbook: [test-01-data.xlsx](test-01-data.xlsx). Each sheet opens with a grey box (what the sheet does) and a yellow row (how each column is calculated). The *Worked_example* sheet does petrol, Oct 2026 by hand, step by step. Blue = typed from source, black = formula. Build script: [build-test-01.py](build-test-01.py).*
+*Run 9 Dec 2026; crude-cost view added 15 Dec (§11, workbook v3, v2 kept in archive/). Pillar 4 (crude) → 6 (fiscal), 5 (inflation/RBI), 2 (earnings). Tests cross-link X9. Workbook: [test-01-data.xlsx](test-01-data.xlsx). Each sheet opens with a grey box (what the sheet does) and a yellow row (how each column is calculated). The *Worked_example* sheet does petrol, Oct 2026 by hand, step by step. Blue = typed from source, black = formula. Build script: [build-test-01.py](build-test-01.py).*
 
 ## In plain English: what we did, step by step
 
@@ -86,7 +86,7 @@ When crude jumped in 2026, who paid for it: consumers at the pump, the central g
 | Petrol, Dec 2026 MTD | 15.2 | 6.2 | 10.0 | −1.0 |
 | Diesel, Dec 2026 MTD | 23.3 | 6.5 | 10.0 | 6.9 |
 
-On the crude-cost view (integrated companies, so refining gains count), the oil companies' share is smaller, ~40–50% at the peak, but the order is the same.
+On the crude-cost view (integrated companies, so refining gains count), the oil companies' share is smaller, ~40–50% at the peak, but the order is the same. Full side-by-side in §11.
 
 1. **Consumers paid the least.** Pump prices went up once, by ~Rs7.4–7.5 (15–25 May 2026), and haven't moved since. That covered only ~10–20% of the rise in cost.
 2. **The centre paid about a quarter to a third** through the Rs10 excise cut on 27 Mar. Our volume maths puts that at **~Rs1.8tn a year**, matching the Rs1.75tn reported at the time.
@@ -134,3 +134,58 @@ On the crude-cost view (integrated companies, so refining gains count), the oil 
 - *9 Dec:* "So crude above 75 means there won't be any reversal of the excise cut, so the centre has to bear the burden. Also this depends on Delhi prices, is that ok?"
   - *Answer:* Mostly right, with one correction. Above ~$75 the reversal is **partial, not zero** (at $77 about Rs8.7 of the Rs10 can come back; at $86 about Rs3.5). And it's a choice, not a rule: the centre could restore the full excise anyway by squeezing oil-company margins (pre-war margins were fat) or raising pump prices. The ~$75 is where it can do so painlessly.
   - *On Delhi:* it's fine for the centre-vs-oil-company split. Excise is the same Rs/litre everywhere, oil companies charge dealers almost the same base price nationally, and the May hikes were similar across cities. What differs by state is VAT, so the consumer's share including VAT, and the states' VAT windfall, would vary. A robustness check across the four metros is possible (they're in the same PPAC table).
+
+## 11. Follow-up (15 Dec 2026): the whole calculation on crude cost as well
+
+**Why.** Sai asked why the cost is Singapore 92 RON and not crude, and whether the international benchmark still works when IOC, BPCL and HPCL dominate retail and refine most of what they sell. It works for one question and not the other, so we now show both:
+- **Product view** (unchanged): cost = Singapore petrol / Arab Gulf diesel × INR. Answers "how far below market value did consumers pay?" India exports these fuels, so a litre sold cheaply at home is a litre not sold abroad at that price.
+- **Crude view** (new): cost = Indian crude basket × INR. Answers "how much did the PSU refiner-retailers actually lose?" When cracks widen, the refining gain lands inside the same company and offsets the retail loss.
+- **The gap** between the two = how much the crack (product price minus crude) widened since Jan–Feb 2026, in Rs/litre. Consumers' and the centre's shares are identical in both views; only the oil companies' share moves.
+
+**What changed in the workbook (v3).** Same inputs, no new data. *Decomposition*: product view in columns C–J, crude view in K–Q, crack widening in R (one row per fuel and period). *Worked_example*: column B product, column C crude, step by step. *Scenarios*: product view B–H, crude view I–O, difference P; break-evens shown for both. v2 file is in archive/.
+
+**Result 1: what happened (oil companies' share, Rs/l vs pre-war). Chart: [chart4-oil-co-loss-two-views.png](charts/chart4-oil-co-loss-two-views.png)**
+
+| | Rise in cost: product / crude | Oil cos: product view | Oil cos: crude view | Crack widening |
+|---|---|---|---|---|
+| Petrol, Apr–Jun | 30.6 / 22.6 | 17.7 (58%) | 9.7 (43%) | 8.0 |
+| Petrol, Jul–Sep | 29.0 / 20.1 | 12.8 (44%) | 3.9 (19%) | 9.0 |
+| Petrol, Oct | 41.9 / 34.3 | 25.7 (61%) | 18.2 (53%) | 7.6 |
+| Petrol, Dec MTD | 15.2 / 19.5 | −1.0 | 3.3 (17%) | −4.3 |
+| Diesel, Apr–Jun | 43.7 / 22.6 | 30.8 (70%) | 9.6 (42%) | 21.2 |
+| Diesel, Jul–Sep | 43.2 / 20.1 | 26.8 (62%) | 3.6 (18%) | 23.2 |
+| Diesel, Oct | 45.9 / 34.3 | 29.4 (64%) | 17.9 (52%) | 11.6 |
+| Diesel, Dec MTD | 23.3 / 19.5 | 6.9 (30%) | 3.0 (16%) | 3.9 |
+
+*How each is calculated (Oct petrol as the example, Worked_example sheet):* crude-view rise in cost 34.3 [Oct crude cost Rs72.04/l (crude $119.91 × INR 95.52 ÷ 158.987) minus pre-war Rs37.73/l (Jan–Feb avg)]; consumers 6.2 [(Rs102.12 − Rs94.77) ÷ 1.194]; centre 10.0 [excise 21.90 − 11.90]; oil cos 18.2 [34.3 − 6.2 − 10.0]; share 53% [18.2 ÷ 34.3]; crack widening 7.6 [product rise 41.9 − crude rise 34.3].
+
+What it says:
+1. **The oil companies' cash hit was much smaller than the product view shows, especially on diesel.** Diesel Apr–Jun: Rs9.6/l on crude vs Rs30.8/l on product [gap 21.2 = diesel crack widening]. The diesel crack blew out more than petrol's, so most of the "loss" there was refining profit moving from one division to the other.
+2. **In Jul–Sep the PSUs were close to whole on a crude basis** (Rs3.6–3.9/l short), while the product view still showed Rs13–27/l losses.
+3. **Oct is the real stress month in both views** (Rs18/l on crude): crude itself spiked to ~$120, so the refining offset could not cover it.
+4. **The ranking does not change.** Consumers still paid least (13–37% on crude, 7–41% on product), the oil companies still carried the most in the peak months.
+5. **December flips for petrol.** The petrol crack is now below pre-war (−4.3 Rs/l), so on crude the PSUs are still ~Rs3.3/l short on petrol even though the product view says they are back to pre-war.
+
+**Result 2: the reverse test barely moves.**
+
+| Crude $/bbl | Rs tn a year: product view | Rs tn a year: crude view | Difference |
+|---|---|---|---|
+| 95 | −0.30 | −0.27 | +0.03 |
+| 86 | 0.64 | 0.67 | +0.03 |
+| **77** | **1.58** | **1.61** | **+0.03** |
+| 70 | 2.31 | 2.34 | +0.03 |
+| 65 | 2.83 | 2.86 | +0.03 |
+
+| Break-even crude, $/bbl | Product view | Crude view |
+|---|---|---|
+| Full Rs10 excise back, petrol / diesel | 74.9 / 75.2 | 75.0 / 75.5 |
+| Pump price back to pre-war, petrol / diesel | 64.3 / 64.1 | 64.5 / 64.5 |
+
+*Why almost no difference:* the product view assumes cracks go back to pre-war, so the crack is added to both the scenario cost and the pre-war cost and cancels out. What's left is the crack × the rupee move [petrol: $7.31 × (93 − ~90.8) ÷ 158.987 ≈ Rs0.1/l; × 178bn litres ≈ Rs0.03tn]. Example at $77 petrol, crude view: freed up 8.84 [gets Rs16.16 more than pre-war (Dec vs Jan–Feb, pump price less VAT less excise) minus crude cost up Rs7.31 (77 × 93 ÷ 158.987 = 45.04, less pre-war 37.73)]. The two views only split apart in the forward test if cracks stay away from pre-war levels.
+
+**So what for the conclusion.**
+- The forward-looking claim holds unchanged: **at ~$77 crude, ~Rs1.6tn a year is freed up, just short of restoring the Rs10 excise, nothing for pump prices; pump cuts only below ~$64–65.** I had expected the crude view to bring consumer relief sooner. It doesn't, because the test compares against the pre-war position, where the refining gain is zero by assumption in both views.
+- What does change is the size of the historical hit. **"Oil companies absorbed 60–70%" is the market-value view. On the companies' own cash, it is closer to 40–50% at the peak and under 20% in Jul–Sep.** For the outlook, use the product view for "what consumers were spared" and the crude view for "what the PSUs lost".
+- It narrows, but does not close, the ICRA gap in §7. ICRA's Oct under-recovery (~Rs9/l petrol, ~Rs12/l diesel) is still below both views [oil cos share in Oct: petrol 18.2 crude / 25.7 product; diesel 17.9 crude / 29.4 product], so the remaining gap is the lagged pricing and the fat pre-war margin, not the benchmark choice.
+
+**Caveat on the crude view.** It assumes the PSUs refine everything they sell and that a barrel of crude makes a barrel of petrol or diesel. They actually buy some product from private refiners, and yields are mixed, so the truth lies between the two views. Treat crude view = lower bound, product view = upper bound.

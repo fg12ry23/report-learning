@@ -52,11 +52,13 @@ Of the rise in fuel cost, consumers paid ~10–20%, the centre ~25–35% (the �
 - *Confidence:* High on the ranking. Medium on the exact shares, because our oil-company loss is an upper bound compared with ICRA's.
 - *Pillars:* 4, 6, 2
 - *Status:* Sai reviewed
+- *15 Dec update (crude view, card §11, chart 4):* measured against crude instead of Singapore/Gulf product prices, the PSUs' own hit is ~40–50% at the peak (Apr–Jun, Oct) and under 20% in Jul–Sep, because widening cracks handed the loss back as refining profit (diesel Apr–Jun: ₹9.6/l on crude vs ₹30.8/l on product). Ranking unchanged. Use product view for "what consumers were spared", crude view for "what the PSUs lost".
 
 **I2. Cheaper crude in 2027 helps the budget, not the consumer.**
 At ~$77, ~₹1.6tn a year is freed up, just short of the ~₹1.8tn of excise given up. Restoring the excise in full without anyone else paying needs crude at ~$75 or below. Pump prices only fall once crude is below ~$64.
 - *Backed by:* Test 01, chart 3
 - *Confidence:* Medium. It depends on refining margins returning to pre-war levels and on INR 93.
+- *15 Dec check:* the crude-cost view gives the same answer (₹1.61tn vs ₹1.58tn at $77; break-evens ~$75 and ~$64.5), because with cracks back at pre-war the refining gain is zero in both views.
 - *Pillars:* 6, 5, 7, 2
 - *Status:* Sai reviewed; this is the chart to use
 

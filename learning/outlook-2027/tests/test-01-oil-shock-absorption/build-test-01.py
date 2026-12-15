@@ -1,4 +1,5 @@
-# Test 01 workbook, v2 (9 Dec 2026): same numbers as v1, with plain-English explanations on every sheet.
+# Test 01 workbook, v3 (15 Dec 2026): v2 plus the whole calculation on crude cost, in separate columns next to the product-cost view.
+# v2 workbook and script kept in archive/.
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter as L
@@ -47,7 +48,7 @@ def header(ws,r,texts):
 ws=wb.active; ws.title='README'
 rows=[
  ['Test 01: Who absorbed the 2026 oil shock, and who gets the benefit if crude falls?'],
- ['Built 9 Dec 2026 (v2 adds explanations). Read the sheets left to right; each one starts with a grey box saying what it does, and a yellow row saying how each column is calculated.'],
+ ['Built 9 Dec 2026; v3 on 15 Dec 2026 adds the crude-cost view in separate columns on Decomposition, Worked_example and Scenarios (v2 kept in archive/). Read the sheets left to right; each one starts with a grey box saying what it does, and a yellow row saying how each column is calculated.'],
  [''],
  ['THE IDEA IN ONE PARAGRAPH'],
  ['The pump price of a litre of fuel in Delhi = (cost of the fuel) + (what the oil company keeps, incl. dealer commission) + (central excise) + (Delhi VAT). When the fuel cost jumped in 2026, somebody had to pay: consumers (higher pump price), the central government (lower excise), or the oil companies (they keep less). We measure each piece, compare it with before the war (Jan-Feb 2026), and then run it backwards for lower crude prices.'],
@@ -70,9 +71,15 @@ rows=[
  ['c) Delhi VAT rates (19.40% petrol, 16.75% diesel) did not change in 2026; dealer commission and freight did not change.'],
  ['d) The oil company\'s cost = international product price (Singapore petrol, Arab Gulf diesel) x INR. Real companies use lagged averages and add freight and insurance, so treat our per-litre loss as an upper bound.'],
  ['e) Scenarios: INR 93/$; refining margins ("cracks" = product price minus crude price) go back to pre-war levels; today\'s pump prices and today\'s excise stay put.'],
+ [''],
+ ['TWO VIEWS OF COST (added 15 Dec 2026, v3)'],
+ ['PRODUCT VIEW (columns marked "product"): cost = Singapore petrol / Arab Gulf diesel price x INR. This is the fuel-retailing business on its own, and it measures how far below market value consumers paid (India exports these fuels, so a litre sold cheaply at home is a litre not sold abroad).'],
+ ['CRUDE VIEW (columns marked "crude"): cost = Indian crude basket x INR. This is IOC, BPCL and HPCL as refiner-plus-retailer: when cracks rise, the refining gain lands inside the same company, so it offsets the retail loss. Closer to the cash the companies actually lost.'],
+ ['THE GAP between the two = the change in the crack (product price minus crude) since pre-war, in Rs per litre. Consumers\' share and the central govt\'s share are the same in both views; only the oil companies\' share changes.'],
+ ['f) Crude view assumes the PSUs refine all the fuel they sell. In reality they buy some from private refiners and import a little, so the truth lies between the two views. The crude view also ignores refinery yields (a barrel of crude does not turn into a barrel of petrol), so it is a simple bound, not a refining margin model.'],
 ]
 for r in rows: ws.append(r)
-for r in [1,4,7,10,19]: ws.cell(r,1).font=Font(bold=True,size=13 if r==1 else 11)
+for r in [1,4,7,10,19,26]: ws.cell(r,1).font=Font(bold=True,size=13 if r==1 else 11)
 ws.column_dimensions['A'].width=160
 for r in range(1,ws.max_row+1): ws.cell(r,1).alignment=Alignment(wrap_text=True,vertical='top')
 
@@ -154,133 +161,182 @@ for i in range(len(months)):
 # ---------- Decomposition ----------
 d=wb.create_sheet('Decomposition')
 box(d,['WHAT THIS SHEET DOES',
- 'For each period after the war started, it asks: compared with Jan-Feb 2026, how much more does a litre cost, and who paid for that increase?',
- 'Consumers paid = how much the pump price went up, after removing VAT. Central govt paid = how much excise was cut (always Rs10 after 27 Mar). Oil companies paid = whatever is left.',
- 'Check: consumers + central govt + oil companies always add up to the rise in cost (by construction).',
- 'Two views of "cost": Product cost = the international price of petrol/diesel (the fuel-retailing business on its own). Crude cost = the price of crude (for IOC/BPCL/HPCL, which also refine, so their refining gains offset some of the loss).',
- 'Delhi\'s VAT gain is shown as a memo: because VAT is a %, a higher pump price gave the Delhi government more tax per litre.'],11)
+ 'For each period after the war started, it asks: compared with Jan-Feb 2026, how much more does a litre cost, and who paid for that increase? It does this twice, side by side.',
+ 'PRODUCT VIEW (columns C-J): cost = international petrol/diesel price. The fuel-retailing business on its own; also how far below market value consumers paid.',
+ 'CRUDE VIEW (columns K-Q): cost = Indian crude basket. IOC/BPCL/HPCL as refiner-plus-retailer, so refining gains from higher cracks offset part of the retail loss.',
+ 'In both: consumers paid = pump price rise after removing VAT; central govt paid = excise cut (Rs10 after 27 Mar); oil companies paid = whatever is left. Consumers + govt + oil companies = rise in cost, by construction.',
+ 'Column R = product rise minus crude rise = how much the crack (product minus crude) widened vs pre-war, Rs/l. It is also exactly the difference in the oil companies\' share between the two views.'],18)
 explain_row(d,HDR-1,['Petrol or diesel','The months averaged (e.g. Q1 = average of Apr, May, Jun 2026)',
- '= average cost in the period - average cost in Jan-Feb 2026 (from Monthly_calc). The total bill to be shared out.',
- '= (average pump price in the period - pre-war pump price) / (1 + VAT). The pump price rise, excluding the part that went to VAT.',
- '= pre-war excise - excise in the period. Rs10 from April onwards.',
- '= rise in cost - consumers - central govt. The leftover, absorbed by the oil companies.',
- '= pump price rise - consumers\' share. The extra VAT collected by Delhi.',
- '= consumers / rise in cost','= central govt / rise in cost','= oil companies / rise in cost',
- 'Which cost is used (see grey box).'])
-header(d,HDR,['Product','Period','Rise in cost Rs/l','Paid by consumers Rs/l','Paid by central govt (excise cut) Rs/l','Paid by oil companies Rs/l','Memo: extra VAT to Delhi Rs/l','Consumers %','Central govt %','Oil companies %','Cost view'])
+ 'PRODUCT: = average product cost in period - average in Jan-Feb 2026 (Monthly_calc C or D). The total bill.',
+ '= (average pump price in period - pre-war pump price) / (1 + VAT). Pump price rise without the VAT part.',
+ '= pre-war excise - excise in period. Rs10 from April.',
+ '= C - D - E. The leftover, absorbed by the oil companies.',
+ '= pump price rise - consumers\' share. Extra VAT collected by Delhi (same in both views).',
+ '= D / C','= E / C','= F / C',
+ 'CRUDE: = average crude cost in period - average in Jan-Feb 2026 (Monthly_calc B). The total bill on a crude basis.',
+ '= D (consumers\' share does not depend on which cost we use).',
+ '= E (same).',
+ '= K - L - M. Oil companies\' share on a crude basis.',
+ '= L / K','= M / K','= N / K',
+ '= C - K (= F - N). Widening of the crack vs pre-war, Rs/l: the refining gain that the crude view nets off.'])
+header(d,HDR,['Product','Period',
+ 'PRODUCT view: rise in cost Rs/l','Paid by consumers Rs/l','Paid by central govt (excise cut) Rs/l','Paid by oil companies Rs/l','Memo: extra VAT to Delhi Rs/l','Consumers %','Central govt %','Oil companies %',
+ 'CRUDE view: rise in cost Rs/l','Paid by consumers Rs/l','Paid by central govt Rs/l','Paid by oil companies Rs/l','Consumers %','Central govt %','Oil companies %',
+ 'Gap: crack widening Rs/l (product - crude)'])
+PV=PatternFill('solid',fgColor='DDEBF7'); CV=PatternFill('solid',fgColor='FCE4D6')
+for j in range(3,11): d.cell(HDR,j).fill=PV
+for j in range(11,18): d.cell(HDR,j).fill=CV
 periods=[('Mar-26',MAR,MAR),('Apr-Jun 26 (Q1)',row(12),row(14)),('Jul-Sep 26 (Q2)',row(15),row(17)),('Oct-26',row(18),row(18)),('Nov-26',row(19),row(19)),('Dec-26 MTD',DEC,DEC)]
 r=HDR
 for prod,cp,rsp,ex,vat in [('Petrol','C','F','H',K['VATP']),('Diesel','D','G','I',K['VATD'])]:
-  for view,cc in [('Product cost',cp),('Crude cost','B')]:
     for name,a,b in periods:
         r+=1
-        vals=[prod,name,f"={avg('Monthly_calc',cc,a,b)}-{base('Monthly_calc',cc)}",
+        vals=[prod,name,f"={avg('Monthly_calc',cp,a,b)}-{base('Monthly_calc',cp)}",
           f"=({avg('Monthly_inputs',rsp,a,b)}-{base('Monthly_inputs',rsp)})/(1+{vat})",
           f"=-({avg('Monthly_inputs',ex,a,b)}-{base('Monthly_inputs',ex)})",
           f"=C{r}-D{r}-E{r}",f"=({avg('Monthly_inputs',rsp,a,b)}-{base('Monthly_inputs',rsp)})-D{r}",
-          f"=D{r}/C{r}",f"=E{r}/C{r}",f"=F{r}/C{r}",view]
+          f"=D{r}/C{r}",f"=E{r}/C{r}",f"=F{r}/C{r}",
+          f"={avg('Monthly_calc','B',a,b)}-{base('Monthly_calc','B')}",
+          f"=D{r}",f"=E{r}",f"=K{r}-L{r}-M{r}",f"=L{r}/K{r}",f"=M{r}/K{r}",f"=N{r}/K{r}",
+          f"=C{r}-K{r}"]
         for j,v in enumerate(vals,1):
             x=d.cell(r,j,v)
-            if 3<=j<=7: x.number_format='0.0'
-            if 8<=j<=10: x.number_format='0%'
+            if j in (3,4,5,6,7,11,12,13,14,18): x.number_format='0.0'
+            if j in (8,9,10,15,16,17): x.number_format='0%'
 DEC_ROWS=(HDR+1,r)
 
 # ---------- Worked example ----------
 w=wb.create_sheet('Worked_example')
-box(w,['WORKED EXAMPLE: PETROL, OCTOBER 2026 vs PRE-WAR (JAN-FEB 2026)',
- 'The same calculation as the Decomposition sheet, done one step at a time. Column B is the number (a live formula), column C says in words what it is, column D shows the sum.'],4)
-header(w,4,['Step','Value','What it is','How it is calculated'])
-pre_cost=base('Monthly_calc','C'); oct_cost=f"Monthly_calc!C{row(18)}"
+box(w,['WORKED EXAMPLE: PETROL, OCTOBER 2026 vs PRE-WAR (JAN-FEB 2026), BOTH VIEWS',
+ 'The same calculation as the Decomposition sheet, one step at a time. Column B = product view, column C = crude view (both live formulas). Only step 1 (the cost) differs; steps 2 and 3 are the same in both, so step 4 (oil companies) differs by exactly the crack widening.'],5)
+header(w,4,['Step','PRODUCT view','CRUDE view','What it is','How it is calculated'])
+w.cell(4,2).fill=PV; w.cell(4,3).fill=CV
+o=row(18)
 steps=[
- ('1a',f"={pre_cost}",'Cost of a litre of petrol before the war (Rs)','Average of Jan and Feb 2026 in Monthly_calc column C ($/bbl x INR / 158.987)'),
- ('1b',f"={oct_cost}",'Cost of a litre of petrol in Oct 2026 (Rs)','Monthly_calc column C, Oct 2026'),
- ('1c','=B6-B5','RISE IN COST: the bill someone had to pay (Rs/l)','1b - 1a'),
- ('2a',f"={base('Monthly_inputs','F')}",'Delhi pump price before the war (Rs/l)','Monthly_inputs column F, Jan-Feb 2026'),
- ('2b',f"=Monthly_inputs!F{row(18)}",'Delhi pump price in Oct 2026 (Rs/l)','Monthly_inputs column F, Oct 2026'),
- ('2c','=B9-B8','Rise in the pump price, including VAT','2b - 2a'),
- ('2d',f"=B10/(1+{K['VATP']})",'CONSUMERS PAID: the pump price rise without the VAT part','2c / (1 + 19.4%). The rest of 2c (2c - 2d) went to Delhi as extra VAT'),
- ('3a',f"={base('Monthly_inputs','H')}",'Central excise before the war (Rs/l)','Monthly_inputs column H, Jan-Feb 2026'),
- ('3b',f"=Monthly_inputs!H{row(18)}",'Central excise in Oct 2026 (Rs/l)','Monthly_inputs column H, Oct 2026'),
- ('3c','=B12-B13','CENTRAL GOVT PAID: the excise cut','3a - 3b'),
- ('4','=B7-B11-B14','OIL COMPANIES PAID: what is left of the bill','1c - 2d - 3c'),
- ('5a','=B11/B7','Consumers\' share of the bill','2d / 1c'),
- ('5b','=B14/B7','Central govt\'s share','3c / 1c'),
- ('5c','=B15/B7','Oil companies\' share','4 / 1c'),
+ ('1a',f"={base('Monthly_calc','C')}",f"={base('Monthly_calc','B')}",'Cost of a litre before the war (Rs)','B: average Jan-Feb 2026 of Monthly_calc column C (petrol $/bbl x INR / 158.987). C: same for column B (crude).'),
+ ('1b',f"=Monthly_calc!C{o}",f"=Monthly_calc!B{o}",'Cost of a litre in Oct 2026 (Rs)','Monthly_calc column C (petrol) / column B (crude), Oct 2026'),
+ ('1c','={c}6-{c}5',None,'RISE IN COST: the bill someone had to pay (Rs/l)','1b - 1a'),
+ ('2a',f"={base('Monthly_inputs','F')}",None,'Delhi pump price before the war (Rs/l)','Monthly_inputs column F, Jan-Feb 2026'),
+ ('2b',f"=Monthly_inputs!F{o}",None,'Delhi pump price in Oct 2026 (Rs/l)','Monthly_inputs column F, Oct 2026'),
+ ('2c','={c}9-{c}8',None,'Rise in the pump price, including VAT','2b - 2a'),
+ ('2d',"={c}10/(1+"+K['VATP']+")",None,'CONSUMERS PAID: the pump price rise without the VAT part','2c / (1 + 19.4%). Same in both views'),
+ ('3a',f"={base('Monthly_inputs','H')}",None,'Central excise before the war (Rs/l)','Monthly_inputs column H, Jan-Feb 2026'),
+ ('3b',f"=Monthly_inputs!H{o}",None,'Central excise in Oct 2026 (Rs/l)','Monthly_inputs column H, Oct 2026'),
+ ('3c','={c}12-{c}13',None,'CENTRAL GOVT PAID: the excise cut','3a - 3b. Same in both views'),
+ ('4','={c}7-{c}11-{c}14',None,'OIL COMPANIES PAID: what is left of the bill','1c - 2d - 3c'),
+ ('5a','={c}11/{c}7',None,'Consumers\' share of the bill','2d / 1c'),
+ ('5b','={c}14/{c}7',None,'Central govt\'s share','3c / 1c'),
+ ('5c','={c}15/{c}7',None,'Oil companies\' share','4 / 1c'),
+ ('5d','=B15-C15',None,'GAP: product-view loss minus crude-view loss (Rs/l)','Widening of the petrol crack since pre-war (1c product - 1c crude). Shown once, in column B'),
 ]
-for i,(st,f,what,how) in enumerate(steps):
+for i,(st,fb,fc,what,how) in enumerate(steps):
     rr=5+i
-    w.cell(rr,1,st); x=w.cell(rr,2,f); w.cell(rr,3,what); w.cell(rr,4,how)
-    x.number_format='0%' if st.startswith('5') else '0.00'
-    if what.isupper() or what.split(':')[0].isupper(): 
-        for j in range(1,5): w.cell(rr,j).font=B
+    w.cell(rr,1,st)
+    if st=='5d':
+        x=w.cell(rr,2,fb); xs=[x]
+    else:
+        x=w.cell(rr,2,fb.replace('{c}','B')); y=w.cell(rr,3,(fc if fc else fb).replace('{c}','C')); xs=[x,y]
+    w.cell(rr,4,what); w.cell(rr,5,how)
+    for z in xs: z.number_format='0%' if st in ('5a','5b','5c') else '0.00'
+    if what.split(':')[0].isupper():
+        for j in range(1,6): w.cell(rr,j).font=B
 rr=5+len(steps)+1
 w.cell(rr,1,'Reverse example: petrol at $77 crude (same logic as the Scenarios sheet)').font=Font(bold=True,size=11); rr+=1
 pcrack=f"({base('Monthly_inputs','C')}-{base('Monthly_inputs','B')})"
 rev=[
- ('6a',f"={pcrack}",'Pre-war "crack": how much more petrol cost than crude, $/bbl','Average Jan-Feb 2026 of (petrol $/bbl - crude $/bbl). We assume it returns to this.'),
- ('6b',f"=(77+B{rr})*{K['FX']}/{K['LPB']}",'Cost of a litre of petrol if crude is $77 (Rs)','(77 + crack) x INR 93 / 158.987'),
- ('6c',f"=B{rr+1}-{pre_cost}",'How much more that is than the pre-war cost','6b - 1a'),
- ('6d',f"=Monthly_calc!E{DEC}-{base('Monthly_calc','E')}",'How much more the oil company gets today than pre-war (Rs/l)','Dec 2026 vs Jan-Feb 2026, Monthly_calc column E. Today\'s pump price is higher and excise lower, so this is up'),
- ('6e',f"=B{rr+3}-B{rr+2}",'FREED UP per litre at $77','6d - 6c. If positive, the oil company is better off than pre-war by this much'),
- ('6f',f"=B{rr+4}-{K['CUT']}",'Left after putting the Rs10 excise back','6e - 10. Negative = not enough to restore it fully, so nothing for a pump price cut'),
+ ('6a',f"={pcrack}","=0",'Crack added to crude, $/bbl','B: pre-war petrol crack, average Jan-Feb 2026 of (petrol $/bbl - crude $/bbl); we assume it returns to this. C: zero, the crude view costs crude only'),
+ ('6b',"=(77+{c}%d)*"%rr+K['FX']+"/"+K['LPB'],None,'Cost of a litre if crude is $77 (Rs)','(77 + 6a) x INR 93 / 158.987'),
+ ('6c',"={c}%d-{c}5"%(rr+1),None,'How much more that is than the pre-war cost','6b - 1a'),
+ ('6d',f"=Monthly_calc!E{DEC}-{base('Monthly_calc','E')}",None,'How much more the oil company gets today than pre-war (Rs/l)','Dec 2026 vs Jan-Feb 2026, Monthly_calc column E. Same in both views'),
+ ('6e',"={c}%d-{c}%d"%(rr+3,rr+2),None,'FREED UP per litre at $77','6d - 6c. If positive, the oil company is better off than pre-war by this much'),
+ ('6f',"={c}%d-"%(rr+4)+K['CUT'],None,'Left after putting the Rs10 excise back','6e - 10. Negative = not enough to restore it fully, so nothing for a pump price cut'),
 ]
-for i,(st,f,what,how) in enumerate(rev):
+for i,(st,fb,fc,what,how) in enumerate(rev):
     q=rr+i
-    w.cell(q,1,st); x=w.cell(q,2,f); w.cell(q,3,what); w.cell(q,4,how); x.number_format='0.00'
+    w.cell(q,1,st); x=w.cell(q,2,fb.replace('{c}','B')); y=w.cell(q,3,(fc if fc else fb).replace('{c}','C'))
+    w.cell(q,4,what); w.cell(q,5,how); x.number_format='0.00'; y.number_format='0.00'
     if what.split(' ')[0].isupper():
-        for j in range(1,5): w.cell(q,j).font=B
-w.column_dimensions['A'].width=6; w.column_dimensions['B'].width=10; w.column_dimensions['C'].width=60; w.column_dimensions['D'].width=90
+        for j in range(1,6): w.cell(q,j).font=B
+q=rr+len(rev)+1
+w.cell(q,1,'Why the two views give almost the same answer at $77: the product view adds the pre-war crack to BOTH today\'s and the pre-war cost, so it cancels out. The only thing left is the crack x the change in the rupee (93 vs ~90.8 pre-war), a few paise. The views split apart only if cracks stay away from pre-war levels.')
+w.merge_cells(start_row=q,start_column=1,end_row=q,end_column=5); w.cell(q,1).alignment=WRAP; w.row_dimensions[q].height=45
+w.column_dimensions['A'].width=6; w.column_dimensions['B'].width=12; w.column_dimensions['C'].width=12; w.column_dimensions['D'].width=55; w.column_dimensions['E'].width=85
 
 # ---------- Scenarios ----------
 s=wb.create_sheet('Scenarios')
-box(s,['WHAT THIS SHEET DOES: THE REVERSE TEST',
+box(s,['WHAT THIS SHEET DOES: THE REVERSE TEST, BOTH VIEWS',
  'Question: if crude falls in 2027, how much money is freed up, and is it enough to (1) put the Rs10 excise back and then (2) cut pump prices?',
- 'Assumptions: pump prices and excise stay where they are today (Dec 2026); INR = 93 (Constants); the gap between petrol/diesel and crude prices goes back to its pre-war size.',
- '"Freed up" = how much better off the oil company is per litre than before the war. It is (how much more it gets today than pre-war) minus (how much more the fuel costs at that crude price than pre-war).',
- 'See Worked_example (steps 6a-6f) for the $77 petrol case done by hand.'],8)
+ 'Assumptions: pump prices and excise stay where they are today (Dec 2026); INR = 93 (Constants). Product view: the gap between petrol/diesel and crude goes back to its pre-war size. Crude view: cost is crude only, so cracks do not enter.',
+ '"Freed up" = how much better off the oil company is per litre than before the war = (how much more it gets today than pre-war) - (how much more the fuel costs at that crude price than pre-war).',
+ 'Columns B-H = product view (as in v2). Columns I-O = crude view. Column P = difference. See Worked_example (6a-6f) for the $77 petrol case by hand.'],16)
 explain_row(s,HDR-1,['Crude price tested, $/bbl (blue: change it to test any price)',
- '= (oil co. gets today - got pre-war) - (petrol cost at this crude price - petrol cost pre-war). Petrol cost at this crude price = (crude + pre-war petrol crack) x INR 93 / 158.987.',
+ 'PRODUCT: = (oil co. gets today - got pre-war) - (petrol cost at this crude - petrol cost pre-war). Petrol cost at this crude = (crude + pre-war petrol crack) x INR 93 / 158.987.',
  '= same for diesel, using the pre-war diesel crack.',
  '= (petrol freed up x 61bn litres + diesel freed up x 117bn litres) / 1000. Rs trillion a year.',
- '= "Yes" if petrol freed up >= Rs10 (enough to restore the excise cut fully).',
+ '= "Yes" if petrol freed up >= Rs10.',
  '= same for diesel.',
- '= what is left after restoring the Rs10 excise, x (1 + VAT) to turn it into a pump price cut. Zero if nothing is left.',
- '= same for diesel.'])
-header(s,HDR,['Crude $/bbl','Petrol: freed up Rs/l','Diesel: freed up Rs/l','Rs tn a year (both fuels)','Enough to restore full Rs10 excise on petrol?','...on diesel?','Petrol pump cut possible after that, Rs/l','Diesel pump cut possible after that, Rs/l'])
+ '= (petrol freed up - 10) x (1 + VAT), zero if negative. Pump price cut possible after restoring excise.',
+ '= same for diesel.',
+ 'CRUDE: = (oil co. gets today - got pre-war) - (crude cost at this price - crude cost pre-war). Crude cost at this price = crude x INR 93 / 158.987.',
+ '= same for diesel (only the "gets" part differs from petrol).',
+ '= (I x 61 + J x 117) / 1000. Rs trillion a year.',
+ '= "Yes" if I >= Rs10.','= "Yes" if J >= Rs10.',
+ '= (I - 10) x (1 + VAT), zero if negative.','= (J - 10) x (1 + VAT), zero if negative.',
+ '= K - D. Crude view minus product view, Rs tn a year.'])
+header(s,HDR,['Crude $/bbl',
+ 'PRODUCT view: petrol freed up Rs/l','Diesel freed up Rs/l','Rs tn a year (both fuels)','Enough to restore full Rs10 excise on petrol?','...on diesel?','Petrol pump cut possible after that, Rs/l','Diesel pump cut possible after that, Rs/l',
+ 'CRUDE view: petrol freed up Rs/l','Diesel freed up Rs/l','Rs tn a year (both fuels)','Enough to restore Rs10 on petrol?','...on diesel?','Petrol pump cut possible, Rs/l','Diesel pump cut possible, Rs/l',
+ 'Difference, Rs tn a year (crude - product)'])
+for j in range(2,9): s.cell(HDR,j).fill=PV
+for j in range(9,16): s.cell(HDR,j).fill=CV
 pcr=f"({base('Monthly_inputs','C')}-{base('Monthly_inputs','B')})"
 dcr=f"({base('Monthly_inputs','D')}-{base('Monthly_inputs','B')})"
+gP=f"(Monthly_calc!E{DEC}-{base('Monthly_calc','E')})"; gD=f"(Monthly_calc!F{DEC}-{base('Monthly_calc','F')})"
+crb=base('Monthly_calc','B')
 r=HDR
 for crude in [60,65,70,77,86,95]:
     r+=1
-    fp=f"=(Monthly_calc!E{DEC}-{base('Monthly_calc','E')})-((A{r}+{pcr})*{K['FX']}/{K['LPB']}-{base('Monthly_calc','C')})"
-    fd=f"=(Monthly_calc!F{DEC}-{base('Monthly_calc','F')})-((A{r}+{dcr})*{K['FX']}/{K['LPB']}-{base('Monthly_calc','D')})"
+    fp=f"={gP}-((A{r}+{pcr})*{K['FX']}/{K['LPB']}-{base('Monthly_calc','C')})"
+    fd=f"={gD}-((A{r}+{dcr})*{K['FX']}/{K['LPB']}-{base('Monthly_calc','D')})"
+    cp_=f"={gP}-(A{r}*{K['FX']}/{K['LPB']}-{crb})"
+    cd_=f"={gD}-(A{r}*{K['FX']}/{K['LPB']}-{crb})"
     vals=[crude,fp,fd,f"=(B{r}*{K['VOLP']}+C{r}*{K['VOLD']})/1000",f'=IF(B{r}>={K["CUT"]},"Yes","No")',f'=IF(C{r}>={K["CUT"]},"Yes","No")',
-      f"=MAX(0,B{r}-{K['CUT']})*(1+{K['VATP']})",f"=MAX(0,C{r}-{K['CUT']})*(1+{K['VATD']})"]
+      f"=MAX(0,B{r}-{K['CUT']})*(1+{K['VATP']})",f"=MAX(0,C{r}-{K['CUT']})*(1+{K['VATD']})",
+      cp_,cd_,f"=(I{r}*{K['VOLP']}+J{r}*{K['VOLD']})/1000",f'=IF(I{r}>={K["CUT"]},"Yes","No")',f'=IF(J{r}>={K["CUT"]},"Yes","No")',
+      f"=MAX(0,I{r}-{K['CUT']})*(1+{K['VATP']})",f"=MAX(0,J{r}-{K['CUT']})*(1+{K['VATD']})",f"=K{r}-D{r}"]
     for j,v in enumerate(vals,1):
         x=s.cell(r,j,v)
-        if j in (2,3,4,7,8): x.number_format='0.0'
+        if j in (2,3,4,7,8,9,10,11,14,15): x.number_format='0.0'
+        if j==16: x.number_format='0.00'
     s.cell(r,1).font=IN
 SC_ROWS=(HDR+1,r)
 r+=2
-s.cell(r,1,'Break-even crude prices').font=Font(bold=True,size=11)
-s.cell(r,3,'What it means, and how it is calculated').font=B
+s.cell(r,1,'Break-even crude prices, $/bbl').font=Font(bold=True,size=11)
+s.cell(r,2,'PRODUCT view').font=B; s.cell(r,2).fill=PV
+s.cell(r,3,'CRUDE view').font=B; s.cell(r,3).fill=CV
+s.cell(r,4,'What it means, and how it is calculated').font=B
 be=[
- ('Petrol: full excise restoration, no pump change',f"=(((Monthly_calc!E{DEC}-{base('Monthly_calc','E')})-{K['CUT']}+{base('Monthly_calc','C')})*{K['LPB']}/{K['FX']})-{pcr}",
-  'The crude price at which "freed up" = exactly Rs10. Above it, the government cannot take back the whole excise cut without raising pump prices or leaving oil companies below pre-war margins. Solved from the formula in column B above.'),
- ('Diesel: same',f"=(((Monthly_calc!F{DEC}-{base('Monthly_calc','F')})-{K['CUT']}+{base('Monthly_calc','D')})*{K['LPB']}/{K['FX']})-{dcr}",'Same for diesel.'),
- ('Petrol: pump price back to pre-war (excise restored)',f"=({base('Monthly_calc','C')}*{K['LPB']}/{K['FX']})-{pcr}",
-  'The crude price at which petrol costs (in rupees, at INR 93) the same as before the war. Only below this can the pump price go all the way back to Rs94.77 with the excise restored. It is a bit below the pre-war crude price because the rupee is weaker now (93 vs ~91).'),
- ('Diesel: same',f"=({base('Monthly_calc','D')}*{K['LPB']}/{K['FX']})-{dcr}",'Same for diesel (back to Rs87.67).'),
+ ('Petrol: full excise restoration, no pump change',
+  f"=((({gP})-{K['CUT']}+{base('Monthly_calc','C')})*{K['LPB']}/{K['FX']})-{pcr}",
+  f"=(({gP})-{K['CUT']}+{crb})*{K['LPB']}/{K['FX']}",
+  'The crude price at which "freed up" = exactly Rs10. Above it, the full excise cannot come back without raising pump prices or leaving oil companies below pre-war margins. Solved from the freed-up formulas above.'),
+ ('Diesel: same',
+  f"=((({gD})-{K['CUT']}+{base('Monthly_calc','D')})*{K['LPB']}/{K['FX']})-{dcr}",
+  f"=(({gD})-{K['CUT']}+{crb})*{K['LPB']}/{K['FX']}",'Same for diesel.'),
+ ('Petrol: pump price back to pre-war (excise restored)',
+  f"=({base('Monthly_calc','C')}*{K['LPB']}/{K['FX']})-{pcr}",f"={crb}*{K['LPB']}/{K['FX']}",
+  'The crude price at which the cost (in rupees, at INR 93) is the same as before the war. Only below this can the pump price go all the way back with the excise restored. A bit below the pre-war crude price because the rupee is weaker (93 vs ~90.8). In the crude view it is the same for both fuels.'),
+ ('Diesel: same',f"=({base('Monthly_calc','D')}*{K['LPB']}/{K['FX']})-{dcr}",f"={crb}*{K['LPB']}/{K['FX']}",'Same for diesel.'),
 ]
-for i,(a,f,t) in enumerate(be):
+for i,(a,f1,f2,t) in enumerate(be):
     q=r+1+i
-    s.cell(q,1,a); x=s.cell(q,2,f); x.number_format='0.0'; s.cell(q,3,t).alignment=WRAP
-    s.merge_cells(start_row=q,start_column=3,end_row=q,end_column=8); s.row_dimensions[q].height=45
+    s.cell(q,1,a); s.cell(q,2,f1).number_format='0.0'; s.cell(q,3,f2).number_format='0.0'; s.cell(q,4,t).alignment=WRAP
+    s.merge_cells(start_row=q,start_column=4,end_row=q,end_column=12); s.row_dimensions[q].height=45
 BE_ROWS=(r+1,r+4)
 
 # ---------- Sources ----------
 so=wb.create_sheet('Sources')
-box(so,['WHERE EVERY NUMBER CAME FROM','All public and free. Checked on 9 Dec 2026.'],3)
+box(so,['WHERE EVERY NUMBER CAME FROM','All public and free. Checked on 9 Dec 2026. v3 (15 Dec) reuses the same inputs; no new data pulled.'],3)
 header(so,4,['Series','Source','Checked'])
 for i,x in enumerate([
  ['Indian crude basket, petrol (Singapore 92RON), diesel (Arab Gulf 10ppm gasoil), monthly $/bbl','PPAC, International Prices pages (ppac.gov.in/prices/international-prices-of-crude-oil, -petrol, -diesel), FY24-FY27 tables','9 Dec 2026 (PPAC updated 8 Dec)'],
@@ -294,7 +350,7 @@ for i,x in enumerate([
 so.column_dimensions['A'].width=50; so.column_dimensions['B'].width=110; so.column_dimensions['C'].width=25
 
 for sh in [mi,mc,d,s]:
-    for i in range(1,12): sh.column_dimensions[L(i)].width=17
+    for i in range(1,19): sh.column_dimensions[L(i)].width=15
     sh.freeze_panes=sh.cell(HDR+1,2)
 wb.save(OUT)
 print('ok',DEC_ROWS,SC_ROWS,BE_ROWS)

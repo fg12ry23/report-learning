@@ -33,11 +33,11 @@ fig.text(0.01,0.005,'Cost = international petrol/diesel price x INR. "Got" = Del
 fig.tight_layout(rect=(0,0.06,1,0.95)); fig.savefig(OUT+'chart1-cost-vs-realisation.png',dpi=200); plt.close(fig)
 
 # Chart 2: who paid, share of cost rise (product-cost view)
-d=[r for r in wb['Decomposition'].iter_rows(min_row=11,max_row=34,values_only=True) if r[0]]
+d=[r for r in wb['Decomposition'].iter_rows(min_row=11,max_row=22,values_only=True) if r[0]]
 pick=[(p,per) for p in ['Petrol','Diesel'] for per in ['Apr-Jun 26 (Q1)','Oct-26']]
 rows=[]
 for p,per in pick:
-    r=[z for z in d if z[0]==p and z[1]==per and z[10]=='Product cost'][0]
+    r=[z for z in d if z[0]==p and z[1]==per][0]
     rows.append((f"{p}, {per.replace(' 26 (Q1)',' 2026').replace('Oct-26','Oct 2026')}",r[2],r[3],r[4],r[5]))
 fig,ax=plt.subplots(figsize=(10,3.8))
 for i,(lab,tot,c,g,o) in enumerate(rows[::-1]):
@@ -75,4 +75,24 @@ ax.set_ylabel('Rs trillion a year'); style(ax); ax.set_ylim(-0.6,3.7)
 fig.suptitle('If crude falls, the gain is first used up by the budget and the oil companies',x=0.01,ha='left',fontsize=12.5,color=TXT,fontweight='bold')
 fig.text(0.01,0.01,'Money freed up per year vs the pre-war position, at today\'s pump prices and excise; INR 93/$, refining margins back to pre-war. Source: test-01-data.xlsx (Scenarios).',fontsize=7.5,color=TXT2)
 fig.tight_layout(rect=(0,0.04,1,0.93)); fig.savefig(OUT+'chart3-if-crude-falls.png',dpi=200); plt.close(fig)
+
+# Chart 4 (v3, 15 Dec): oil companies' loss per litre, product view vs crude view
+pers=['Apr-Jun 26 (Q1)','Jul-Sep 26 (Q2)','Oct-26','Nov-26','Dec-26 MTD']
+lab=['Apr-Jun','Jul-Sep','Oct','Nov','Dec MTD']
+fig,axs=plt.subplots(1,2,figsize=(11,4.4),sharey=True)
+import numpy as np
+for ax,p in zip(axs,['Petrol','Diesel']):
+    rows=[[z for z in d if z[0]==p and z[1]==per][0] for per in pers]
+    pv=[z[5] for z in rows]; cv=[z[13] for z in rows]; xs=np.arange(len(pers))
+    ax.bar(xs-0.2,pv,0.38,color=BLUE,label='Product view (vs Singapore petrol / Gulf diesel)')
+    ax.bar(xs+0.2,cv,0.38,color=ORANGE,label='Crude view (vs Indian crude basket)')
+    for x0,v in zip(xs-0.2,pv): ax.text(x0,v+(0.6 if v>=0 else -2.2),f"{v:.1f}",ha='center',fontsize=8.5,color=TXT)
+    for x0,v in zip(xs+0.2,cv): ax.text(x0,v+(0.6 if v>=0 else -2.2),f"{v:.1f}",ha='center',fontsize=8.5,color=TXT)
+    ax.axhline(0,color=TXT2,lw=0.8); ax.set_xticks(xs); ax.set_xticklabels(lab)
+    ax.set_title(p,loc='left',fontsize=11,color=TXT,fontweight='bold'); style(ax)
+axs[0].set_ylabel('Rs per litre absorbed by oil companies'); axs[0].set_ylim(-4,34)
+axs[0].legend(frameon=False,fontsize=8.5,loc='upper right')
+fig.suptitle('Counting the refining gain cuts the oil companies\' loss sharply, most of all on diesel',x=0.01,ha='left',fontsize=12.5,color=TXT,fontweight='bold')
+fig.text(0.01,0.01,'Oil companies\' share of the rise in cost vs Jan-Feb 2026, Rs/l. The gap between the bars = how much the crack (product minus crude) widened. Consumers\' and the centre\'s shares are the same in both views.\nSource: PPAC, FRED; test-01-data.xlsx (Decomposition, columns F and N).',fontsize=7.5,color=TXT2)
+fig.tight_layout(rect=(0,0.07,1,0.93)); fig.savefig(OUT+'chart4-oil-co-loss-two-views.png',dpi=200); plt.close(fig)
 print('done')
