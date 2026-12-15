@@ -45,7 +45,7 @@ The three options differ in how that backdrop plays out.
 | Metals | 3.5 | Under | −0.3 | 3.2 | A global steel glut and Chinese exports cap prices, with only safeguard duties in support. Profit is flat in FY28 [+3%] after a strong FY27. |
 | Digital | 2.7 | Under | −0.2 | 2.5 | Losses are turning into profits, but quick-commerce spending is still heavy and the price already assumes success [109x]. Kept small because the growth is real. |
 
-[Overs +3.3 (banks 2.0, telecom 0.8, staples 0.5). Unders −3.3. Eleven of seventeen at Equal or within ±0.3.]
+[Overs +3.3 (banks 2.0, telecom 0.8, staples 0.5). Unders −3.3 (industrials 1.0, utilities 0.8, energy ex-OMCs 0.5, health care 0.5, metals 0.3, digital 0.2). Eight of seventeen at Equal.]
 
 ---
 
