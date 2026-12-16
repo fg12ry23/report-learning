@@ -287,3 +287,8 @@ In five equal groups since 1999, median next-12m Nifty returns ran from −3% (d
 
 ## Robustness notes
 - Delhi prices are fine for the split between the centre and the oil companies, because excise is a flat ₹/litre and the base price is near-uniform. Only VAT varies by state, which affects the consumer's total and the states' windfall. A four-metro check is available if needed.
+
+## 17 Dec 2026: Nifty bear/base/bull from index-constituent data (sections/nifty-scenarios/)
+- Consensus FY27 Nifty PAT +21.4% leans on commodities (+7.7pp, vs 5.0/-0.3/2.4 in FY24-26). FY28 +12.5% needs a +74bps core margin rise; the best of the last three years was +71bps.
+- Today's list flatters NSE100 history by up to 2.8pp of PAT growth, and Nifty 50 by under 1pp.
+- First-cut Dec-27 Nifty: bear 24,700 / base 28,800 / bull 32,400. On consensus FY28 EPS the Nifty trades at 17.0x today, the 2016-19 average. Awaiting Sai's review.
