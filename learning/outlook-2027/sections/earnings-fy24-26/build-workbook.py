@@ -47,6 +47,7 @@ L=[('What drove NSE200 profit growth in FY24, FY25 and FY26?',1),('Built 16 Dec 
 ('Growth (FY t) = profit of FY t (end basis) / profit of FY t-1 (base basis) - 1. Bloomberg gives two bases: "base" = companies that also report the next year, "end" = companies that also report the previous year. Using end(t)/base(t-1) keeps the same companies in both years (same rule as Test 08).',0),
 ('Contribution (pp) = [end(t) - base(t-1)] for the sector / total base(t-1) for NSE200 x 100.',0),
 ('EBITDA margin = EBITDA / sales. Margin change (pp) = margin(t) - margin(t-1).',0),
+('Core ex-turnarounds: Core less the sub-sectors flagged Y in Slices column C (default autos, transport, communication, digital). These swing on one-offs below EBITDA: loss-making companies turning profitable, deferred tax and interest changes (e.g. Tata Motors/JLR, IndiGo, telecom, digital). Removing them shows the underlying core.',0),
 ('Bridge: (1 + PAT growth) = (1 + sales growth) x (1 + margin effect) x (1 + below-EBITDA effect). Margin effect = (1 + EBITDA growth)/(1 + sales growth) - 1. Below-EBITDA effect = (1 + PAT growth)/(1 + EBITDA growth) - 1 (depreciation, interest, other income, tax, minorities).',0),
 ('Single-stock test (Step 5): a sector change is "one-stock driven" if its largest single contributor accounts for more than the threshold (Summary!B4, default 50%) of the sector\'s net change.',0),('',0),
 ('DATA',1),
@@ -60,17 +61,19 @@ for i,(t,b) in enumerate(L,1):
 ws.column_dimensions['A'].width=150
 # ---------------- Slices
 ws=wb.create_sheet('Slices'); box(ws,['Slices: which group each sub-sector belongs to','Blue = editable. Change a slice name here and Steps 3-4 and the Summary update.'],4)
-hdr(ws,4,['Sub-sector','Slice'])
+hdr(ws,4,['Sub-sector','Slice','Exclude from "Core ex-turnarounds"? (Y)'])
+EXC={'Automobiles','Transport & Logistics','Communication','Digital'}
 for i,s in enumerate(SUBS):
     ws.cell(5+i,1,s); c=ws.cell(5+i,2,SLICE.get(s,'Core')); c.font=BLUE
-SL_RANGE=f"Slices!$A$5:$A${4+len(SUBS)}"; SL_VAL=f"Slices!$B$5:$B${4+len(SUBS)}"
+    c=ws.cell(5+i,3,'Y' if s in EXC else ''); c.font=BLUE
+SL_RANGE=f"Slices!$A$5:$A${4+len(SUBS)}"; SL_VAL=f"Slices!$B$5:$B${4+len(SUBS)}"; SL_EXC=f"Slices!$C$5:$C${4+len(SUBS)}"
 ws.column_dimensions['A'].width=24; ws.column_dimensions['B'].width=14
 # ---------------- Data sheets
 D0=6  # first data row
 for ser,name in (('PAT','Data_PAT'),('Revenue','Data_Sales'),('EBITDA','Data_EBITDA')):
     ws=wb.create_sheet(name)
     box(ws,[f'{name}: NSE200 {ser} by sub-sector, INR mn (Bloomberg, Sai\'s file)','Blue = typed from Sai\'s photos. Columns B-E = base basis (companies that also report next year); F-I = end basis (also report previous year). Same row order on all three Data sheets.'],10)
-    hdr(ws,4,['Sub-sector']+[f'Base FY{y}' for y in YRS]+[f'End FY{y}' for y in YRS]+['Slice'])
+    hdr(ws,4,['Sub-sector']+[f'Base FY{y}' for y in YRS]+[f'End FY{y}' for y in YRS]+['Slice','Excluded from Core ex-turnarounds'])
     for i,s in enumerate(SUBS):
         r=D0+i; ws.cell(r,1,s)
         for j,y in enumerate(YRS):
@@ -78,6 +81,7 @@ for ser,name in (('PAT','Data_PAT'),('Revenue','Data_Sales'),('EBITDA','Data_EBI
                 x=val(ser,b,s,y)
                 if x is not None: c=ws.cell(r,2+j+4*k,x); c.font=BLUE; c.number_format='#,##0'
         ws.cell(r,10,f'=INDEX({SL_VAL},MATCH(A{r},{SL_RANGE},0))')
+        ws.cell(r,11,f'=IF(INDEX({SL_EXC},MATCH(A{r},{SL_RANGE},0))="Y","Y","N")')
     tr=D0+len(SUBS); ws.cell(tr,1,'NSE200 total').font=B
     for j in range(2,10): ws.cell(tr,j,f'=SUM({CL(j)}{D0}:{CL(j)}{tr-1})').number_format='#,##0'
     ws.column_dimensions['A'].width=24
@@ -148,6 +152,8 @@ def bridge(r,num):  # num(ser,col) -> expression for sum
 r=6
 for s in ['Core','Commodities']:
     ws.cell(r,1,s+' (slice)').font=B; ws.cell(r,2,s); bridge(r,lambda sh,col,s=s: sumif(sh,col,f'"{s}"')); r+=1
+ws.cell(r,1,'Core ex-turnarounds').font=B; ws.cell(r,2,'Core, less Slices col C = Y')
+bridge(r,lambda sh,col: f'SUMIFS({sh}!{col}${D0}:{col}${TR-1},{sh}!$J${D0}:$J${TR-1},"Core",{sh}!$K${D0}:$K${TR-1},"N")'); r+=1
 r+=1; ws.cell(r,1,'By sub-sector (non-financials)').font=B; r+=1
 for i,sub in enumerate(SUBS):
     if SLICE.get(sub)=='Financials': continue
@@ -196,6 +202,10 @@ S=[('1. HOW MUCH DID PROFIT GROW?',None,None),
 ('Core EBITDA margin change, pp',lambda j,y:f'=Step4_Bridge!{CL(4+5*j)}6','Step4'),
 ('Core margin effect %',lambda j,y:f'=Step4_Bridge!{CL(5+5*j)}6','Step4'),
 ('Core below-EBITDA effect %',lambda j,y:f'=Step4_Bridge!{CL(6+5*j)}6','Step4'),
+('Core ex-turnarounds (autos, airline/ports, telecom, digital): PAT growth %',lambda j,y:f'=Step4_Bridge!{CL(7+5*j)}8','Step4'),
+('   of which sales growth %',lambda j,y:f'=Step4_Bridge!{CL(3+5*j)}8','Step4'),
+('   of which margin effect %',lambda j,y:f'=Step4_Bridge!{CL(5+5*j)}8','Step4'),
+('   of which below-EBITDA effect %',lambda j,y:f'=Step4_Bridge!{CL(6+5*j)}8','Step4'),
 ('4. WHICH SECTOR? (biggest drag and biggest lift, pp)',None,None),
 ('Biggest drag: sub-sector',lambda j,y:f'=INDEX(Step2_Sector!$A$6:$A${5+N},MATCH(MIN(Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N}),Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N},0))','Step2'),
 ('Biggest drag: pp',lambda j,y:f'=MIN(Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N})','Step2'),
