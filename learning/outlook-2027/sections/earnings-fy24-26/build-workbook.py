@@ -53,7 +53,7 @@ L=[('What drove NSE200 profit growth in FY24, FY25 and FY26?',1),('Built 16 Dec 
 ('NSE200 sub-sector sales, EBITDA, PAT (INR mn), Bloomberg, Sai\'s file, transcribed in tests/test-08-consensus-profit-pool/raw (v2, 14 Dec 2026). Actuals for FY23-26.',0),
 ('NSE100 company net income FY24-26 (INR mn), Sai\'s Earnings Driver_2027 Sheet5, raw/nse100_companies_14dec.csv. Tata Motors PV (Incld = 0) excluded.',0),('',0),
 ('LIMITS',1),
-('1. NSE200 = today\'s members applied backwards. 2. Banks, NBFCs and insurers report no EBITDA, so Step 4 covers non-financials only. 3. Company data starts in FY24, so Step 5 covers FY25 and FY26 only. 4. Sector (NSE200) and stock (NSE100) universes differ slightly.',0)]
+('1. NSE200 = today\'s members applied backwards. 2. Banks, NBFCs and insurers report no EBITDA, so Step 4 covers non-financials only. 3. Company data starts in FY24, so Step 5 FY24 needs NI FY23 pasted into Data_Companies column D. 4. Sector (NSE200) and stock (NSE100) universes differ slightly.',0)]
 for i,(t,b) in enumerate(L,1):
     c=ws.cell(i,1,t); c.alignment=W
     if b: c.font=Font(bold=True,size=12 if i==1 else 11)
@@ -156,28 +156,28 @@ for i,sub in enumerate(SUBS):
 ws.column_dimensions['A'].width=24; ws.freeze_panes='C6'
 # ---------------- Step 5: stocks
 ws=wb.create_sheet('Data_Companies')
-box(ws,['Data_Companies: NSE100 net income by company, INR mn','Blue = Sai\'s Earnings Driver_2027 Sheet5. Sector = Sai\'s sub-sector.'],8)
-hdr(ws,4,['Ticker','Name','Sub-sector','NI FY24','NI FY25','NI FY26'])
+box(ws,['Data_Companies: NSE100 net income by company, INR mn','Blue = Sai\'s Earnings Driver_2027 Sheet5. Column D (NI FY23, yellow) is empty: our file has no FY23. Paste FY23 net income from the same Bloomberg sheet and the FY24 columns in Step 5 and the Summary fill in.'],8)
+hdr(ws,4,['Ticker','Name','Sub-sector','NI FY23 (paste)','NI FY24','NI FY25','NI FY26'])
 cs=[r for r in csv.DictReader(open(C)) if r['incl']!='0']
 for i,c in enumerate(cs):
-    r=6+i; ws.cell(r,1,c['ticker']); ws.cell(r,2,c['name']); ws.cell(r,3,c['sector'])
+    r=6+i; ws.cell(r,1,c['ticker']); ws.cell(r,2,c['name']); ws.cell(r,3,c['sector']); ws.cell(r,4).fill=KEY
     for j,k in enumerate(['ni24','ni25','ni26']):
-        if c[k]: x=ws.cell(r,4+j,float(c[k])); x.font=BLUE; x.number_format='#,##0'
-CE=5+len(cs)
+        if c[k]: x=ws.cell(r,5+j,float(c[k])); x.font=BLUE; x.number_format='#,##0'
+CE=5+len(cs); ws.column_dimensions['B'].width=26
 ws=wb.create_sheet('Step5_Stocks')
-box(ws,['Step 5. Which stocks drove the change? (NSE100, FY25 and FY26)','Contribution = company change in net income / NSE100 total net income the year before x 100 (companies with both years). Share of sector change = company change / its sub-sector\'s change. Sorted rank 1 = biggest drag.'],14)
-lab=['Ticker','Sub-sector','Contrib FY25 pp','Contrib FY26 pp','Rank FY25 (1 = biggest drag)','Rank FY26 (1 = biggest drag)','Share of own sector change FY25 %','Share of own sector change FY26 %']
-hdr(ws,4,lab,['','','(NI25-NI24)/sum NI24','(NI26-NI25)/sum NI25','RANK ascending','','company change / sector change','(read only where sector change is large)'])
+box(ws,['Step 5. Which stocks drove the change? (NSE100, FY24-FY26)','Contribution = company change in net income / NSE100 total net income the year before x 100 (companies with both years). FY24 needs NI FY23 pasted into Data_Companies column D; until then it shows 0. Share of sector change = company change / its sub-sector\'s change. Rank 1 = biggest drag.'],14)
+lab=['Ticker','Sub-sector']+[f'Contrib FY{y} pp' for y in GY]+[f'Rank FY{y} (1 = biggest drag)' for y in GY]+[f'Share of own sector change FY{y} %' for y in GY]
+hdr(ws,4,lab,['','','(NI t - NI t-1) / sum NI t-1','','','RANK ascending','','','company change / sector change','',''])
 for i in range(len(cs)):
     r=6+i; d=6+i
     ws.cell(r,1,f'=Data_Companies!A{d}'); ws.cell(r,2,f'=Data_Companies!C{d}')
-    for j,(a,b) in enumerate((('D','E'),('E','F'))):
+    for j,(a,b) in enumerate((('D','E'),('E','F'),('F','G'))):
         ws.cell(r,3+j,f'=IF(AND(ISNUMBER(Data_Companies!{a}{d}),ISNUMBER(Data_Companies!{b}{d})),(Data_Companies!{b}{d}-Data_Companies!{a}{d})/SUMPRODUCT(ISNUMBER(Data_Companies!${a}$6:${a}${CE})*ISNUMBER(Data_Companies!${b}$6:${b}${CE}),Data_Companies!${a}$6:${a}${CE})*100,0)').number_format='+0.00;-0.00'
-        ws.cell(r,7+j,f'=IFERROR(({CL(3+j)}{r})/SUMIF($B$6:$B${5+len(cs)},B{r},${CL(3+j)}$6:${CL(3+j)}${5+len(cs)})*100,"")').number_format='0'
-    ws.cell(r,5,f'=RANK(C{r},$C$6:$C${5+len(cs)},1)'); ws.cell(r,6,f'=RANK(D{r},$D$6:$D${5+len(cs)},1)')
+        ws.cell(r,6+j,f'=RANK({CL(3+j)}{r},${CL(3+j)}$6:${CL(3+j)}${5+len(cs)},1)')
+        ws.cell(r,9+j,f'=IFERROR(({CL(3+j)}{r})/SUMIF($B$6:$B${5+len(cs)},B{r},${CL(3+j)}$6:${CL(3+j)}${5+len(cs)})*100,"")').number_format='0'
 SE=5+len(cs)
 ws.cell(SE+1,1,'NSE100 total growth').font=B
-for j in (3,4): ws.cell(SE+1,j,f'=SUM({CL(j)}6:{CL(j)}{SE})').number_format='+0.0;-0.0'
+for j in (3,4,5): ws.cell(SE+1,j,f'=SUM({CL(j)}6:{CL(j)}{SE})').number_format='+0.0;-0.0'
 ws.freeze_panes='C6'
 # ---------------- Summary
 ws=wb.create_sheet('Summary',0)
@@ -201,20 +201,22 @@ S=[('1. HOW MUCH DID PROFIT GROW?',None,None),
 ('Biggest drag: pp',lambda j,y:f'=MIN(Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N})','Step2'),
 ('Biggest lift: sub-sector',lambda j,y:f'=INDEX(Step2_Sector!$A$6:$A${5+N},MATCH(MAX(Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N}),Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N},0))','Step2'),
 ('Biggest lift: pp',lambda j,y:f'=MAX(Step2_Sector!{CL(3+j)}$6:{CL(3+j)}${5+N})','Step2'),
-('5. WHICH STOCK? (NSE100; FY25-26 only)',None,None),
-('NSE100 net income growth %',lambda j,y:'n/a' if y==24 else f'=Step5_Stocks!{CL(3+j-1)}{SE+1}','Step5'),
-('Biggest drag: stock',lambda j,y:'n/a' if y==24 else f'=INDEX(Step5_Stocks!$A$6:$A${SE},MATCH(MIN(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE}),Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE},0))','Step5'),
-('Biggest drag: pp',lambda j,y:'n/a' if y==24 else f'=MIN(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE})','Step5'),
-('Biggest lift: stock',lambda j,y:'n/a' if y==24 else f'=INDEX(Step5_Stocks!$A$6:$A${SE},MATCH(MAX(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE}),Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE},0))','Step5'),
-('Biggest lift: pp',lambda j,y:'n/a' if y==24 else f'=MAX(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE})','Step5'),
-('Top 3 drags combined, pp',lambda j,y:'n/a' if y==24 else f'=SMALL(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE},1)+SMALL(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE},2)+SMALL(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE},3)','Step5'),
-('Reliance contribution, pp',lambda j,y:'n/a' if y==24 else f'=INDEX(Step5_Stocks!{CL(3+j-1)}$6:{CL(3+j-1)}${SE},MATCH("RELIANCE",Step5_Stocks!$A$6:$A${SE},0))','Step5')]
+('5. WHICH STOCK? (NSE100; FY24 fills in once NI FY23 is pasted into Data_Companies)',None,None),
+('NSE100 net income growth %',lambda j,y:f'=Step5_Stocks!{CL(3+j)}{SE+1}','Step5'),
+('Biggest drag: stock',lambda j,y:f'=INDEX(Step5_Stocks!$A$6:$A${SE},MATCH(MIN(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE}),Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE},0))','Step5'),
+('Biggest drag: pp',lambda j,y:f'=MIN(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE})','Step5'),
+('Biggest lift: stock',lambda j,y:f'=INDEX(Step5_Stocks!$A$6:$A${SE},MATCH(MAX(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE}),Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE},0))','Step5'),
+('Biggest lift: pp',lambda j,y:f'=MAX(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE})','Step5'),
+('Top 3 drags combined, pp',lambda j,y:f'=SMALL(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE},1)+SMALL(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE},2)+SMALL(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE},3)','Step5'),
+('Reliance contribution, pp',lambda j,y:f'=INDEX(Step5_Stocks!{CL(3+j)}$6:{CL(3+j)}${SE},MATCH("RELIANCE",Step5_Stocks!$A$6:$A${SE},0))','Step5')]
 r=7
 for lab,fn,src in S:
     c=ws.cell(r,1,lab)
     if fn is None: c.font=B; r+=1; continue
     for j,y in enumerate(GY):
-        x=ws.cell(r,2+j,fn(j,y)); x.number_format='0.0'
+        f=fn(j,y)
+        if src=='Step5' and y==24: f=f'=IF(COUNT(Data_Companies!$D$6:$D${CE})=0,"paste NI FY23",{f[1:]})'
+        x=ws.cell(r,2+j,f); x.number_format='0.0'
     ws.cell(r,5,src)
     if lab in ('NSE200 PAT growth %','Core PAT growth %','Core EBITDA margin change, pp','Biggest drag: sub-sector','Biggest drag: stock'):
         for j in range(1,5): ws.cell(r,j).fill=KEY
