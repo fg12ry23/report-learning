@@ -1,0 +1,1135 @@
+index,constituents_as_of,sector,group,sub_sector,metric,pair,fiscal_year,inr_bn
+NSE200,Mar-2024,Autos,Core,Auto Comps,Revenue,FY23-24,FY23,1720
+NSE200,Mar-2024,Autos,Core,Auto Comps,Revenue,FY23-24,FY24,2002
+NSE200,Mar-2025,Autos,Core,Auto Comps,Revenue,FY24-25,FY24,2070
+NSE200,Mar-2025,Autos,Core,Auto Comps,Revenue,FY24-25,FY25,2271
+NSE200,Mar-2026,Autos,Core,Auto Comps,Revenue,FY25-26,FY25,1979
+NSE200,Mar-2026,Autos,Core,Auto Comps,Revenue,FY25-26,FY26,2183
+NSE200,Mar-2024,Autos,Core,Auto Comps,EBITDA,FY23-24,FY23,187
+NSE200,Mar-2024,Autos,Core,Auto Comps,EBITDA,FY23-24,FY24,268
+NSE200,Mar-2025,Autos,Core,Auto Comps,EBITDA,FY24-25,FY24,265
+NSE200,Mar-2025,Autos,Core,Auto Comps,EBITDA,FY24-25,FY25,267
+NSE200,Mar-2026,Autos,Core,Auto Comps,EBITDA,FY25-26,FY25,222
+NSE200,Mar-2026,Autos,Core,Auto Comps,EBITDA,FY25-26,FY26,252
+NSE200,Mar-2024,Autos,Core,Auto Comps,PAT,FY23-24,FY23,72
+NSE200,Mar-2024,Autos,Core,Auto Comps,PAT,FY23-24,FY24,113
+NSE200,Mar-2025,Autos,Core,Auto Comps,PAT,FY24-25,FY24,111
+NSE200,Mar-2025,Autos,Core,Auto Comps,PAT,FY24-25,FY25,108
+NSE200,Mar-2026,Autos,Core,Auto Comps,PAT,FY25-26,FY25,92
+NSE200,Mar-2026,Autos,Core,Auto Comps,PAT,FY25-26,FY26,115
+NSE200,Mar-2024,Autos,Core,Automobiles,Revenue,FY23-24,FY23,6545
+NSE200,Mar-2024,Autos,Core,Automobiles,Revenue,FY23-24,FY24,8024
+NSE200,Mar-2025,Autos,Core,Automobiles,Revenue,FY24-25,FY24,8760
+NSE200,Mar-2025,Autos,Core,Automobiles,Revenue,FY24-25,FY25,8527
+NSE200,Mar-2026,Autos,Core,Automobiles,Revenue,FY25-26,FY25,8482
+NSE200,Mar-2026,Autos,Core,Automobiles,Revenue,FY25-26,FY26,9085
+NSE200,Mar-2024,Autos,Core,Automobiles,EBITDA,FY23-24,FY23,699
+NSE200,Mar-2024,Autos,Core,Automobiles,EBITDA,FY23-24,FY24,1108
+NSE200,Mar-2025,Autos,Core,Automobiles,EBITDA,FY24-25,FY24,1186
+NSE200,Mar-2025,Autos,Core,Automobiles,EBITDA,FY24-25,FY25,1180
+NSE200,Mar-2026,Autos,Core,Automobiles,EBITDA,FY25-26,FY25,1197
+NSE200,Mar-2026,Autos,Core,Automobiles,EBITDA,FY25-26,FY26,1018
+NSE200,Mar-2024,Autos,Core,Automobiles,PAT,FY23-24,FY23,275
+NSE200,Mar-2024,Autos,Core,Automobiles,PAT,FY23-24,FY24,681
+NSE200,Mar-2025,Autos,Core,Automobiles,PAT,FY24-25,FY24,726
+NSE200,Mar-2025,Autos,Core,Automobiles,PAT,FY24-25,FY25,636
+NSE200,Mar-2026,Autos,Core,Automobiles,PAT,FY25-26,FY25,659
+NSE200,Mar-2026,Autos,Core,Automobiles,PAT,FY25-26,FY26,555
+NSE200,Mar-2024,Financials,Financials,Banks,Revenue,FY23-24,FY23,8251
+NSE200,Mar-2024,Financials,Financials,Banks,Revenue,FY23-24,FY24,9824
+NSE200,Mar-2025,Financials,Financials,Banks,Revenue,FY24-25,FY24,9643
+NSE200,Mar-2025,Financials,Financials,Banks,Revenue,FY24-25,FY25,10547
+NSE200,Mar-2026,Financials,Financials,Banks,Revenue,FY25-26,FY25,10251
+NSE200,Mar-2026,Financials,Financials,Banks,Revenue,FY25-26,FY26,10958
+NSE200,Mar-2024,Financials,Financials,Banks,EBITDA,FY23-24,FY23,
+NSE200,Mar-2024,Financials,Financials,Banks,EBITDA,FY23-24,FY24,
+NSE200,Mar-2025,Financials,Financials,Banks,EBITDA,FY24-25,FY24,
+NSE200,Mar-2025,Financials,Financials,Banks,EBITDA,FY24-25,FY25,
+NSE200,Mar-2026,Financials,Financials,Banks,EBITDA,FY25-26,FY25,
+NSE200,Mar-2026,Financials,Financials,Banks,EBITDA,FY25-26,FY26,
+NSE200,Mar-2024,Financials,Financials,Banks,PAT,FY23-24,FY23,2328
+NSE200,Mar-2024,Financials,Financials,Banks,PAT,FY23-24,FY24,3108
+NSE200,Mar-2025,Financials,Financials,Banks,PAT,FY24-25,FY24,3050
+NSE200,Mar-2025,Financials,Financials,Banks,PAT,FY24-25,FY25,3493
+NSE200,Mar-2026,Financials,Financials,Banks,PAT,FY25-26,FY25,3410
+NSE200,Mar-2026,Financials,Financials,Banks,PAT,FY25-26,FY26,3560
+NSE200,Mar-2024,Cement,Core,Cement,Revenue,FY23-24,FY23,1681
+NSE200,Mar-2024,Cement,Core,Cement,Revenue,FY23-24,FY24,1818
+NSE200,Mar-2025,Cement,Core,Cement,Revenue,FY24-25,FY24,1671
+NSE200,Mar-2025,Cement,Core,Cement,Revenue,FY24-25,FY25,1788
+NSE200,Mar-2026,Cement,Core,Cement,Revenue,FY25-26,FY25,1579
+NSE200,Mar-2026,Cement,Core,Cement,Revenue,FY25-26,FY26,1873
+NSE200,Mar-2024,Cement,Core,Cement,EBITDA,FY23-24,FY23,240
+NSE200,Mar-2024,Cement,Core,Cement,EBITDA,FY23-24,FY24,318
+NSE200,Mar-2025,Cement,Core,Cement,EBITDA,FY24-25,FY24,291
+NSE200,Mar-2025,Cement,Core,Cement,EBITDA,FY24-25,FY25,265
+NSE200,Mar-2026,Cement,Core,Cement,EBITDA,FY25-26,FY25,235
+NSE200,Mar-2026,Cement,Core,Cement,EBITDA,FY25-26,FY26,296
+NSE200,Mar-2024,Cement,Core,Cement,PAT,FY23-24,FY23,116
+NSE200,Mar-2024,Cement,Core,Cement,PAT,FY23-24,FY24,159
+NSE200,Mar-2025,Cement,Core,Cement,PAT,FY24-25,FY24,152
+NSE200,Mar-2025,Cement,Core,Cement,PAT,FY24-25,FY25,135
+NSE200,Mar-2026,Cement,Core,Cement,PAT,FY25-26,FY25,112
+NSE200,Mar-2026,Cement,Core,Cement,PAT,FY25-26,FY26,145
+NSE200,Mar-2024,Materials,Core,Chemicals,Revenue,FY23-24,FY23,1701
+NSE200,Mar-2024,Materials,Core,Chemicals,Revenue,FY23-24,FY24,1592
+NSE200,Mar-2025,Materials,Core,Chemicals,Revenue,FY24-25,FY24,1273
+NSE200,Mar-2025,Materials,Core,Chemicals,Revenue,FY24-25,FY25,1338
+NSE200,Mar-2026,Materials,Core,Chemicals,Revenue,FY25-26,FY25,1579
+NSE200,Mar-2026,Materials,Core,Chemicals,Revenue,FY25-26,FY26,1764
+NSE200,Mar-2024,Materials,Core,Chemicals,EBITDA,FY23-24,FY23,329
+NSE200,Mar-2024,Materials,Core,Chemicals,EBITDA,FY23-24,FY24,280
+NSE200,Mar-2025,Materials,Core,Chemicals,EBITDA,FY24-25,FY24,235
+NSE200,Mar-2025,Materials,Core,Chemicals,EBITDA,FY24-25,FY25,256
+NSE200,Mar-2026,Materials,Core,Chemicals,EBITDA,FY25-26,FY25,283
+NSE200,Mar-2026,Materials,Core,Chemicals,EBITDA,FY25-26,FY26,327
+NSE200,Mar-2024,Materials,Core,Chemicals,PAT,FY23-24,FY23,176
+NSE200,Mar-2024,Materials,Core,Chemicals,PAT,FY23-24,FY24,119
+NSE200,Mar-2025,Materials,Core,Chemicals,PAT,FY24-25,FY24,106
+NSE200,Mar-2025,Materials,Core,Chemicals,PAT,FY24-25,FY25,117
+NSE200,Mar-2026,Materials,Core,Chemicals,PAT,FY25-26,FY25,134
+NSE200,Mar-2026,Materials,Core,Chemicals,PAT,FY25-26,FY26,164
+NSE200,Mar-2024,Communication,Core,Communication,Revenue,FY23-24,FY23,2392
+NSE200,Mar-2024,Communication,Core,Communication,Revenue,FY23-24,FY24,2547
+NSE200,Mar-2025,Communication,Core,Communication,Revenue,FY24-25,FY24,2490
+NSE200,Mar-2025,Communication,Core,Communication,Revenue,FY24-25,FY25,2782
+NSE200,Mar-2026,Communication,Core,Communication,Revenue,FY25-26,FY25,2697
+NSE200,Mar-2026,Communication,Core,Communication,Revenue,FY25-26,FY26,3131
+NSE200,Mar-2024,Communication,Core,Communication,EBITDA,FY23-24,FY23,1057
+NSE200,Mar-2024,Communication,Core,Communication,EBITDA,FY23-24,FY24,1180
+NSE200,Mar-2025,Communication,Core,Communication,EBITDA,FY24-25,FY24,1179
+NSE200,Mar-2025,Communication,Core,Communication,EBITDA,FY24-25,FY25,1409
+NSE200,Mar-2026,Communication,Core,Communication,EBITDA,FY25-26,FY25,1367
+NSE200,Mar-2026,Communication,Core,Communication,EBITDA,FY25-26,FY26,1615
+NSE200,Mar-2024,Communication,Core,Communication,PAT,FY23-24,FY23,-153
+NSE200,Mar-2024,Communication,Core,Communication,PAT,FY23-24,FY24,-99
+NSE200,Mar-2025,Communication,Core,Communication,PAT,FY24-25,FY24,-114
+NSE200,Mar-2025,Communication,Core,Communication,PAT,FY24-25,FY25,18
+NSE200,Mar-2026,Communication,Core,Communication,PAT,FY25-26,FY25,5
+NSE200,Mar-2026,Communication,Core,Communication,PAT,FY25-26,FY26,277
+NSE200,Mar-2024,Digital,Core,Digital,Revenue,FY23-24,FY23,322
+NSE200,Mar-2024,Digital,Core,Digital,Revenue,FY23-24,FY24,424
+NSE200,Mar-2025,Digital,Core,Digital,Revenue,FY24-25,FY24,455
+NSE200,Mar-2025,Digital,Core,Digital,Revenue,FY24-25,FY25,580
+NSE200,Mar-2026,Digital,Core,Digital,Revenue,FY25-26,FY25,580
+NSE200,Mar-2026,Digital,Core,Digital,Revenue,FY25-26,FY26,1057
+NSE200,Mar-2024,Digital,Core,Digital,EBITDA,FY23-24,FY23,-29
+NSE200,Mar-2024,Digital,Core,Digital,EBITDA,FY23-24,FY24,4
+NSE200,Mar-2025,Digital,Core,Digital,EBITDA,FY24-25,FY24,-20
+NSE200,Mar-2025,Digital,Core,Digital,EBITDA,FY24-25,FY25,-20
+NSE200,Mar-2026,Digital,Core,Digital,EBITDA,FY25-26,FY25,-20
+NSE200,Mar-2026,Digital,Core,Digital,EBITDA,FY25-26,FY26,10
+NSE200,Mar-2024,Digital,Core,Digital,PAT,FY23-24,FY23,-38
+NSE200,Mar-2024,Digital,Core,Digital,PAT,FY23-24,FY24,-4
+NSE200,Mar-2025,Digital,Core,Digital,PAT,FY24-25,FY24,-25
+NSE200,Mar-2025,Digital,Core,Digital,PAT,FY24-25,FY25,-23
+NSE200,Mar-2026,Digital,Core,Digital,PAT,FY25-26,FY25,-23
+NSE200,Mar-2026,Digital,Core,Digital,PAT,FY25-26,FY26,-4
+NSE200,Mar-2024,Discretionary,Core,Discretionary,Revenue,FY23-24,FY23,944
+NSE200,Mar-2024,Discretionary,Core,Discretionary,Revenue,FY23-24,FY24,1102
+NSE200,Mar-2025,Discretionary,Core,Discretionary,Revenue,FY24-25,FY24,1191
+NSE200,Mar-2025,Discretionary,Core,Discretionary,Revenue,FY24-25,FY25,1647
+NSE200,Mar-2026,Discretionary,Core,Discretionary,Revenue,FY25-26,FY25,1899
+NSE200,Mar-2026,Discretionary,Core,Discretionary,Revenue,FY25-26,FY26,2348
+NSE200,Mar-2024,Discretionary,Core,Discretionary,EBITDA,FY23-24,FY23,128
+NSE200,Mar-2024,Discretionary,Core,Discretionary,EBITDA,FY23-24,FY24,140
+NSE200,Mar-2025,Discretionary,Core,Discretionary,EBITDA,FY24-25,FY24,153
+NSE200,Mar-2025,Discretionary,Core,Discretionary,EBITDA,FY24-25,FY25,188
+NSE200,Mar-2026,Discretionary,Core,Discretionary,EBITDA,FY25-26,FY25,215
+NSE200,Mar-2026,Discretionary,Core,Discretionary,EBITDA,FY25-26,FY26,269
+NSE200,Mar-2024,Discretionary,Core,Discretionary,PAT,FY23-24,FY23,63
+NSE200,Mar-2024,Discretionary,Core,Discretionary,PAT,FY23-24,FY24,67
+NSE200,Mar-2025,Discretionary,Core,Discretionary,PAT,FY24-25,FY24,72
+NSE200,Mar-2025,Discretionary,Core,Discretionary,PAT,FY24-25,FY25,95
+NSE200,Mar-2026,Discretionary,Core,Discretionary,PAT,FY25-26,FY25,124
+NSE200,Mar-2026,Discretionary,Core,Discretionary,PAT,FY25-26,FY26,143
+NSE200,Mar-2024,Energy,Commodities,Energy,Revenue,FY23-24,FY23,12423
+NSE200,Mar-2024,Energy,Commodities,Energy,Revenue,FY23-24,FY24,12438
+NSE200,Mar-2025,Energy,Commodities,Energy,Revenue,FY24-25,FY24,12438
+NSE200,Mar-2025,Energy,Commodities,Energy,Revenue,FY24-25,FY25,13445
+NSE200,Mar-2026,Energy,Commodities,Energy,Revenue,FY25-26,FY25,12938
+NSE200,Mar-2026,Energy,Commodities,Energy,Revenue,FY25-26,FY26,13795
+NSE200,Mar-2024,Energy,Commodities,Energy,EBITDA,FY23-24,FY23,2736
+NSE200,Mar-2024,Energy,Commodities,Energy,EBITDA,FY23-24,FY24,2936
+NSE200,Mar-2025,Energy,Commodities,Energy,EBITDA,FY24-25,FY24,2936
+NSE200,Mar-2025,Energy,Commodities,Energy,EBITDA,FY24-25,FY25,2936
+NSE200,Mar-2026,Energy,Commodities,Energy,EBITDA,FY25-26,FY25,2880
+NSE200,Mar-2026,Energy,Commodities,Energy,EBITDA,FY25-26,FY26,2909
+NSE200,Mar-2024,Energy,Commodities,Energy,PAT,FY23-24,FY23,1516
+NSE200,Mar-2024,Energy,Commodities,Energy,PAT,FY23-24,FY24,1606
+NSE200,Mar-2025,Energy,Commodities,Energy,PAT,FY24-25,FY24,1606
+NSE200,Mar-2025,Energy,Commodities,Energy,PAT,FY24-25,FY25,1540
+NSE200,Mar-2026,Energy,Commodities,Energy,PAT,FY25-26,FY25,1501
+NSE200,Mar-2026,Energy,Commodities,Energy,PAT,FY25-26,FY26,1541
+NSE200,Mar-2024,Healthcare,Core,Health Care,Revenue,FY23-24,FY23,2450
+NSE200,Mar-2024,Healthcare,Core,Health Care,Revenue,FY23-24,FY24,2795
+NSE200,Mar-2025,Healthcare,Core,Health Care,Revenue,FY24-25,FY24,2603
+NSE200,Mar-2025,Healthcare,Core,Health Care,Revenue,FY24-25,FY25,2907
+NSE200,Mar-2026,Healthcare,Core,Health Care,Revenue,FY25-26,FY25,3039
+NSE200,Mar-2026,Healthcare,Core,Health Care,Revenue,FY25-26,FY26,3438
+NSE200,Mar-2024,Healthcare,Core,Health Care,EBITDA,FY23-24,FY23,532
+NSE200,Mar-2024,Healthcare,Core,Health Care,EBITDA,FY23-24,FY24,666
+NSE200,Mar-2025,Healthcare,Core,Health Care,EBITDA,FY24-25,FY24,615
+NSE200,Mar-2025,Healthcare,Core,Health Care,EBITDA,FY24-25,FY25,730
+NSE200,Mar-2026,Healthcare,Core,Health Care,EBITDA,FY25-26,FY25,757
+NSE200,Mar-2026,Healthcare,Core,Health Care,EBITDA,FY25-26,FY26,843
+NSE200,Mar-2024,Healthcare,Core,Health Care,PAT,FY23-24,FY23,312
+NSE200,Mar-2024,Healthcare,Core,Health Care,PAT,FY23-24,FY24,407
+NSE200,Mar-2025,Healthcare,Core,Health Care,PAT,FY24-25,FY24,366
+NSE200,Mar-2025,Healthcare,Core,Health Care,PAT,FY24-25,FY25,452
+NSE200,Mar-2026,Healthcare,Core,Health Care,PAT,FY25-26,FY25,463
+NSE200,Mar-2026,Healthcare,Core,Health Care,PAT,FY25-26,FY26,495
+NSE200,Mar-2024,Industrials,Core,Industrials,Revenue,FY23-24,FY23,4746
+NSE200,Mar-2024,Industrials,Core,Industrials,Revenue,FY23-24,FY24,5160
+NSE200,Mar-2025,Industrials,Core,Industrials,Revenue,FY24-25,FY24,5273
+NSE200,Mar-2025,Industrials,Core,Industrials,Revenue,FY24-25,FY25,5831
+NSE200,Mar-2026,Industrials,Core,Industrials,Revenue,FY25-26,FY25,5846
+NSE200,Mar-2026,Industrials,Core,Industrials,Revenue,FY25-26,FY26,6613
+NSE200,Mar-2024,Industrials,Core,Industrials,EBITDA,FY23-24,FY23,519
+NSE200,Mar-2024,Industrials,Core,Industrials,EBITDA,FY23-24,FY24,644
+NSE200,Mar-2025,Industrials,Core,Industrials,EBITDA,FY24-25,FY24,686
+NSE200,Mar-2025,Industrials,Core,Industrials,EBITDA,FY24-25,FY25,771
+NSE200,Mar-2026,Industrials,Core,Industrials,EBITDA,FY25-26,FY25,748
+NSE200,Mar-2026,Industrials,Core,Industrials,EBITDA,FY25-26,FY26,833
+NSE200,Mar-2024,Industrials,Core,Industrials,PAT,FY23-24,FY23,370
+NSE200,Mar-2024,Industrials,Core,Industrials,PAT,FY23-24,FY24,452
+NSE200,Mar-2025,Industrials,Core,Industrials,PAT,FY24-25,FY24,462
+NSE200,Mar-2025,Industrials,Core,Industrials,PAT,FY24-25,FY25,629
+NSE200,Mar-2026,Industrials,Core,Industrials,PAT,FY25-26,FY25,566
+NSE200,Mar-2026,Industrials,Core,Industrials,PAT,FY25-26,FY26,629
+NSE200,Mar-2024,Financials,Financials,Insurance,Revenue,FY23-24,FY23,10350
+NSE200,Mar-2024,Financials,Financials,Insurance,Revenue,FY23-24,FY24,12023
+NSE200,Mar-2025,Financials,Financials,Insurance,Revenue,FY24-25,FY24,12023
+NSE200,Mar-2025,Financials,Financials,Insurance,Revenue,FY24-25,FY25,12101
+NSE200,Mar-2026,Financials,Financials,Insurance,Revenue,FY25-26,FY25,2505
+NSE200,Mar-2026,Financials,Financials,Insurance,Revenue,FY25-26,FY26,2720
+NSE200,Mar-2024,Financials,Financials,Insurance,EBITDA,FY23-24,FY23,7
+NSE200,Mar-2024,Financials,Financials,Insurance,EBITDA,FY23-24,FY24,6
+NSE200,Mar-2025,Financials,Financials,Insurance,EBITDA,FY24-25,FY24,6
+NSE200,Mar-2025,Financials,Financials,Insurance,EBITDA,FY24-25,FY25,7
+NSE200,Mar-2026,Financials,Financials,Insurance,EBITDA,FY25-26,FY25,7
+NSE200,Mar-2026,Financials,Financials,Insurance,EBITDA,FY25-26,FY26,5
+NSE200,Mar-2024,Financials,Financials,Insurance,PAT,FY23-24,FY23,439
+NSE200,Mar-2024,Financials,Financials,Insurance,PAT,FY23-24,FY24,413
+NSE200,Mar-2025,Financials,Financials,Insurance,PAT,FY24-25,FY24,413
+NSE200,Mar-2025,Financials,Financials,Insurance,PAT,FY24-25,FY25,561
+NSE200,Mar-2026,Financials,Financials,Insurance,PAT,FY25-26,FY25,71
+NSE200,Mar-2026,Financials,Financials,Insurance,PAT,FY25-26,FY26,72
+NSE200,Mar-2024,IT,Core,IT,Revenue,FY23-24,FY23,7059
+NSE200,Mar-2024,IT,Core,IT,Revenue,FY23-24,FY24,7433
+NSE200,Mar-2025,IT,Core,IT,Revenue,FY24-25,FY24,7337
+NSE200,Mar-2025,IT,Core,IT,Revenue,FY24-25,FY25,7752
+NSE200,Mar-2026,IT,Core,IT,Revenue,FY25-26,FY25,7701
+NSE200,Mar-2026,IT,Core,IT,Revenue,FY25-26,FY26,8319
+NSE200,Mar-2024,IT,Core,IT,EBITDA,FY23-24,FY23,1599
+NSE200,Mar-2024,IT,Core,IT,EBITDA,FY23-24,FY24,1655
+NSE200,Mar-2025,IT,Core,IT,EBITDA,FY24-25,FY24,1636
+NSE200,Mar-2025,IT,Core,IT,EBITDA,FY24-25,FY25,1763
+NSE200,Mar-2026,IT,Core,IT,EBITDA,FY25-26,FY25,1754
+NSE200,Mar-2026,IT,Core,IT,EBITDA,FY25-26,FY26,1836
+NSE200,Mar-2024,IT,Core,IT,PAT,FY23-24,FY23,1092
+NSE200,Mar-2024,IT,Core,IT,PAT,FY23-24,FY24,1147
+NSE200,Mar-2025,IT,Core,IT,PAT,FY24-25,FY24,1134
+NSE200,Mar-2025,IT,Core,IT,PAT,FY24-25,FY25,1195
+NSE200,Mar-2026,IT,Core,IT,PAT,FY25-26,FY25,1188
+NSE200,Mar-2026,IT,Core,IT,PAT,FY25-26,FY26,1293
+NSE200,Mar-2024,Metals,Commodities,Metals,Revenue,FY23-24,FY23,9660
+NSE200,Mar-2024,Metals,Commodities,Metals,Revenue,FY23-24,FY24,9535
+NSE200,Mar-2025,Metals,Commodities,Metals,Revenue,FY24-25,FY24,9946
+NSE200,Mar-2025,Metals,Commodities,Metals,Revenue,FY24-25,FY25,9308
+NSE200,Mar-2026,Metals,Commodities,Metals,Revenue,FY25-26,FY25,9308
+NSE200,Mar-2026,Metals,Commodities,Metals,Revenue,FY25-26,FY26,10418
+NSE200,Mar-2024,Metals,Commodities,Metals,EBITDA,FY23-24,FY23,1354
+NSE200,Mar-2024,Metals,Commodities,Metals,EBITDA,FY23-24,FY24,1400
+NSE200,Mar-2025,Metals,Commodities,Metals,EBITDA,FY24-25,FY24,1565
+NSE200,Mar-2025,Metals,Commodities,Metals,EBITDA,FY24-25,FY25,1600
+NSE200,Mar-2026,Metals,Commodities,Metals,EBITDA,FY25-26,FY25,1600
+NSE200,Mar-2026,Metals,Commodities,Metals,EBITDA,FY25-26,FY26,1905
+NSE200,Mar-2024,Metals,Commodities,Metals,PAT,FY23-24,FY23,461
+NSE200,Mar-2024,Metals,Commodities,Metals,PAT,FY23-24,FY24,415
+NSE200,Mar-2025,Metals,Commodities,Metals,PAT,FY24-25,FY24,512
+NSE200,Mar-2025,Metals,Commodities,Metals,PAT,FY24-25,FY25,565
+NSE200,Mar-2026,Metals,Commodities,Metals,PAT,FY25-26,FY25,565
+NSE200,Mar-2026,Metals,Commodities,Metals,PAT,FY25-26,FY26,788
+NSE200,Mar-2024,Financials,Financials,NBFC,Revenue,FY23-24,FY23,2193
+NSE200,Mar-2024,Financials,Financials,NBFC,Revenue,FY23-24,FY24,2768
+NSE200,Mar-2025,Financials,Financials,NBFC,Revenue,FY24-25,FY24,3047
+NSE200,Mar-2025,Financials,Financials,NBFC,Revenue,FY24-25,FY25,3665
+NSE200,Mar-2026,Financials,Financials,NBFC,Revenue,FY25-26,FY25,3829
+NSE200,Mar-2026,Financials,Financials,NBFC,Revenue,FY25-26,FY26,4456
+NSE200,Mar-2024,Financials,Financials,NBFC,EBITDA,FY23-24,FY23,2383
+NSE200,Mar-2024,Financials,Financials,NBFC,EBITDA,FY23-24,FY24,3008
+NSE200,Mar-2025,Financials,Financials,NBFC,EBITDA,FY24-25,FY24,3400
+NSE200,Mar-2025,Financials,Financials,NBFC,EBITDA,FY24-25,FY25,3957
+NSE200,Mar-2026,Financials,Financials,NBFC,EBITDA,FY25-26,FY25,4160
+NSE200,Mar-2026,Financials,Financials,NBFC,EBITDA,FY25-26,FY26,4763
+NSE200,Mar-2024,Financials,Financials,NBFC,PAT,FY23-24,FY23,770
+NSE200,Mar-2024,Financials,Financials,NBFC,PAT,FY23-24,FY24,1075
+NSE200,Mar-2025,Financials,Financials,NBFC,PAT,FY24-25,FY24,1069
+NSE200,Mar-2025,Financials,Financials,NBFC,PAT,FY24-25,FY25,1212
+NSE200,Mar-2026,Financials,Financials,NBFC,PAT,FY25-26,FY25,1290
+NSE200,Mar-2026,Financials,Financials,NBFC,PAT,FY25-26,FY26,1564
+NSE200,Mar-2024,Energy,Commodities,OMCs,Revenue,FY23-24,FY23,17515
+NSE200,Mar-2024,Energy,Commodities,OMCs,Revenue,FY23-24,FY24,16540
+NSE200,Mar-2025,Energy,Commodities,OMCs,Revenue,FY24-25,FY24,16540
+NSE200,Mar-2025,Energy,Commodities,OMCs,Revenue,FY24-25,FY25,16277
+NSE200,Mar-2026,Energy,Commodities,OMCs,Revenue,FY25-26,FY25,16277
+NSE200,Mar-2026,Energy,Commodities,OMCs,Revenue,FY25-26,FY26,16786
+NSE200,Mar-2024,Energy,Commodities,OMCs,EBITDA,FY23-24,FY23,272
+NSE200,Mar-2024,Energy,Commodities,OMCs,EBITDA,FY23-24,FY24,1385
+NSE200,Mar-2025,Energy,Commodities,OMCs,EBITDA,FY24-25,FY24,1385
+NSE200,Mar-2025,Energy,Commodities,OMCs,EBITDA,FY24-25,FY25,782
+NSE200,Mar-2026,Energy,Commodities,OMCs,EBITDA,FY25-26,FY25,782
+NSE200,Mar-2026,Energy,Commodities,OMCs,EBITDA,FY25-26,FY26,1518
+NSE200,Mar-2024,Energy,Commodities,OMCs,PAT,FY23-24,FY23,36
+NSE200,Mar-2024,Energy,Commodities,OMCs,PAT,FY23-24,FY24,824
+NSE200,Mar-2025,Energy,Commodities,OMCs,PAT,FY24-25,FY24,824
+NSE200,Mar-2025,Energy,Commodities,OMCs,PAT,FY24-25,FY25,349
+NSE200,Mar-2026,Energy,Commodities,OMCs,PAT,FY25-26,FY25,349
+NSE200,Mar-2026,Energy,Commodities,OMCs,PAT,FY25-26,FY26,888
+NSE200,Mar-2024,Real Estate,Financials,Real Estate,Revenue,FY23-24,FY23,298
+NSE200,Mar-2024,Real Estate,Financials,Real Estate,Revenue,FY23-24,FY24,320
+NSE200,Mar-2025,Real Estate,Financials,Real Estate,Revenue,FY24-25,FY24,359
+NSE200,Mar-2025,Real Estate,Financials,Real Estate,Revenue,FY24-25,FY25,428
+NSE200,Mar-2026,Real Estate,Financials,Real Estate,Revenue,FY25-26,FY25,428
+NSE200,Mar-2026,Real Estate,Financials,Real Estate,Revenue,FY25-26,FY26,528
+NSE200,Mar-2024,Real Estate,Financials,Real Estate,EBITDA,FY23-24,FY23,91
+NSE200,Mar-2024,Real Estate,Financials,Real Estate,EBITDA,FY23-24,FY24,96
+NSE200,Mar-2025,Real Estate,Financials,Real Estate,EBITDA,FY24-25,FY24,118
+NSE200,Mar-2025,Real Estate,Financials,Real Estate,EBITDA,FY24-25,FY25,166
+NSE200,Mar-2026,Real Estate,Financials,Real Estate,EBITDA,FY25-26,FY25,166
+NSE200,Mar-2026,Real Estate,Financials,Real Estate,EBITDA,FY25-26,FY26,185
+NSE200,Mar-2024,Real Estate,Financials,Real Estate,PAT,FY23-24,FY23,53
+NSE200,Mar-2024,Real Estate,Financials,Real Estate,PAT,FY23-24,FY24,67
+NSE200,Mar-2025,Real Estate,Financials,Real Estate,PAT,FY24-25,FY24,78
+NSE200,Mar-2025,Real Estate,Financials,Real Estate,PAT,FY24-25,FY25,109
+NSE200,Mar-2026,Real Estate,Financials,Real Estate,PAT,FY25-26,FY25,109
+NSE200,Mar-2026,Real Estate,Financials,Real Estate,PAT,FY25-26,FY26,121
+NSE200,Mar-2024,Staples,Core,Staples,Revenue,FY23-24,FY23,2958
+NSE200,Mar-2024,Staples,Core,Staples,Revenue,FY23-24,FY24,3093
+NSE200,Mar-2025,Staples,Core,Staples,Revenue,FY24-25,FY24,3093
+NSE200,Mar-2025,Staples,Core,Staples,Revenue,FY24-25,FY25,3362
+NSE200,Mar-2026,Staples,Core,Staples,Revenue,FY25-26,FY25,3679
+NSE200,Mar-2026,Staples,Core,Staples,Revenue,FY25-26,FY26,4076
+NSE200,Mar-2024,Staples,Core,Staples,EBITDA,FY23-24,FY23,616
+NSE200,Mar-2024,Staples,Core,Staples,EBITDA,FY23-24,FY24,656
+NSE200,Mar-2025,Staples,Core,Staples,EBITDA,FY24-25,FY24,656
+NSE200,Mar-2025,Staples,Core,Staples,EBITDA,FY24-25,FY25,695
+NSE200,Mar-2026,Staples,Core,Staples,EBITDA,FY25-26,FY25,761
+NSE200,Mar-2026,Staples,Core,Staples,EBITDA,FY25-26,FY26,809
+NSE200,Mar-2024,Staples,Core,Staples,PAT,FY23-24,FY23,437
+NSE200,Mar-2024,Staples,Core,Staples,PAT,FY23-24,FY24,461
+NSE200,Mar-2025,Staples,Core,Staples,PAT,FY24-25,FY24,461
+NSE200,Mar-2025,Staples,Core,Staples,PAT,FY24-25,FY25,476
+NSE200,Mar-2026,Staples,Core,Staples,PAT,FY25-26,FY25,520
+NSE200,Mar-2026,Staples,Core,Staples,PAT,FY25-26,FY26,570
+NSE200,Mar-2024,Industrials,Core,Transport & Logistics,Revenue,FY23-24,FY23,961
+NSE200,Mar-2024,Industrials,Core,Transport & Logistics,Revenue,FY23-24,FY24,1203
+NSE200,Mar-2025,Industrials,Core,Transport & Logistics,Revenue,FY24-25,FY24,1166
+NSE200,Mar-2025,Industrials,Core,Transport & Logistics,Revenue,FY24-25,FY25,1346
+NSE200,Mar-2026,Industrials,Core,Transport & Logistics,Revenue,FY25-26,FY25,1346
+NSE200,Mar-2026,Industrials,Core,Transport & Logistics,Revenue,FY25-26,FY26,1521
+NSE200,Mar-2024,Industrials,Core,Transport & Logistics,EBITDA,FY23-24,FY23,288
+NSE200,Mar-2024,Industrials,Core,Transport & Logistics,EBITDA,FY23-24,FY24,412
+NSE200,Mar-2025,Industrials,Core,Transport & Logistics,EBITDA,FY24-25,FY24,393
+NSE200,Mar-2025,Industrials,Core,Transport & Logistics,EBITDA,FY24-25,FY25,463
+NSE200,Mar-2026,Industrials,Core,Transport & Logistics,EBITDA,FY25-26,FY25,463
+NSE200,Mar-2026,Industrials,Core,Transport & Logistics,EBITDA,FY25-26,FY26,538
+NSE200,Mar-2024,Industrials,Core,Transport & Logistics,PAT,FY23-24,FY23,64
+NSE200,Mar-2024,Industrials,Core,Transport & Logistics,PAT,FY23-24,FY24,181
+NSE200,Mar-2025,Industrials,Core,Transport & Logistics,PAT,FY24-25,FY24,170
+NSE200,Mar-2025,Industrials,Core,Transport & Logistics,PAT,FY24-25,FY25,189
+NSE200,Mar-2026,Industrials,Core,Transport & Logistics,PAT,FY25-26,FY25,189
+NSE200,Mar-2026,Industrials,Core,Transport & Logistics,PAT,FY25-26,FY26,123
+NSE200,Mar-2024,Utilities,Core,Utilities,Revenue,FY23-24,FY23,5595
+NSE200,Mar-2024,Utilities,Core,Utilities,Revenue,FY23-24,FY24,5719
+NSE200,Mar-2025,Utilities,Core,Utilities,Revenue,FY24-25,FY24,5583
+NSE200,Mar-2025,Utilities,Core,Utilities,Revenue,FY24-25,FY25,5983
+NSE200,Mar-2026,Utilities,Core,Utilities,Revenue,FY25-26,FY25,5493
+NSE200,Mar-2026,Utilities,Core,Utilities,Revenue,FY25-26,FY26,5591
+NSE200,Mar-2024,Utilities,Core,Utilities,EBITDA,FY23-24,FY23,1407
+NSE200,Mar-2024,Utilities,Core,Utilities,EBITDA,FY23-24,FY24,1659
+NSE200,Mar-2025,Utilities,Core,Utilities,EBITDA,FY24-25,FY24,1657
+NSE200,Mar-2025,Utilities,Core,Utilities,EBITDA,FY24-25,FY25,1820
+NSE200,Mar-2026,Utilities,Core,Utilities,EBITDA,FY25-26,FY25,1706
+NSE200,Mar-2026,Utilities,Core,Utilities,EBITDA,FY25-26,FY26,1747
+NSE200,Mar-2024,Utilities,Core,Utilities,PAT,FY23-24,FY23,656
+NSE200,Mar-2024,Utilities,Core,Utilities,PAT,FY23-24,FY24,833
+NSE200,Mar-2025,Utilities,Core,Utilities,PAT,FY24-25,FY24,825
+NSE200,Mar-2025,Utilities,Core,Utilities,PAT,FY24-25,FY25,803
+NSE200,Mar-2026,Utilities,Core,Utilities,PAT,FY25-26,FY25,748
+NSE200,Mar-2026,Utilities,Core,Utilities,PAT,FY25-26,FY26,761
+NSE200,Mar-2024,Utilities,Core,Utility Equipment,Revenue,FY23-24,FY23,
+NSE200,Mar-2024,Utilities,Core,Utility Equipment,Revenue,FY23-24,FY24,
+NSE200,Mar-2025,Utilities,Core,Utility Equipment,Revenue,FY24-25,FY24,145
+NSE200,Mar-2025,Utilities,Core,Utility Equipment,Revenue,FY24-25,FY25,209
+NSE200,Mar-2026,Utilities,Core,Utility Equipment,Revenue,FY25-26,FY25,252
+NSE200,Mar-2026,Utilities,Core,Utility Equipment,Revenue,FY25-26,FY26,400
+NSE200,Mar-2024,Utilities,Core,Utility Equipment,EBITDA,FY23-24,FY23,
+NSE200,Mar-2024,Utilities,Core,Utility Equipment,EBITDA,FY23-24,FY24,
+NSE200,Mar-2025,Utilities,Core,Utility Equipment,EBITDA,FY24-25,FY24,21
+NSE200,Mar-2025,Utilities,Core,Utility Equipment,EBITDA,FY24-25,FY25,45
+NSE200,Mar-2026,Utilities,Core,Utility Equipment,EBITDA,FY25-26,FY25,54
+NSE200,Mar-2026,Utilities,Core,Utility Equipment,EBITDA,FY25-26,FY26,100
+NSE200,Mar-2024,Utilities,Core,Utility Equipment,PAT,FY23-24,FY23,
+NSE200,Mar-2024,Utilities,Core,Utility Equipment,PAT,FY23-24,FY24,
+NSE200,Mar-2025,Utilities,Core,Utility Equipment,PAT,FY24-25,FY24,12
+NSE200,Mar-2025,Utilities,Core,Utility Equipment,PAT,FY24-25,FY25,28
+NSE200,Mar-2026,Utilities,Core,Utility Equipment,PAT,FY25-26,FY25,34
+NSE200,Mar-2026,Utilities,Core,Utility Equipment,PAT,FY25-26,FY26,62
+NSE100,Mar-2024,Autos,Core,Auto Comps,Revenue,FY23-24,FY23,928
+NSE100,Mar-2024,Autos,Core,Auto Comps,Revenue,FY23-24,FY24,1145
+NSE100,Mar-2025,Autos,Core,Auto Comps,Revenue,FY24-25,FY24,1145
+NSE100,Mar-2025,Autos,Core,Auto Comps,Revenue,FY24-25,FY25,1306
+NSE100,Mar-2026,Autos,Core,Auto Comps,Revenue,FY25-26,FY25,1306
+NSE100,Mar-2026,Autos,Core,Auto Comps,Revenue,FY25-26,FY26,1451
+NSE100,Mar-2024,Autos,Core,Auto Comps,EBITDA,FY23-24,FY23,80
+NSE100,Mar-2024,Autos,Core,Auto Comps,EBITDA,FY23-24,FY24,114
+NSE100,Mar-2025,Autos,Core,Auto Comps,EBITDA,FY24-25,FY24,114
+NSE100,Mar-2025,Autos,Core,Auto Comps,EBITDA,FY24-25,FY25,127
+NSE100,Mar-2026,Autos,Core,Auto Comps,EBITDA,FY25-26,FY25,127
+NSE100,Mar-2026,Autos,Core,Auto Comps,EBITDA,FY25-26,FY26,145
+NSE100,Mar-2024,Autos,Core,Auto Comps,PAT,FY23-24,FY23,28
+NSE100,Mar-2024,Autos,Core,Auto Comps,PAT,FY23-24,FY24,44
+NSE100,Mar-2025,Autos,Core,Auto Comps,PAT,FY24-25,FY24,44
+NSE100,Mar-2025,Autos,Core,Auto Comps,PAT,FY24-25,FY25,48
+NSE100,Mar-2026,Autos,Core,Auto Comps,PAT,FY25-26,FY25,48
+NSE100,Mar-2026,Autos,Core,Auto Comps,PAT,FY25-26,FY26,62
+NSE100,Mar-2024,Autos,Core,Automobiles,Revenue,FY23-24,FY23,6545
+NSE100,Mar-2024,Autos,Core,Automobiles,Revenue,FY23-24,FY24,8024
+NSE100,Mar-2025,Autos,Core,Automobiles,Revenue,FY24-25,FY24,8710
+NSE100,Mar-2025,Autos,Core,Automobiles,Revenue,FY24-25,FY25,8482
+NSE100,Mar-2026,Autos,Core,Automobiles,Revenue,FY25-26,FY25,8074
+NSE100,Mar-2026,Autos,Core,Automobiles,Revenue,FY25-26,FY26,8616
+NSE100,Mar-2024,Autos,Core,Automobiles,EBITDA,FY23-24,FY23,699
+NSE100,Mar-2024,Autos,Core,Automobiles,EBITDA,FY23-24,FY24,1108
+NSE100,Mar-2025,Autos,Core,Automobiles,EBITDA,FY24-25,FY24,1199
+NSE100,Mar-2025,Autos,Core,Automobiles,EBITDA,FY24-25,FY25,1197
+NSE100,Mar-2026,Autos,Core,Automobiles,EBITDA,FY25-26,FY25,1138
+NSE100,Mar-2026,Autos,Core,Automobiles,EBITDA,FY25-26,FY26,949
+NSE100,Mar-2024,Autos,Core,Automobiles,PAT,FY23-24,FY23,275
+NSE100,Mar-2024,Autos,Core,Automobiles,PAT,FY23-24,FY24,681
+NSE100,Mar-2025,Autos,Core,Automobiles,PAT,FY24-25,FY24,742
+NSE100,Mar-2025,Autos,Core,Automobiles,PAT,FY24-25,FY25,659
+NSE100,Mar-2026,Autos,Core,Automobiles,PAT,FY25-26,FY25,621
+NSE100,Mar-2026,Autos,Core,Automobiles,PAT,FY25-26,FY26,511
+NSE100,Mar-2024,Financials,Financials,Banks,Revenue,FY23-24,FY23,6418
+NSE100,Mar-2024,Financials,Financials,Banks,Revenue,FY23-24,FY24,7727
+NSE100,Mar-2025,Financials,Financials,Banks,Revenue,FY24-25,FY24,7727
+NSE100,Mar-2025,Financials,Financials,Banks,Revenue,FY24-25,FY25,8354
+NSE100,Mar-2026,Financials,Financials,Banks,Revenue,FY25-26,FY25,8657
+NSE100,Mar-2026,Financials,Financials,Banks,Revenue,FY25-26,FY26,9256
+NSE100,Mar-2024,Financials,Financials,Banks,EBITDA,FY23-24,FY23,
+NSE100,Mar-2024,Financials,Financials,Banks,EBITDA,FY23-24,FY24,
+NSE100,Mar-2025,Financials,Financials,Banks,EBITDA,FY24-25,FY24,
+NSE100,Mar-2025,Financials,Financials,Banks,EBITDA,FY24-25,FY25,
+NSE100,Mar-2026,Financials,Financials,Banks,EBITDA,FY25-26,FY25,
+NSE100,Mar-2026,Financials,Financials,Banks,EBITDA,FY25-26,FY26,
+NSE100,Mar-2024,Financials,Financials,Banks,PAT,FY23-24,FY23,1990
+NSE100,Mar-2024,Financials,Financials,Banks,PAT,FY23-24,FY24,2613
+NSE100,Mar-2025,Financials,Financials,Banks,PAT,FY24-25,FY24,2613
+NSE100,Mar-2025,Financials,Financials,Banks,PAT,FY24-25,FY25,2930
+NSE100,Mar-2026,Financials,Financials,Banks,PAT,FY25-26,FY25,3083
+NSE100,Mar-2026,Financials,Financials,Banks,PAT,FY25-26,FY26,3207
+NSE100,Mar-2024,Cement,Core,Cement,Revenue,FY23-24,FY23,1368
+NSE100,Mar-2024,Cement,Core,Cement,Revenue,FY23-24,FY24,1475
+NSE100,Mar-2025,Cement,Core,Cement,Revenue,FY24-25,FY24,1475
+NSE100,Mar-2025,Cement,Core,Cement,Revenue,FY24-25,FY25,1579
+NSE100,Mar-2026,Cement,Core,Cement,Revenue,FY25-26,FY25,1579
+NSE100,Mar-2026,Cement,Core,Cement,Revenue,FY25-26,FY26,1873
+NSE100,Mar-2024,Cement,Core,Cement,EBITDA,FY23-24,FY23,204
+NSE100,Mar-2024,Cement,Core,Cement,EBITDA,FY23-24,FY24,261
+NSE100,Mar-2025,Cement,Core,Cement,EBITDA,FY24-25,FY24,261
+NSE100,Mar-2025,Cement,Core,Cement,EBITDA,FY24-25,FY25,235
+NSE100,Mar-2026,Cement,Core,Cement,EBITDA,FY25-26,FY25,235
+NSE100,Mar-2026,Cement,Core,Cement,EBITDA,FY25-26,FY26,296
+NSE100,Mar-2024,Cement,Core,Cement,PAT,FY23-24,FY23,100
+NSE100,Mar-2024,Cement,Core,Cement,PAT,FY23-24,FY24,131
+NSE100,Mar-2025,Cement,Core,Cement,PAT,FY24-25,FY24,131
+NSE100,Mar-2025,Cement,Core,Cement,PAT,FY24-25,FY25,112
+NSE100,Mar-2026,Cement,Core,Cement,PAT,FY25-26,FY25,112
+NSE100,Mar-2026,Cement,Core,Cement,PAT,FY25-26,FY26,145
+NSE100,Mar-2024,Materials,Core,Chemicals,Revenue,FY23-24,FY23,703
+NSE100,Mar-2024,Materials,Core,Chemicals,Revenue,FY23-24,FY24,707
+NSE100,Mar-2025,Materials,Core,Chemicals,Revenue,FY24-25,FY24,478
+NSE100,Mar-2025,Materials,Core,Chemicals,Revenue,FY24-25,FY25,469
+NSE100,Mar-2026,Materials,Core,Chemicals,Revenue,FY25-26,FY25,545
+NSE100,Mar-2026,Materials,Core,Chemicals,Revenue,FY25-26,FY26,600
+NSE100,Mar-2024,Materials,Core,Chemicals,EBITDA,FY23-24,FY23,131
+NSE100,Mar-2024,Materials,Core,Chemicals,EBITDA,FY23-24,FY24,146
+NSE100,Mar-2025,Materials,Core,Chemicals,EBITDA,FY24-25,FY24,103
+NSE100,Mar-2025,Materials,Core,Chemicals,EBITDA,FY24-25,FY25,90
+NSE100,Mar-2026,Materials,Core,Chemicals,EBITDA,FY25-26,FY25,110
+NSE100,Mar-2026,Materials,Core,Chemicals,EBITDA,FY25-26,FY26,128
+NSE100,Mar-2024,Materials,Core,Chemicals,PAT,FY23-24,FY23,81
+NSE100,Mar-2024,Materials,Core,Chemicals,PAT,FY23-24,FY24,91
+NSE100,Mar-2025,Materials,Core,Chemicals,PAT,FY24-25,FY24,68
+NSE100,Mar-2025,Materials,Core,Chemicals,PAT,FY24-25,FY25,54
+NSE100,Mar-2026,Materials,Core,Chemicals,PAT,FY25-26,FY25,66
+NSE100,Mar-2026,Materials,Core,Chemicals,PAT,FY25-26,FY26,79
+NSE100,Mar-2024,Communication,Core,Communication,Revenue,FY23-24,FY23,1391
+NSE100,Mar-2024,Communication,Core,Communication,Revenue,FY23-24,FY24,1500
+NSE100,Mar-2025,Communication,Core,Communication,Revenue,FY24-25,FY24,1500
+NSE100,Mar-2025,Communication,Core,Communication,Revenue,FY24-25,FY25,1730
+NSE100,Mar-2026,Communication,Core,Communication,Revenue,FY25-26,FY25,1730
+NSE100,Mar-2026,Communication,Core,Communication,Revenue,FY25-26,FY26,2110
+NSE100,Mar-2024,Communication,Core,Communication,EBITDA,FY23-24,FY23,713
+NSE100,Mar-2024,Communication,Core,Communication,EBITDA,FY23-24,FY24,783
+NSE100,Mar-2025,Communication,Core,Communication,EBITDA,FY24-25,FY24,783
+NSE100,Mar-2025,Communication,Core,Communication,EBITDA,FY24-25,FY25,932
+NSE100,Mar-2026,Communication,Core,Communication,EBITDA,FY25-26,FY25,932
+NSE100,Mar-2026,Communication,Core,Communication,EBITDA,FY25-26,FY26,1197
+NSE100,Mar-2024,Communication,Core,Communication,PAT,FY23-24,FY23,86
+NSE100,Mar-2024,Communication,Core,Communication,PAT,FY23-24,FY24,124
+NSE100,Mar-2025,Communication,Core,Communication,PAT,FY24-25,FY24,124
+NSE100,Mar-2025,Communication,Core,Communication,PAT,FY24-25,FY25,171
+NSE100,Mar-2026,Communication,Core,Communication,PAT,FY25-26,FY25,171
+NSE100,Mar-2026,Communication,Core,Communication,PAT,FY25-26,FY26,263
+NSE100,Mar-2024,Digital,Core,Digital,Revenue,FY23-24,FY23,92
+NSE100,Mar-2024,Digital,Core,Digital,Revenue,FY23-24,FY24,145
+NSE100,Mar-2025,Digital,Core,Digital,Revenue,FY24-25,FY24,257
+NSE100,Mar-2025,Digital,Core,Digital,Revenue,FY24-25,FY25,381
+NSE100,Mar-2026,Digital,Core,Digital,Revenue,FY25-26,FY25,202
+NSE100,Mar-2026,Digital,Core,Digital,Revenue,FY25-26,FY26,544
+NSE100,Mar-2024,Digital,Core,Digital,EBITDA,FY23-24,FY23,-4
+NSE100,Mar-2024,Digital,Core,Digital,EBITDA,FY23-24,FY24,10
+NSE100,Mar-2025,Digital,Core,Digital,EBITDA,FY24-25,FY24,-12
+NSE100,Mar-2025,Digital,Core,Digital,EBITDA,FY24-25,FY25,-11
+NSE100,Mar-2026,Digital,Core,Digital,EBITDA,FY25-26,FY25,6
+NSE100,Mar-2026,Digital,Core,Digital,EBITDA,FY25-26,FY26,12
+NSE100,Mar-2024,Digital,Core,Digital,PAT,FY23-24,FY23,-4
+NSE100,Mar-2024,Digital,Core,Digital,PAT,FY23-24,FY24,11
+NSE100,Mar-2025,Digital,Core,Digital,PAT,FY24-25,FY24,-12
+NSE100,Mar-2025,Digital,Core,Digital,PAT,FY24-25,FY25,-19
+NSE100,Mar-2026,Digital,Core,Digital,PAT,FY25-26,FY25,4
+NSE100,Mar-2026,Digital,Core,Digital,PAT,FY25-26,FY26,2
+NSE100,Mar-2024,Discretionary,Core,Discretionary,Revenue,FY23-24,FY23,433
+NSE100,Mar-2024,Discretionary,Core,Discretionary,Revenue,FY23-24,FY24,549
+NSE100,Mar-2025,Discretionary,Core,Discretionary,Revenue,FY24-25,FY24,617
+NSE100,Mar-2025,Discretionary,Core,Discretionary,Revenue,FY24-25,FY25,770
+NSE100,Mar-2026,Discretionary,Core,Discretionary,Revenue,FY25-26,FY25,770
+NSE100,Mar-2026,Discretionary,Core,Discretionary,Revenue,FY25-26,FY26,968
+NSE100,Mar-2024,Discretionary,Core,Discretionary,EBITDA,FY23-24,FY23,59
+NSE100,Mar-2024,Discretionary,Core,Discretionary,EBITDA,FY23-24,FY24,69
+NSE100,Mar-2025,Discretionary,Core,Discretionary,EBITDA,FY24-25,FY24,91
+NSE100,Mar-2025,Discretionary,Core,Discretionary,EBITDA,FY24-25,FY25,108
+NSE100,Mar-2026,Discretionary,Core,Discretionary,EBITDA,FY25-26,FY25,108
+NSE100,Mar-2026,Discretionary,Core,Discretionary,EBITDA,FY25-26,FY26,141
+NSE100,Mar-2024,Discretionary,Core,Discretionary,PAT,FY23-24,FY23,36
+NSE100,Mar-2024,Discretionary,Core,Discretionary,PAT,FY23-24,FY24,43
+NSE100,Mar-2025,Discretionary,Core,Discretionary,PAT,FY24-25,FY24,55
+NSE100,Mar-2025,Discretionary,Core,Discretionary,PAT,FY24-25,FY25,65
+NSE100,Mar-2026,Discretionary,Core,Discretionary,PAT,FY25-26,FY25,65
+NSE100,Mar-2026,Discretionary,Core,Discretionary,PAT,FY25-26,FY26,79
+NSE100,Mar-2024,Energy,Commodities,Energy,Revenue,FY23-24,FY23,11610
+NSE100,Mar-2024,Energy,Commodities,Energy,Revenue,FY23-24,FY24,11698
+NSE100,Mar-2025,Energy,Commodities,Energy,Revenue,FY24-25,FY24,11698
+NSE100,Mar-2025,Energy,Commodities,Energy,Revenue,FY24-25,FY25,12717
+NSE100,Mar-2026,Energy,Commodities,Energy,Revenue,FY25-26,FY25,12717
+NSE100,Mar-2026,Energy,Commodities,Energy,Revenue,FY25-26,FY26,13581
+NSE100,Mar-2024,Energy,Commodities,Energy,EBITDA,FY23-24,FY23,2588
+NSE100,Mar-2024,Energy,Commodities,Energy,EBITDA,FY23-24,FY24,2790
+NSE100,Mar-2025,Energy,Commodities,Energy,EBITDA,FY24-25,FY24,2790
+NSE100,Mar-2025,Energy,Commodities,Energy,EBITDA,FY24-25,FY25,2793
+NSE100,Mar-2026,Energy,Commodities,Energy,EBITDA,FY25-26,FY25,2793
+NSE100,Mar-2026,Energy,Commodities,Energy,EBITDA,FY25-26,FY26,2848
+NSE100,Mar-2024,Energy,Commodities,Energy,PAT,FY23-24,FY23,1415
+NSE100,Mar-2024,Energy,Commodities,Energy,PAT,FY23-24,FY24,1513
+NSE100,Mar-2025,Energy,Commodities,Energy,PAT,FY24-25,FY24,1513
+NSE100,Mar-2025,Energy,Commodities,Energy,PAT,FY24-25,FY25,1440
+NSE100,Mar-2026,Energy,Commodities,Energy,PAT,FY25-26,FY25,1440
+NSE100,Mar-2026,Energy,Commodities,Energy,PAT,FY25-26,FY26,1497
+NSE100,Mar-2024,Healthcare,Core,Health Care,Revenue,FY23-24,FY23,1410
+NSE100,Mar-2024,Healthcare,Core,Health Care,Revenue,FY23-24,FY24,1576
+NSE100,Mar-2025,Healthcare,Core,Health Care,Revenue,FY24-25,FY24,1576
+NSE100,Mar-2025,Healthcare,Core,Health Care,Revenue,FY24-25,FY25,1768
+NSE100,Mar-2026,Healthcare,Core,Health Care,Revenue,FY25-26,FY25,1837
+NSE100,Mar-2026,Healthcare,Core,Health Care,Revenue,FY25-26,FY26,2042
+NSE100,Mar-2024,Healthcare,Core,Health Care,EBITDA,FY23-24,FY23,346
+NSE100,Mar-2024,Healthcare,Core,Health Care,EBITDA,FY23-24,FY24,408
+NSE100,Mar-2025,Healthcare,Core,Health Care,EBITDA,FY24-25,FY24,408
+NSE100,Mar-2025,Healthcare,Core,Health Care,EBITDA,FY24-25,FY25,477
+NSE100,Mar-2026,Healthcare,Core,Health Care,EBITDA,FY25-26,FY25,496
+NSE100,Mar-2026,Healthcare,Core,Health Care,EBITDA,FY25-26,FY26,507
+NSE100,Mar-2024,Healthcare,Core,Health Care,PAT,FY23-24,FY23,219
+NSE100,Mar-2024,Healthcare,Core,Health Care,PAT,FY23-24,FY24,272
+NSE100,Mar-2025,Healthcare,Core,Health Care,PAT,FY24-25,FY24,272
+NSE100,Mar-2025,Healthcare,Core,Health Care,PAT,FY24-25,FY25,313
+NSE100,Mar-2026,Healthcare,Core,Health Care,PAT,FY25-26,FY25,325
+NSE100,Mar-2026,Healthcare,Core,Health Care,PAT,FY25-26,FY26,328
+NSE100,Mar-2024,Industrials,Core,Industrials,Revenue,FY23-24,FY23,3285
+NSE100,Mar-2024,Industrials,Core,Industrials,Revenue,FY23-24,FY24,3523
+NSE100,Mar-2025,Industrials,Core,Industrials,Revenue,FY24-25,FY24,3602
+NSE100,Mar-2025,Industrials,Core,Industrials,Revenue,FY24-25,FY25,3960
+NSE100,Mar-2026,Industrials,Core,Industrials,Revenue,FY25-26,FY25,3864
+NSE100,Mar-2026,Industrials,Core,Industrials,Revenue,FY25-26,FY26,4363
+NSE100,Mar-2024,Industrials,Core,Industrials,EBITDA,FY23-24,FY23,385
+NSE100,Mar-2024,Industrials,Core,Industrials,EBITDA,FY23-24,FY24,469
+NSE100,Mar-2025,Industrials,Core,Industrials,EBITDA,FY24-25,FY24,480
+NSE100,Mar-2025,Industrials,Core,Industrials,EBITDA,FY24-25,FY25,532
+NSE100,Mar-2026,Industrials,Core,Industrials,EBITDA,FY25-26,FY25,547
+NSE100,Mar-2026,Industrials,Core,Industrials,EBITDA,FY25-26,FY26,589
+NSE100,Mar-2024,Industrials,Core,Industrials,PAT,FY23-24,FY23,252
+NSE100,Mar-2024,Industrials,Core,Industrials,PAT,FY23-24,FY24,319
+NSE100,Mar-2025,Industrials,Core,Industrials,PAT,FY24-25,FY24,327
+NSE100,Mar-2025,Industrials,Core,Industrials,PAT,FY24-25,FY25,398
+NSE100,Mar-2026,Industrials,Core,Industrials,PAT,FY25-26,FY25,421
+NSE100,Mar-2026,Industrials,Core,Industrials,PAT,FY25-26,FY26,455
+NSE100,Mar-2024,Financials,Financials,Insurance,Revenue,FY23-24,FY23,10036
+NSE100,Mar-2024,Financials,Financials,Insurance,Revenue,FY23-24,FY24,11557
+NSE100,Mar-2025,Financials,Financials,Insurance,Revenue,FY24-25,FY24,11557
+NSE100,Mar-2025,Financials,Financials,Insurance,Revenue,FY24-25,FY25,11637
+NSE100,Mar-2026,Financials,Financials,Insurance,Revenue,FY25-26,FY25,1797
+NSE100,Mar-2026,Financials,Financials,Insurance,Revenue,FY25-26,FY26,1985
+NSE100,Mar-2024,Financials,Financials,Insurance,EBITDA,FY23-24,FY23,
+NSE100,Mar-2024,Financials,Financials,Insurance,EBITDA,FY23-24,FY24,
+NSE100,Mar-2025,Financials,Financials,Insurance,EBITDA,FY24-25,FY24,
+NSE100,Mar-2025,Financials,Financials,Insurance,EBITDA,FY24-25,FY25,
+NSE100,Mar-2026,Financials,Financials,Insurance,EBITDA,FY25-26,FY25,
+NSE100,Mar-2026,Financials,Financials,Insurance,EBITDA,FY25-26,FY26,
+NSE100,Mar-2024,Financials,Financials,Insurance,PAT,FY23-24,FY23,435
+NSE100,Mar-2024,Financials,Financials,Insurance,PAT,FY23-24,FY24,409
+NSE100,Mar-2025,Financials,Financials,Insurance,PAT,FY24-25,FY24,409
+NSE100,Mar-2025,Financials,Financials,Insurance,PAT,FY24-25,FY25,558
+NSE100,Mar-2026,Financials,Financials,Insurance,PAT,FY25-26,FY25,42
+NSE100,Mar-2026,Financials,Financials,Insurance,PAT,FY25-26,FY26,44
+NSE100,Mar-2024,IT,Core,IT,Revenue,FY23-24,FY23,6503
+NSE100,Mar-2024,IT,Core,IT,Revenue,FY23-24,FY24,6817
+NSE100,Mar-2025,IT,Core,IT,Revenue,FY24-25,FY24,6817
+NSE100,Mar-2025,IT,Core,IT,Revenue,FY24-25,FY25,7154
+NSE100,Mar-2026,IT,Core,IT,Revenue,FY25-26,FY25,7154
+NSE100,Mar-2026,IT,Core,IT,Revenue,FY25-26,FY26,7670
+NSE100,Mar-2024,IT,Core,IT,EBITDA,FY23-24,FY23,1479
+NSE100,Mar-2024,IT,Core,IT,EBITDA,FY23-24,FY24,1523
+NSE100,Mar-2025,IT,Core,IT,EBITDA,FY24-25,FY24,1523
+NSE100,Mar-2025,IT,Core,IT,EBITDA,FY24-25,FY25,1637
+NSE100,Mar-2026,IT,Core,IT,EBITDA,FY25-26,FY25,1637
+NSE100,Mar-2026,IT,Core,IT,EBITDA,FY25-26,FY26,1692
+NSE100,Mar-2024,IT,Core,IT,PAT,FY23-24,FY23,1012
+NSE100,Mar-2024,IT,Core,IT,PAT,FY23-24,FY24,1058
+NSE100,Mar-2025,IT,Core,IT,PAT,FY24-25,FY24,1058
+NSE100,Mar-2025,IT,Core,IT,PAT,FY24-25,FY25,1111
+NSE100,Mar-2026,IT,Core,IT,PAT,FY25-26,FY25,1111
+NSE100,Mar-2026,IT,Core,IT,PAT,FY25-26,FY26,1200
+NSE100,Mar-2024,Metals,Commodities,Metals,Revenue,FY23-24,FY23,8289
+NSE100,Mar-2024,Metals,Commodities,Metals,Revenue,FY23-24,FY24,8101
+NSE100,Mar-2025,Metals,Commodities,Metals,Revenue,FY24-25,FY24,8101
+NSE100,Mar-2025,Metals,Commodities,Metals,Revenue,FY24-25,FY25,7355
+NSE100,Mar-2026,Metals,Commodities,Metals,Revenue,FY25-26,FY25,7685
+NSE100,Mar-2026,Metals,Commodities,Metals,Revenue,FY25-26,FY26,8596
+NSE100,Mar-2024,Metals,Commodities,Metals,EBITDA,FY23-24,FY23,1203
+NSE100,Mar-2024,Metals,Commodities,Metals,EBITDA,FY23-24,FY24,1204
+NSE100,Mar-2025,Metals,Commodities,Metals,EBITDA,FY24-25,FY24,1204
+NSE100,Mar-2025,Metals,Commodities,Metals,EBITDA,FY24-25,FY25,1152
+NSE100,Mar-2026,Metals,Commodities,Metals,EBITDA,FY25-26,FY25,1325
+NSE100,Mar-2026,Metals,Commodities,Metals,EBITDA,FY25-26,FY26,1595
+NSE100,Mar-2024,Metals,Commodities,Metals,PAT,FY23-24,FY23,382
+NSE100,Mar-2024,Metals,Commodities,Metals,PAT,FY23-24,FY24,332
+NSE100,Mar-2025,Metals,Commodities,Metals,PAT,FY24-25,FY24,332
+NSE100,Mar-2025,Metals,Commodities,Metals,PAT,FY24-25,FY25,316
+NSE100,Mar-2026,Metals,Commodities,Metals,PAT,FY25-26,FY25,417
+NSE100,Mar-2026,Metals,Commodities,Metals,PAT,FY25-26,FY26,610
+NSE100,Mar-2024,Financials,Financials,NBFC,Revenue,FY23-24,FY23,1706
+NSE100,Mar-2024,Financials,Financials,NBFC,Revenue,FY23-24,FY24,2179
+NSE100,Mar-2025,Financials,Financials,NBFC,Revenue,FY24-25,FY24,2110
+NSE100,Mar-2025,Financials,Financials,NBFC,Revenue,FY24-25,FY25,2521
+NSE100,Mar-2026,Financials,Financials,NBFC,Revenue,FY25-26,FY25,2707
+NSE100,Mar-2026,Financials,Financials,NBFC,Revenue,FY25-26,FY26,3139
+NSE100,Mar-2024,Financials,Financials,NBFC,EBITDA,FY23-24,FY23,1922
+NSE100,Mar-2024,Financials,Financials,NBFC,EBITDA,FY23-24,FY24,2452
+NSE100,Mar-2025,Financials,Financials,NBFC,EBITDA,FY24-25,FY24,2482
+NSE100,Mar-2025,Financials,Financials,NBFC,EBITDA,FY24-25,FY25,2889
+NSE100,Mar-2026,Financials,Financials,NBFC,EBITDA,FY25-26,FY25,3173
+NSE100,Mar-2026,Financials,Financials,NBFC,EBITDA,FY25-26,FY26,3652
+NSE100,Mar-2024,Financials,Financials,NBFC,PAT,FY23-24,FY23,627
+NSE100,Mar-2024,Financials,Financials,NBFC,PAT,FY23-24,FY24,793
+NSE100,Mar-2025,Financials,Financials,NBFC,PAT,FY24-25,FY24,787
+NSE100,Mar-2025,Financials,Financials,NBFC,PAT,FY24-25,FY25,894
+NSE100,Mar-2026,Financials,Financials,NBFC,PAT,FY25-26,FY25,985
+NSE100,Mar-2026,Financials,Financials,NBFC,PAT,FY25-26,FY26,1189
+NSE100,Mar-2024,Energy,Commodities,OMCs,Revenue,FY23-24,FY23,13126
+NSE100,Mar-2024,Energy,Commodities,OMCs,Revenue,FY23-24,FY24,12223
+NSE100,Mar-2025,Energy,Commodities,OMCs,Revenue,FY24-25,FY24,12223
+NSE100,Mar-2025,Energy,Commodities,OMCs,Revenue,FY24-25,FY25,11961
+NSE100,Mar-2026,Energy,Commodities,OMCs,Revenue,FY25-26,FY25,11961
+NSE100,Mar-2026,Energy,Commodities,OMCs,Revenue,FY25-26,FY26,12392
+NSE100,Mar-2024,Energy,Commodities,OMCs,EBITDA,FY23-24,FY23,347
+NSE100,Mar-2024,Energy,Commodities,OMCs,EBITDA,FY23-24,FY24,1136
+NSE100,Mar-2025,Energy,Commodities,OMCs,EBITDA,FY24-25,FY24,1136
+NSE100,Mar-2025,Energy,Commodities,OMCs,EBITDA,FY24-25,FY25,612
+NSE100,Mar-2026,Energy,Commodities,OMCs,EBITDA,FY25-26,FY25,612
+NSE100,Mar-2026,Energy,Commodities,OMCs,EBITDA,FY25-26,FY26,1188
+NSE100,Mar-2024,Energy,Commodities,OMCs,PAT,FY23-24,FY23,124
+NSE100,Mar-2024,Energy,Commodities,OMCs,PAT,FY23-24,FY24,676
+NSE100,Mar-2025,Energy,Commodities,OMCs,PAT,FY24-25,FY24,676
+NSE100,Mar-2025,Energy,Commodities,OMCs,PAT,FY24-25,FY25,275
+NSE100,Mar-2026,Energy,Commodities,OMCs,PAT,FY25-26,FY25,275
+NSE100,Mar-2026,Energy,Commodities,OMCs,PAT,FY25-26,FY26,712
+NSE100,Mar-2024,Real Estate,Financials,Real Estate,Revenue,FY23-24,FY23,57
+NSE100,Mar-2024,Real Estate,Financials,Real Estate,Revenue,FY23-24,FY24,64
+NSE100,Mar-2025,Real Estate,Financials,Real Estate,Revenue,FY24-25,FY24,167
+NSE100,Mar-2025,Real Estate,Financials,Real Estate,Revenue,FY24-25,FY25,218
+NSE100,Mar-2026,Real Estate,Financials,Real Estate,Revenue,FY25-26,FY25,218
+NSE100,Mar-2026,Real Estate,Financials,Real Estate,Revenue,FY25-26,FY26,249
+NSE100,Mar-2024,Real Estate,Financials,Real Estate,EBITDA,FY23-24,FY23,17
+NSE100,Mar-2024,Real Estate,Financials,Real Estate,EBITDA,FY23-24,FY24,21
+NSE100,Mar-2025,Real Estate,Financials,Real Estate,EBITDA,FY24-25,FY24,48
+NSE100,Mar-2025,Real Estate,Financials,Real Estate,EBITDA,FY24-25,FY25,61
+NSE100,Mar-2026,Real Estate,Financials,Real Estate,EBITDA,FY25-26,FY25,61
+NSE100,Mar-2026,Real Estate,Financials,Real Estate,EBITDA,FY25-26,FY26,64
+NSE100,Mar-2024,Real Estate,Financials,Real Estate,PAT,FY23-24,FY23,20
+NSE100,Mar-2024,Real Estate,Financials,Real Estate,PAT,FY23-24,FY24,27
+NSE100,Mar-2025,Real Estate,Financials,Real Estate,PAT,FY24-25,FY24,42
+NSE100,Mar-2025,Real Estate,Financials,Real Estate,PAT,FY24-25,FY25,70
+NSE100,Mar-2026,Real Estate,Financials,Real Estate,PAT,FY25-26,FY25,70
+NSE100,Mar-2026,Real Estate,Financials,Real Estate,PAT,FY25-26,FY26,73
+NSE100,Mar-2024,Staples,Core,Staples,Revenue,FY23-24,FY23,2643
+NSE100,Mar-2024,Staples,Core,Staples,Revenue,FY23-24,FY24,2776
+NSE100,Mar-2025,Staples,Core,Staples,Revenue,FY24-25,FY24,2622
+NSE100,Mar-2025,Staples,Core,Staples,Revenue,FY24-25,FY25,2855
+NSE100,Mar-2026,Staples,Core,Staples,Revenue,FY25-26,FY25,2931
+NSE100,Mar-2026,Staples,Core,Staples,Revenue,FY25-26,FY26,3194
+NSE100,Mar-2024,Staples,Core,Staples,EBITDA,FY23-24,FY23,603
+NSE100,Mar-2024,Staples,Core,Staples,EBITDA,FY23-24,FY24,644
+NSE100,Mar-2025,Staples,Core,Staples,EBITDA,FY24-25,FY24,604
+NSE100,Mar-2025,Staples,Core,Staples,EBITDA,FY24-25,FY25,634
+NSE100,Mar-2026,Staples,Core,Staples,EBITDA,FY25-26,FY25,659
+NSE100,Mar-2026,Staples,Core,Staples,EBITDA,FY25-26,FY26,699
+NSE100,Mar-2024,Staples,Core,Staples,PAT,FY23-24,FY23,428
+NSE100,Mar-2024,Staples,Core,Staples,PAT,FY23-24,FY24,453
+NSE100,Mar-2025,Staples,Core,Staples,PAT,FY24-25,FY24,425
+NSE100,Mar-2025,Staples,Core,Staples,PAT,FY24-25,FY25,433
+NSE100,Mar-2026,Staples,Core,Staples,PAT,FY25-26,FY25,447
+NSE100,Mar-2026,Staples,Core,Staples,PAT,FY25-26,FY26,484
+NSE100,Mar-2024,Industrials,Core,Transport & Logistics,Revenue,FY23-24,FY23,788
+NSE100,Mar-2024,Industrials,Core,Transport & Logistics,Revenue,FY23-24,FY24,999
+NSE100,Mar-2025,Industrials,Core,Transport & Logistics,Revenue,FY24-25,FY24,956
+NSE100,Mar-2025,Industrials,Core,Transport & Logistics,Revenue,FY24-25,FY25,1113
+NSE100,Mar-2026,Industrials,Core,Transport & Logistics,Revenue,FY25-26,FY25,1113
+NSE100,Mar-2026,Industrials,Core,Transport & Logistics,Revenue,FY25-26,FY26,1237
+NSE100,Mar-2024,Industrials,Core,Transport & Logistics,EBITDA,FY23-24,FY23,236
+NSE100,Mar-2024,Industrials,Core,Transport & Logistics,EBITDA,FY23-24,FY24,344
+NSE100,Mar-2025,Industrials,Core,Transport & Logistics,EBITDA,FY24-25,FY24,329
+NSE100,Mar-2025,Industrials,Core,Transport & Logistics,EBITDA,FY24-25,FY25,387
+NSE100,Mar-2026,Industrials,Core,Transport & Logistics,EBITDA,FY25-26,FY25,387
+NSE100,Mar-2026,Industrials,Core,Transport & Logistics,EBITDA,FY25-26,FY26,438
+NSE100,Mar-2024,Industrials,Core,Transport & Logistics,PAT,FY23-24,FY23,47
+NSE100,Mar-2024,Industrials,Core,Transport & Logistics,PAT,FY23-24,FY24,164
+NSE100,Mar-2025,Industrials,Core,Transport & Logistics,PAT,FY24-25,FY24,152
+NSE100,Mar-2025,Industrials,Core,Transport & Logistics,PAT,FY24-25,FY25,168
+NSE100,Mar-2026,Industrials,Core,Transport & Logistics,PAT,FY25-26,FY25,168
+NSE100,Mar-2026,Industrials,Core,Transport & Logistics,PAT,FY25-26,FY26,95
+NSE100,Mar-2024,Utilities,Core,Utilities,Revenue,FY23-24,FY23,4812
+NSE100,Mar-2024,Utilities,Core,Utilities,Revenue,FY23-24,FY24,4932
+NSE100,Mar-2025,Utilities,Core,Utilities,Revenue,FY24-25,FY24,5000
+NSE100,Mar-2025,Utilities,Core,Utilities,Revenue,FY24-25,FY25,5353
+NSE100,Mar-2026,Utilities,Core,Utilities,Revenue,FY25-26,FY25,5238
+NSE100,Mar-2026,Utilities,Core,Utilities,Revenue,FY25-26,FY26,5242
+NSE100,Mar-2024,Utilities,Core,Utilities,EBITDA,FY23-24,FY23,1208
+NSE100,Mar-2024,Utilities,Core,Utilities,EBITDA,FY23-24,FY24,1457
+NSE100,Mar-2025,Utilities,Core,Utilities,EBITDA,FY24-25,FY24,1499
+NSE100,Mar-2025,Utilities,Core,Utilities,EBITDA,FY24-25,FY25,1649
+NSE100,Mar-2026,Utilities,Core,Utilities,EBITDA,FY25-26,FY25,1598
+NSE100,Mar-2026,Utilities,Core,Utilities,EBITDA,FY25-26,FY26,1592
+NSE100,Mar-2024,Utilities,Core,Utilities,PAT,FY23-24,FY23,540
+NSE100,Mar-2024,Utilities,Core,Utilities,PAT,FY23-24,FY24,718
+NSE100,Mar-2025,Utilities,Core,Utilities,PAT,FY24-25,FY24,728
+NSE100,Mar-2025,Utilities,Core,Utilities,PAT,FY24-25,FY25,710
+NSE100,Mar-2026,Utilities,Core,Utilities,PAT,FY25-26,FY25,691
+NSE100,Mar-2026,Utilities,Core,Utilities,PAT,FY25-26,FY26,703
+NSE100,Mar-2024,Utilities,Core,Utility Equipment,Revenue,FY23-24,FY23,
+NSE100,Mar-2024,Utilities,Core,Utility Equipment,Revenue,FY23-24,FY24,
+NSE100,Mar-2025,Utilities,Core,Utility Equipment,Revenue,FY24-25,FY24,
+NSE100,Mar-2025,Utilities,Core,Utility Equipment,Revenue,FY24-25,FY25,
+NSE100,Mar-2026,Utilities,Core,Utility Equipment,Revenue,FY25-26,FY25,
+NSE100,Mar-2026,Utilities,Core,Utility Equipment,Revenue,FY25-26,FY26,
+NSE100,Mar-2024,Utilities,Core,Utility Equipment,EBITDA,FY23-24,FY23,
+NSE100,Mar-2024,Utilities,Core,Utility Equipment,EBITDA,FY23-24,FY24,
+NSE100,Mar-2025,Utilities,Core,Utility Equipment,EBITDA,FY24-25,FY24,
+NSE100,Mar-2025,Utilities,Core,Utility Equipment,EBITDA,FY24-25,FY25,
+NSE100,Mar-2026,Utilities,Core,Utility Equipment,EBITDA,FY25-26,FY25,
+NSE100,Mar-2026,Utilities,Core,Utility Equipment,EBITDA,FY25-26,FY26,
+NSE100,Mar-2024,Utilities,Core,Utility Equipment,PAT,FY23-24,FY23,
+NSE100,Mar-2024,Utilities,Core,Utility Equipment,PAT,FY23-24,FY24,
+NSE100,Mar-2025,Utilities,Core,Utility Equipment,PAT,FY24-25,FY24,
+NSE100,Mar-2025,Utilities,Core,Utility Equipment,PAT,FY24-25,FY25,
+NSE100,Mar-2026,Utilities,Core,Utility Equipment,PAT,FY25-26,FY25,
+NSE100,Mar-2026,Utilities,Core,Utility Equipment,PAT,FY25-26,FY26,
+Nifty50,Mar-2024,Autos,Core,Auto Comps,Revenue,FY23-24,FY23,
+Nifty50,Mar-2024,Autos,Core,Auto Comps,Revenue,FY23-24,FY24,
+Nifty50,Mar-2025,Autos,Core,Auto Comps,Revenue,FY24-25,FY24,
+Nifty50,Mar-2025,Autos,Core,Auto Comps,Revenue,FY24-25,FY25,
+Nifty50,Mar-2026,Autos,Core,Auto Comps,Revenue,FY25-26,FY25,
+Nifty50,Mar-2026,Autos,Core,Auto Comps,Revenue,FY25-26,FY26,
+Nifty50,Mar-2024,Autos,Core,Auto Comps,EBITDA,FY23-24,FY23,
+Nifty50,Mar-2024,Autos,Core,Auto Comps,EBITDA,FY23-24,FY24,
+Nifty50,Mar-2025,Autos,Core,Auto Comps,EBITDA,FY24-25,FY24,
+Nifty50,Mar-2025,Autos,Core,Auto Comps,EBITDA,FY24-25,FY25,
+Nifty50,Mar-2026,Autos,Core,Auto Comps,EBITDA,FY25-26,FY25,
+Nifty50,Mar-2026,Autos,Core,Auto Comps,EBITDA,FY25-26,FY26,
+Nifty50,Mar-2024,Autos,Core,Auto Comps,PAT,FY23-24,FY23,
+Nifty50,Mar-2024,Autos,Core,Auto Comps,PAT,FY23-24,FY24,
+Nifty50,Mar-2025,Autos,Core,Auto Comps,PAT,FY24-25,FY24,
+Nifty50,Mar-2025,Autos,Core,Auto Comps,PAT,FY24-25,FY25,
+Nifty50,Mar-2026,Autos,Core,Auto Comps,PAT,FY25-26,FY25,
+Nifty50,Mar-2026,Autos,Core,Auto Comps,PAT,FY25-26,FY26,
+Nifty50,Mar-2024,Autos,Core,Automobiles,Revenue,FY23-24,FY23,6281
+Nifty50,Mar-2024,Autos,Core,Automobiles,Revenue,FY23-24,FY24,7706
+Nifty50,Mar-2025,Autos,Core,Automobiles,Revenue,FY24-25,FY24,7706
+Nifty50,Mar-2025,Autos,Core,Automobiles,Revenue,FY24-25,FY25,7427
+Nifty50,Mar-2026,Autos,Core,Automobiles,Revenue,FY25-26,FY25,7020
+Nifty50,Mar-2026,Autos,Core,Automobiles,Revenue,FY25-26,FY26,7436
+Nifty50,Mar-2024,Autos,Core,Automobiles,EBITDA,FY23-24,FY23,673
+Nifty50,Mar-2024,Autos,Core,Automobiles,EBITDA,FY23-24,FY24,1073
+Nifty50,Mar-2025,Autos,Core,Automobiles,EBITDA,FY24-25,FY24,1073
+Nifty50,Mar-2025,Autos,Core,Automobiles,EBITDA,FY24-25,FY25,1063
+Nifty50,Mar-2026,Autos,Core,Automobiles,EBITDA,FY25-26,FY25,1004
+Nifty50,Mar-2026,Autos,Core,Automobiles,EBITDA,FY25-26,FY26,802
+Nifty50,Mar-2024,Autos,Core,Automobiles,PAT,FY23-24,FY23,262
+Nifty50,Mar-2024,Autos,Core,Automobiles,PAT,FY23-24,FY24,661
+Nifty50,Mar-2025,Autos,Core,Automobiles,PAT,FY24-25,FY24,661
+Nifty50,Mar-2025,Autos,Core,Automobiles,PAT,FY24-25,FY25,575
+Nifty50,Mar-2026,Autos,Core,Automobiles,PAT,FY25-26,FY25,538
+Nifty50,Mar-2026,Autos,Core,Automobiles,PAT,FY25-26,FY26,420
+Nifty50,Mar-2024,Financials,Financials,Banks,Revenue,FY23-24,FY23,4939
+Nifty50,Mar-2024,Financials,Financials,Banks,Revenue,FY23-24,FY24,6057
+Nifty50,Mar-2025,Financials,Financials,Banks,Revenue,FY24-25,FY24,6057
+Nifty50,Mar-2025,Financials,Financials,Banks,Revenue,FY24-25,FY25,6562
+Nifty50,Mar-2026,Financials,Financials,Banks,Revenue,FY25-26,FY25,6295
+Nifty50,Mar-2026,Financials,Financials,Banks,Revenue,FY25-26,FY26,6804
+Nifty50,Mar-2024,Financials,Financials,Banks,EBITDA,FY23-24,FY23,
+Nifty50,Mar-2024,Financials,Financials,Banks,EBITDA,FY23-24,FY24,
+Nifty50,Mar-2025,Financials,Financials,Banks,EBITDA,FY24-25,FY24,
+Nifty50,Mar-2025,Financials,Financials,Banks,EBITDA,FY24-25,FY25,
+Nifty50,Mar-2026,Financials,Financials,Banks,EBITDA,FY25-26,FY25,
+Nifty50,Mar-2026,Financials,Financials,Banks,EBITDA,FY25-26,FY26,
+Nifty50,Mar-2024,Financials,Financials,Banks,PAT,FY23-24,FY23,1540
+Nifty50,Mar-2024,Financials,Financials,Banks,PAT,FY23-24,FY24,2102
+Nifty50,Mar-2025,Financials,Financials,Banks,PAT,FY24-25,FY24,2102
+Nifty50,Mar-2025,Financials,Financials,Banks,PAT,FY24-25,FY25,2308
+Nifty50,Mar-2026,Financials,Financials,Banks,PAT,FY25-26,FY25,2281
+Nifty50,Mar-2026,Financials,Financials,Banks,PAT,FY25-26,FY26,2395
+Nifty50,Mar-2024,Cement,Core,Cement,Revenue,FY23-24,FY23,889
+Nifty50,Mar-2024,Cement,Core,Cement,Revenue,FY23-24,FY24,954
+Nifty50,Mar-2025,Cement,Core,Cement,Revenue,FY24-25,FY24,954
+Nifty50,Mar-2025,Cement,Core,Cement,Revenue,FY24-25,FY25,1062
+Nifty50,Mar-2026,Cement,Core,Cement,Revenue,FY25-26,FY25,1062
+Nifty50,Mar-2026,Cement,Core,Cement,Revenue,FY25-26,FY26,1280
+Nifty50,Mar-2024,Cement,Core,Cement,EBITDA,FY23-24,FY23,138
+Nifty50,Mar-2024,Cement,Core,Cement,EBITDA,FY23-24,FY24,153
+Nifty50,Mar-2025,Cement,Core,Cement,EBITDA,FY24-25,FY24,153
+Nifty50,Mar-2025,Cement,Core,Cement,EBITDA,FY24-25,FY25,137
+Nifty50,Mar-2026,Cement,Core,Cement,EBITDA,FY25-26,FY25,137
+Nifty50,Mar-2026,Cement,Core,Cement,EBITDA,FY25-26,FY26,188
+Nifty50,Mar-2024,Cement,Core,Cement,PAT,FY23-24,FY23,69
+Nifty50,Mar-2024,Cement,Core,Cement,PAT,FY23-24,FY24,74
+Nifty50,Mar-2025,Cement,Core,Cement,PAT,FY24-25,FY24,74
+Nifty50,Mar-2025,Cement,Core,Cement,PAT,FY24-25,FY25,58
+Nifty50,Mar-2026,Cement,Core,Cement,PAT,FY25-26,FY25,58
+Nifty50,Mar-2026,Cement,Core,Cement,PAT,FY25-26,FY26,85
+Nifty50,Mar-2024,Materials,Core,Chemicals,Revenue,FY23-24,FY23,344
+Nifty50,Mar-2024,Materials,Core,Chemicals,Revenue,FY23-24,FY24,354
+Nifty50,Mar-2025,Materials,Core,Chemicals,Revenue,FY24-25,FY24,354
+Nifty50,Mar-2025,Materials,Core,Chemicals,Revenue,FY24-25,FY25,339
+Nifty50,Mar-2026,Materials,Core,Chemicals,Revenue,FY25-26,FY25,339
+Nifty50,Mar-2026,Materials,Core,Chemicals,Revenue,FY25-26,FY26,356
+Nifty50,Mar-2024,Materials,Core,Chemicals,EBITDA,FY23-24,FY23,63
+Nifty50,Mar-2024,Materials,Core,Chemicals,EBITDA,FY23-24,FY24,76
+Nifty50,Mar-2025,Materials,Core,Chemicals,EBITDA,FY24-25,FY24,76
+Nifty50,Mar-2025,Materials,Core,Chemicals,EBITDA,FY24-25,FY25,60
+Nifty50,Mar-2026,Materials,Core,Chemicals,EBITDA,FY25-26,FY25,60
+Nifty50,Mar-2026,Materials,Core,Chemicals,EBITDA,FY25-26,FY26,67
+Nifty50,Mar-2024,Materials,Core,Chemicals,PAT,FY23-24,FY23,39
+Nifty50,Mar-2024,Materials,Core,Chemicals,PAT,FY23-24,FY24,51
+Nifty50,Mar-2025,Materials,Core,Chemicals,PAT,FY24-25,FY24,51
+Nifty50,Mar-2025,Materials,Core,Chemicals,PAT,FY24-25,FY25,36
+Nifty50,Mar-2026,Materials,Core,Chemicals,PAT,FY25-26,FY25,36
+Nifty50,Mar-2026,Materials,Core,Chemicals,PAT,FY25-26,FY26,40
+Nifty50,Mar-2024,Communication,Core,Communication,Revenue,FY23-24,FY23,1391
+Nifty50,Mar-2024,Communication,Core,Communication,Revenue,FY23-24,FY24,1500
+Nifty50,Mar-2025,Communication,Core,Communication,Revenue,FY24-25,FY24,1500
+Nifty50,Mar-2025,Communication,Core,Communication,Revenue,FY24-25,FY25,1730
+Nifty50,Mar-2026,Communication,Core,Communication,Revenue,FY25-26,FY25,1730
+Nifty50,Mar-2026,Communication,Core,Communication,Revenue,FY25-26,FY26,2110
+Nifty50,Mar-2024,Communication,Core,Communication,EBITDA,FY23-24,FY23,713
+Nifty50,Mar-2024,Communication,Core,Communication,EBITDA,FY23-24,FY24,783
+Nifty50,Mar-2025,Communication,Core,Communication,EBITDA,FY24-25,FY24,783
+Nifty50,Mar-2025,Communication,Core,Communication,EBITDA,FY24-25,FY25,932
+Nifty50,Mar-2026,Communication,Core,Communication,EBITDA,FY25-26,FY25,932
+Nifty50,Mar-2026,Communication,Core,Communication,EBITDA,FY25-26,FY26,1197
+Nifty50,Mar-2024,Communication,Core,Communication,PAT,FY23-24,FY23,86
+Nifty50,Mar-2024,Communication,Core,Communication,PAT,FY23-24,FY24,124
+Nifty50,Mar-2025,Communication,Core,Communication,PAT,FY24-25,FY24,124
+Nifty50,Mar-2025,Communication,Core,Communication,PAT,FY24-25,FY25,171
+Nifty50,Mar-2026,Communication,Core,Communication,PAT,FY25-26,FY25,171
+Nifty50,Mar-2026,Communication,Core,Communication,PAT,FY25-26,FY26,263
+Nifty50,Mar-2024,Digital,Core,Digital,Revenue,FY23-24,FY23,
+Nifty50,Mar-2024,Digital,Core,Digital,Revenue,FY23-24,FY24,
+Nifty50,Mar-2025,Digital,Core,Digital,Revenue,FY24-25,FY24,121
+Nifty50,Mar-2025,Digital,Core,Digital,Revenue,FY24-25,FY25,202
+Nifty50,Mar-2026,Digital,Core,Digital,Revenue,FY25-26,FY25,202
+Nifty50,Mar-2026,Digital,Core,Digital,Revenue,FY25-26,FY26,544
+Nifty50,Mar-2024,Digital,Core,Digital,EBITDA,FY23-24,FY23,
+Nifty50,Mar-2024,Digital,Core,Digital,EBITDA,FY23-24,FY24,
+Nifty50,Mar-2025,Digital,Core,Digital,EBITDA,FY24-25,FY24,0
+Nifty50,Mar-2025,Digital,Core,Digital,EBITDA,FY24-25,FY25,6
+Nifty50,Mar-2026,Digital,Core,Digital,EBITDA,FY25-26,FY25,6
+Nifty50,Mar-2026,Digital,Core,Digital,EBITDA,FY25-26,FY26,12
+Nifty50,Mar-2024,Digital,Core,Digital,PAT,FY23-24,FY23,
+Nifty50,Mar-2024,Digital,Core,Digital,PAT,FY23-24,FY24,
+Nifty50,Mar-2025,Digital,Core,Digital,PAT,FY24-25,FY24,3
+Nifty50,Mar-2025,Digital,Core,Digital,PAT,FY24-25,FY25,4
+Nifty50,Mar-2026,Digital,Core,Digital,PAT,FY25-26,FY25,4
+Nifty50,Mar-2026,Digital,Core,Digital,PAT,FY25-26,FY26,2
+Nifty50,Mar-2024,Discretionary,Core,Discretionary,Revenue,FY23-24,FY23,356
+Nifty50,Mar-2024,Discretionary,Core,Discretionary,Revenue,FY23-24,FY24,430
+Nifty50,Mar-2025,Discretionary,Core,Discretionary,Revenue,FY24-25,FY24,549
+Nifty50,Mar-2025,Discretionary,Core,Discretionary,Revenue,FY24-25,FY25,687
+Nifty50,Mar-2026,Discretionary,Core,Discretionary,Revenue,FY25-26,FY25,687
+Nifty50,Mar-2026,Discretionary,Core,Discretionary,Revenue,FY25-26,FY26,871
+Nifty50,Mar-2024,Discretionary,Core,Discretionary,EBITDA,FY23-24,FY23,48
+Nifty50,Mar-2024,Discretionary,Core,Discretionary,EBITDA,FY23-24,FY24,50
+Nifty50,Mar-2025,Discretionary,Core,Discretionary,EBITDA,FY24-25,FY24,69
+Nifty50,Mar-2025,Discretionary,Core,Discretionary,EBITDA,FY24-25,FY25,80
+Nifty50,Mar-2026,Discretionary,Core,Discretionary,EBITDA,FY25-26,FY25,80
+Nifty50,Mar-2026,Discretionary,Core,Discretionary,EBITDA,FY25-26,FY26,109
+Nifty50,Mar-2024,Discretionary,Core,Discretionary,PAT,FY23-24,FY23,33
+Nifty50,Mar-2024,Discretionary,Core,Discretionary,PAT,FY23-24,FY24,34
+Nifty50,Mar-2025,Discretionary,Core,Discretionary,PAT,FY24-25,FY24,43
+Nifty50,Mar-2025,Discretionary,Core,Discretionary,PAT,FY24-25,FY25,46
+Nifty50,Mar-2026,Discretionary,Core,Discretionary,PAT,FY25-26,FY25,46
+Nifty50,Mar-2026,Discretionary,Core,Discretionary,PAT,FY25-26,FY26,63
+Nifty50,Mar-2024,Energy,Commodities,Energy,Revenue,FY23-24,FY23,11610
+Nifty50,Mar-2024,Energy,Commodities,Energy,Revenue,FY23-24,FY24,11698
+Nifty50,Mar-2025,Energy,Commodities,Energy,Revenue,FY24-25,FY24,11698
+Nifty50,Mar-2025,Energy,Commodities,Energy,Revenue,FY24-25,FY25,12717
+Nifty50,Mar-2026,Energy,Commodities,Energy,Revenue,FY25-26,FY25,12717
+Nifty50,Mar-2026,Energy,Commodities,Energy,Revenue,FY25-26,FY26,13581
+Nifty50,Mar-2024,Energy,Commodities,Energy,EBITDA,FY23-24,FY23,2588
+Nifty50,Mar-2024,Energy,Commodities,Energy,EBITDA,FY23-24,FY24,2790
+Nifty50,Mar-2025,Energy,Commodities,Energy,EBITDA,FY24-25,FY24,2790
+Nifty50,Mar-2025,Energy,Commodities,Energy,EBITDA,FY24-25,FY25,2793
+Nifty50,Mar-2026,Energy,Commodities,Energy,EBITDA,FY25-26,FY25,2793
+Nifty50,Mar-2026,Energy,Commodities,Energy,EBITDA,FY25-26,FY26,2848
+Nifty50,Mar-2024,Energy,Commodities,Energy,PAT,FY23-24,FY23,1415
+Nifty50,Mar-2024,Energy,Commodities,Energy,PAT,FY23-24,FY24,1513
+Nifty50,Mar-2025,Energy,Commodities,Energy,PAT,FY24-25,FY24,1513
+Nifty50,Mar-2025,Energy,Commodities,Energy,PAT,FY24-25,FY25,1440
+Nifty50,Mar-2026,Energy,Commodities,Energy,PAT,FY25-26,FY25,1440
+Nifty50,Mar-2026,Energy,Commodities,Energy,PAT,FY25-26,FY26,1497
+Nifty50,Mar-2024,Healthcare,Core,Health Care,Revenue,FY23-24,FY23,1146
+Nifty50,Mar-2024,Healthcare,Core,Health Care,Revenue,FY23-24,FY24,1280
+Nifty50,Mar-2025,Healthcare,Core,Health Care,Revenue,FY24-25,FY24,1202
+Nifty50,Mar-2025,Healthcare,Core,Health Care,Revenue,FY24-25,FY25,1335
+Nifty50,Mar-2026,Healthcare,Core,Health Care,Revenue,FY25-26,FY25,1404
+Nifty50,Mar-2026,Healthcare,Core,Health Care,Revenue,FY25-26,FY26,1530
+Nifty50,Mar-2024,Healthcare,Core,Health Care,EBITDA,FY23-24,FY23,282
+Nifty50,Mar-2024,Healthcare,Core,Health Care,EBITDA,FY23-24,FY24,321
+Nifty50,Mar-2025,Healthcare,Core,Health Care,EBITDA,FY24-25,FY24,299
+Nifty50,Mar-2025,Healthcare,Core,Health Care,EBITDA,FY24-25,FY25,341
+Nifty50,Mar-2026,Healthcare,Core,Health Care,EBITDA,FY25-26,FY25,360
+Nifty50,Mar-2026,Healthcare,Core,Health Care,EBITDA,FY25-26,FY26,355
+Nifty50,Mar-2024,Healthcare,Core,Health Care,PAT,FY23-24,FY23,188
+Nifty50,Mar-2024,Healthcare,Core,Health Care,PAT,FY23-24,FY24,219
+Nifty50,Mar-2025,Healthcare,Core,Health Care,PAT,FY24-25,FY24,203
+Nifty50,Mar-2025,Healthcare,Core,Health Care,PAT,FY24-25,FY25,228
+Nifty50,Mar-2026,Healthcare,Core,Health Care,PAT,FY25-26,FY25,239
+Nifty50,Mar-2026,Healthcare,Core,Health Care,PAT,FY25-26,FY26,231
+Nifty50,Mar-2024,Industrials,Core,Industrials,Revenue,FY23-24,FY23,2395
+Nifty50,Mar-2024,Industrials,Core,Industrials,Revenue,FY23-24,FY24,2511
+Nifty50,Mar-2025,Industrials,Core,Industrials,Revenue,FY24-25,FY24,2709
+Nifty50,Mar-2025,Industrials,Core,Industrials,Revenue,FY24-25,FY25,3039
+Nifty50,Mar-2026,Industrials,Core,Industrials,Revenue,FY25-26,FY25,3039
+Nifty50,Mar-2026,Industrials,Core,Industrials,Revenue,FY25-26,FY26,3339
+Nifty50,Mar-2024,Industrials,Core,Industrials,EBITDA,FY23-24,FY23,226
+Nifty50,Mar-2024,Industrials,Core,Industrials,EBITDA,FY23-24,FY24,264
+Nifty50,Mar-2025,Industrials,Core,Industrials,EBITDA,FY24-25,FY24,314
+Nifty50,Mar-2025,Industrials,Core,Industrials,EBITDA,FY24-25,FY25,358
+Nifty50,Mar-2026,Industrials,Core,Industrials,EBITDA,FY25-26,FY25,358
+Nifty50,Mar-2026,Industrials,Core,Industrials,EBITDA,FY25-26,FY26,391
+Nifty50,Mar-2024,Industrials,Core,Industrials,PAT,FY23-24,FY23,119
+Nifty50,Mar-2024,Industrials,Core,Industrials,PAT,FY23-24,FY24,153
+Nifty50,Mar-2025,Industrials,Core,Industrials,PAT,FY24-25,FY24,193
+Nifty50,Mar-2025,Industrials,Core,Industrials,PAT,FY24-25,FY25,255
+Nifty50,Mar-2026,Industrials,Core,Industrials,PAT,FY25-26,FY25,255
+Nifty50,Mar-2026,Industrials,Core,Industrials,PAT,FY25-26,FY26,270
+Nifty50,Mar-2024,Financials,Financials,Insurance,Revenue,FY23-24,FY23,1433
+Nifty50,Mar-2024,Financials,Financials,Insurance,Revenue,FY23-24,FY24,1883
+Nifty50,Mar-2025,Financials,Financials,Insurance,Revenue,FY24-25,FY24,1883
+Nifty50,Mar-2025,Financials,Financials,Insurance,Revenue,FY24-25,FY25,1797
+Nifty50,Mar-2026,Financials,Financials,Insurance,Revenue,FY25-26,FY25,1797
+Nifty50,Mar-2026,Financials,Financials,Insurance,Revenue,FY25-26,FY26,1985
+Nifty50,Mar-2024,Financials,Financials,Insurance,EBITDA,FY23-24,FY23,
+Nifty50,Mar-2024,Financials,Financials,Insurance,EBITDA,FY23-24,FY24,
+Nifty50,Mar-2025,Financials,Financials,Insurance,EBITDA,FY24-25,FY24,
+Nifty50,Mar-2025,Financials,Financials,Insurance,EBITDA,FY24-25,FY25,
+Nifty50,Mar-2026,Financials,Financials,Insurance,EBITDA,FY25-26,FY25,
+Nifty50,Mar-2026,Financials,Financials,Insurance,EBITDA,FY25-26,FY26,
+Nifty50,Mar-2024,Financials,Financials,Insurance,PAT,FY23-24,FY23,31
+Nifty50,Mar-2024,Financials,Financials,Insurance,PAT,FY23-24,FY24,35
+Nifty50,Mar-2025,Financials,Financials,Insurance,PAT,FY24-25,FY24,35
+Nifty50,Mar-2025,Financials,Financials,Insurance,PAT,FY24-25,FY25,42
+Nifty50,Mar-2026,Financials,Financials,Insurance,PAT,FY25-26,FY25,42
+Nifty50,Mar-2026,Financials,Financials,Insurance,PAT,FY25-26,FY26,44
+Nifty50,Mar-2024,IT,Core,IT,Revenue,FY23-24,FY23,6503
+Nifty50,Mar-2024,IT,Core,IT,Revenue,FY23-24,FY24,6817
+Nifty50,Mar-2025,IT,Core,IT,Revenue,FY24-25,FY24,6461
+Nifty50,Mar-2025,IT,Core,IT,Revenue,FY24-25,FY25,6774
+Nifty50,Mar-2026,IT,Core,IT,Revenue,FY25-26,FY25,6774
+Nifty50,Mar-2026,IT,Core,IT,Revenue,FY25-26,FY26,7247
+Nifty50,Mar-2024,IT,Core,IT,EBITDA,FY23-24,FY23,1479
+Nifty50,Mar-2024,IT,Core,IT,EBITDA,FY23-24,FY24,1523
+Nifty50,Mar-2025,IT,Core,IT,EBITDA,FY24-25,FY24,1459
+Nifty50,Mar-2025,IT,Core,IT,EBITDA,FY24-25,FY25,1572
+Nifty50,Mar-2026,IT,Core,IT,EBITDA,FY25-26,FY25,1572
+Nifty50,Mar-2026,IT,Core,IT,EBITDA,FY25-26,FY26,1616
+Nifty50,Mar-2024,IT,Core,IT,PAT,FY23-24,FY23,1012
+Nifty50,Mar-2024,IT,Core,IT,PAT,FY23-24,FY24,1058
+Nifty50,Mar-2025,IT,Core,IT,PAT,FY24-25,FY24,1014
+Nifty50,Mar-2025,IT,Core,IT,PAT,FY24-25,FY25,1083
+Nifty50,Mar-2026,IT,Core,IT,PAT,FY25-26,FY25,1083
+Nifty50,Mar-2026,IT,Core,IT,PAT,FY25-26,FY26,1169
+Nifty50,Mar-2024,Metals,Commodities,Metals,Revenue,FY23-24,FY23,6308
+Nifty50,Mar-2024,Metals,Commodities,Metals,Revenue,FY23-24,FY24,6183
+Nifty50,Mar-2025,Metals,Commodities,Metals,Revenue,FY24-25,FY24,6183
+Nifty50,Mar-2025,Metals,Commodities,Metals,Revenue,FY24-25,FY25,6242
+Nifty50,Mar-2026,Metals,Commodities,Metals,Revenue,FY25-26,FY25,6242
+Nifty50,Mar-2026,Metals,Commodities,Metals,Revenue,FY25-26,FY26,6907
+Nifty50,Mar-2024,Metals,Commodities,Metals,EBITDA,FY23-24,FY23,755
+Nifty50,Mar-2024,Metals,Commodities,Metals,EBITDA,FY23-24,FY24,748
+Nifty50,Mar-2025,Metals,Commodities,Metals,EBITDA,FY24-25,FY24,748
+Nifty50,Mar-2025,Metals,Commodities,Metals,EBITDA,FY24-25,FY25,803
+Nifty50,Mar-2026,Metals,Commodities,Metals,EBITDA,FY25-26,FY25,803
+Nifty50,Mar-2026,Metals,Commodities,Metals,EBITDA,FY25-26,FY26,1002
+Nifty50,Mar-2024,Metals,Commodities,Metals,PAT,FY23-24,FY23,234
+Nifty50,Mar-2024,Metals,Commodities,Metals,PAT,FY23-24,FY24,193
+Nifty50,Mar-2025,Metals,Commodities,Metals,PAT,FY24-25,FY24,193
+Nifty50,Mar-2025,Metals,Commodities,Metals,PAT,FY24-25,FY25,241
+Nifty50,Mar-2026,Metals,Commodities,Metals,PAT,FY25-26,FY25,241
+Nifty50,Mar-2026,Metals,Commodities,Metals,PAT,FY25-26,FY26,365
+Nifty50,Mar-2024,Financials,Financials,NBFC,Revenue,FY23-24,FY23,1156
+Nifty50,Mar-2024,Financials,Financials,NBFC,Revenue,FY23-24,FY24,1483
+Nifty50,Mar-2025,Financials,Financials,NBFC,Revenue,FY24-25,FY24,1502
+Nifty50,Mar-2025,Financials,Financials,NBFC,Revenue,FY24-25,FY25,1779
+Nifty50,Mar-2026,Financials,Financials,NBFC,Revenue,FY25-26,FY25,1779
+Nifty50,Mar-2026,Financials,Financials,NBFC,Revenue,FY25-26,FY26,2053
+Nifty50,Mar-2024,Financials,Financials,NBFC,EBITDA,FY23-24,FY23,795
+Nifty50,Mar-2024,Financials,Financials,NBFC,EBITDA,FY23-24,FY24,1044
+Nifty50,Mar-2025,Financials,Financials,NBFC,EBITDA,FY24-25,FY24,1059
+Nifty50,Mar-2025,Financials,Financials,NBFC,EBITDA,FY24-25,FY25,1285
+Nifty50,Mar-2026,Financials,Financials,NBFC,EBITDA,FY25-26,FY25,1285
+Nifty50,Mar-2026,Financials,Financials,NBFC,EBITDA,FY25-26,FY26,1503
+Nifty50,Mar-2024,Financials,Financials,NBFC,PAT,FY23-24,FY23,239
+Nifty50,Mar-2024,Financials,Financials,NBFC,PAT,FY23-24,FY24,298
+Nifty50,Mar-2025,Financials,Financials,NBFC,PAT,FY24-25,FY24,314
+Nifty50,Mar-2025,Financials,Financials,NBFC,PAT,FY24-25,FY25,369
+Nifty50,Mar-2026,Financials,Financials,NBFC,PAT,FY25-26,FY25,369
+Nifty50,Mar-2026,Financials,Financials,NBFC,PAT,FY25-26,FY26,405
+Nifty50,Mar-2024,Energy,Commodities,OMCs,Revenue,FY23-24,FY23,4731
+Nifty50,Mar-2024,Energy,Commodities,OMCs,Revenue,FY23-24,FY24,4479
+Nifty50,Mar-2025,Energy,Commodities,OMCs,Revenue,FY24-25,FY24,
+Nifty50,Mar-2025,Energy,Commodities,OMCs,Revenue,FY24-25,FY25,
+Nifty50,Mar-2026,Energy,Commodities,OMCs,Revenue,FY25-26,FY25,
+Nifty50,Mar-2026,Energy,Commodities,OMCs,Revenue,FY25-26,FY26,
+Nifty50,Mar-2024,Energy,Commodities,OMCs,EBITDA,FY23-24,FY23,125
+Nifty50,Mar-2024,Energy,Commodities,OMCs,EBITDA,FY23-24,FY24,442
+Nifty50,Mar-2025,Energy,Commodities,OMCs,EBITDA,FY24-25,FY24,
+Nifty50,Mar-2025,Energy,Commodities,OMCs,EBITDA,FY24-25,FY25,
+Nifty50,Mar-2026,Energy,Commodities,OMCs,EBITDA,FY25-26,FY25,
+Nifty50,Mar-2026,Energy,Commodities,OMCs,EBITDA,FY25-26,FY26,
+Nifty50,Mar-2024,Energy,Commodities,OMCs,PAT,FY23-24,FY23,37
+Nifty50,Mar-2024,Energy,Commodities,OMCs,PAT,FY23-24,FY24,279
+Nifty50,Mar-2025,Energy,Commodities,OMCs,PAT,FY24-25,FY24,
+Nifty50,Mar-2025,Energy,Commodities,OMCs,PAT,FY24-25,FY25,
+Nifty50,Mar-2026,Energy,Commodities,OMCs,PAT,FY25-26,FY25,
+Nifty50,Mar-2026,Energy,Commodities,OMCs,PAT,FY25-26,FY26,
+Nifty50,Mar-2024,Real Estate,Financials,Real Estate,Revenue,FY23-24,FY23,
+Nifty50,Mar-2024,Real Estate,Financials,Real Estate,Revenue,FY23-24,FY24,
+Nifty50,Mar-2025,Real Estate,Financials,Real Estate,Revenue,FY24-25,FY24,
+Nifty50,Mar-2025,Real Estate,Financials,Real Estate,Revenue,FY24-25,FY25,
+Nifty50,Mar-2026,Real Estate,Financials,Real Estate,Revenue,FY25-26,FY25,
+Nifty50,Mar-2026,Real Estate,Financials,Real Estate,Revenue,FY25-26,FY26,
+Nifty50,Mar-2024,Real Estate,Financials,Real Estate,EBITDA,FY23-24,FY23,
+Nifty50,Mar-2024,Real Estate,Financials,Real Estate,EBITDA,FY23-24,FY24,
+Nifty50,Mar-2025,Real Estate,Financials,Real Estate,EBITDA,FY24-25,FY24,
+Nifty50,Mar-2025,Real Estate,Financials,Real Estate,EBITDA,FY24-25,FY25,
+Nifty50,Mar-2026,Real Estate,Financials,Real Estate,EBITDA,FY25-26,FY25,
+Nifty50,Mar-2026,Real Estate,Financials,Real Estate,EBITDA,FY25-26,FY26,
+Nifty50,Mar-2024,Real Estate,Financials,Real Estate,PAT,FY23-24,FY23,
+Nifty50,Mar-2024,Real Estate,Financials,Real Estate,PAT,FY23-24,FY24,
+Nifty50,Mar-2025,Real Estate,Financials,Real Estate,PAT,FY24-25,FY24,
+Nifty50,Mar-2025,Real Estate,Financials,Real Estate,PAT,FY24-25,FY25,
+Nifty50,Mar-2026,Real Estate,Financials,Real Estate,PAT,FY25-26,FY25,
+Nifty50,Mar-2026,Real Estate,Financials,Real Estate,PAT,FY25-26,FY26,
+Nifty50,Mar-2024,Staples,Core,Staples,Revenue,FY23-24,FY23,1596
+Nifty50,Mar-2024,Staples,Core,Staples,Revenue,FY23-24,FY24,1601
+Nifty50,Mar-2025,Staples,Core,Staples,Revenue,FY24-25,FY24,1436
+Nifty50,Mar-2025,Staples,Core,Staples,Revenue,FY24-25,FY25,1528
+Nifty50,Mar-2026,Staples,Core,Staples,Revenue,FY25-26,FY25,1729
+Nifty50,Mar-2026,Staples,Core,Staples,Revenue,FY25-26,FY26,1853
+Nifty50,Mar-2024,Staples,Core,Staples,EBITDA,FY23-24,FY23,445
+Nifty50,Mar-2024,Staples,Core,Staples,EBITDA,FY23-24,FY24,457
+Nifty50,Mar-2025,Staples,Core,Staples,EBITDA,FY24-25,FY24,425
+Nifty50,Mar-2025,Staples,Core,Staples,EBITDA,FY24-25,FY25,436
+Nifty50,Mar-2026,Staples,Core,Staples,EBITDA,FY25-26,FY25,484
+Nifty50,Mar-2026,Staples,Core,Staples,EBITDA,FY25-26,FY26,506
+Nifty50,Mar-2024,Staples,Core,Staples,PAT,FY23-24,FY23,322
+Nifty50,Mar-2024,Staples,Core,Staples,PAT,FY23-24,FY24,331
+Nifty50,Mar-2025,Staples,Core,Staples,PAT,FY24-25,FY24,310
+Nifty50,Mar-2025,Staples,Core,Staples,PAT,FY24-25,FY25,306
+Nifty50,Mar-2026,Staples,Core,Staples,PAT,FY25-26,FY25,337
+Nifty50,Mar-2026,Staples,Core,Staples,PAT,FY25-26,FY26,361
+Nifty50,Mar-2024,Industrials,Core,Transport & Logistics,Revenue,FY23-24,FY23,209
+Nifty50,Mar-2024,Industrials,Core,Transport & Logistics,Revenue,FY23-24,FY24,267
+Nifty50,Mar-2025,Industrials,Core,Transport & Logistics,Revenue,FY24-25,FY24,267
+Nifty50,Mar-2025,Industrials,Core,Transport & Logistics,Revenue,FY24-25,FY25,305
+Nifty50,Mar-2026,Industrials,Core,Transport & Logistics,Revenue,FY25-26,FY25,1113
+Nifty50,Mar-2026,Industrials,Core,Transport & Logistics,Revenue,FY25-26,FY26,1237
+Nifty50,Mar-2024,Industrials,Core,Transport & Logistics,EBITDA,FY23-24,FY23,128
+Nifty50,Mar-2024,Industrials,Core,Transport & Logistics,EBITDA,FY23-24,FY24,159
+Nifty50,Mar-2025,Industrials,Core,Transport & Logistics,EBITDA,FY24-25,FY24,159
+Nifty50,Mar-2025,Industrials,Core,Transport & Logistics,EBITDA,FY24-25,FY25,190
+Nifty50,Mar-2026,Industrials,Core,Transport & Logistics,EBITDA,FY25-26,FY25,387
+Nifty50,Mar-2026,Industrials,Core,Transport & Logistics,EBITDA,FY25-26,FY26,438
+Nifty50,Mar-2024,Industrials,Core,Transport & Logistics,PAT,FY23-24,FY23,43
+Nifty50,Mar-2024,Industrials,Core,Transport & Logistics,PAT,FY23-24,FY24,77
+Nifty50,Mar-2025,Industrials,Core,Transport & Logistics,PAT,FY24-25,FY24,77
+Nifty50,Mar-2025,Industrials,Core,Transport & Logistics,PAT,FY24-25,FY25,107
+Nifty50,Mar-2026,Industrials,Core,Transport & Logistics,PAT,FY25-26,FY25,168
+Nifty50,Mar-2026,Industrials,Core,Transport & Logistics,PAT,FY25-26,FY26,95
+Nifty50,Mar-2024,Utilities,Core,Utilities,Revenue,FY23-24,FY23,2180
+Nifty50,Mar-2024,Utilities,Core,Utilities,Revenue,FY23-24,FY24,2208
+Nifty50,Mar-2025,Utilities,Core,Utilities,Revenue,FY24-25,FY24,2208
+Nifty50,Mar-2025,Utilities,Core,Utilities,Revenue,FY24-25,FY25,2302
+Nifty50,Mar-2026,Utilities,Core,Utilities,Revenue,FY25-26,FY25,2302
+Nifty50,Mar-2026,Utilities,Core,Utilities,Revenue,FY25-26,FY26,2287
+Nifty50,Mar-2024,Utilities,Core,Utilities,EBITDA,FY23-24,FY23,861
+Nifty50,Mar-2024,Utilities,Core,Utilities,EBITDA,FY23-24,FY24,887
+Nifty50,Mar-2025,Utilities,Core,Utilities,EBITDA,FY24-25,FY24,887
+Nifty50,Mar-2025,Utilities,Core,Utilities,EBITDA,FY24-25,FY25,928
+Nifty50,Mar-2026,Utilities,Core,Utilities,EBITDA,FY25-26,FY25,928
+Nifty50,Mar-2026,Utilities,Core,Utilities,EBITDA,FY25-26,FY26,959
+Nifty50,Mar-2024,Utilities,Core,Utilities,PAT,FY23-24,FY23,324
+Nifty50,Mar-2024,Utilities,Core,Utilities,PAT,FY23-24,FY24,365
+Nifty50,Mar-2025,Utilities,Core,Utilities,PAT,FY24-25,FY24,365
+Nifty50,Mar-2025,Utilities,Core,Utilities,PAT,FY24-25,FY25,390
+Nifty50,Mar-2026,Utilities,Core,Utilities,PAT,FY25-26,FY25,390
+Nifty50,Mar-2026,Utilities,Core,Utilities,PAT,FY25-26,FY26,431
+Nifty50,Mar-2024,Utilities,Core,Utility Equipment,Revenue,FY23-24,FY23,
+Nifty50,Mar-2024,Utilities,Core,Utility Equipment,Revenue,FY23-24,FY24,
+Nifty50,Mar-2025,Utilities,Core,Utility Equipment,Revenue,FY24-25,FY24,
+Nifty50,Mar-2025,Utilities,Core,Utility Equipment,Revenue,FY24-25,FY25,
+Nifty50,Mar-2026,Utilities,Core,Utility Equipment,Revenue,FY25-26,FY25,
+Nifty50,Mar-2026,Utilities,Core,Utility Equipment,Revenue,FY25-26,FY26,
+Nifty50,Mar-2024,Utilities,Core,Utility Equipment,EBITDA,FY23-24,FY23,
+Nifty50,Mar-2024,Utilities,Core,Utility Equipment,EBITDA,FY23-24,FY24,
+Nifty50,Mar-2025,Utilities,Core,Utility Equipment,EBITDA,FY24-25,FY24,
+Nifty50,Mar-2025,Utilities,Core,Utility Equipment,EBITDA,FY24-25,FY25,
+Nifty50,Mar-2026,Utilities,Core,Utility Equipment,EBITDA,FY25-26,FY25,
+Nifty50,Mar-2026,Utilities,Core,Utility Equipment,EBITDA,FY25-26,FY26,
+Nifty50,Mar-2024,Utilities,Core,Utility Equipment,PAT,FY23-24,FY23,
+Nifty50,Mar-2024,Utilities,Core,Utility Equipment,PAT,FY23-24,FY24,
+Nifty50,Mar-2025,Utilities,Core,Utility Equipment,PAT,FY24-25,FY24,
+Nifty50,Mar-2025,Utilities,Core,Utility Equipment,PAT,FY24-25,FY25,
+Nifty50,Mar-2026,Utilities,Core,Utility Equipment,PAT,FY25-26,FY25,
+Nifty50,Mar-2026,Utilities,Core,Utility Equipment,PAT,FY25-26,FY26,
