@@ -1,0 +1,35 @@
+subsector              file FY26-29 (bn)  |  Sai prev FY26-29
+Automobiles               420    549    722    841 |    420    549    722    841
+Banks                    2395   2774   3214   3695 |   2395   2773   3214   3694
+Cement                     85    130    149    165 |     85    127    143    166
+Chemicals                  40     51     58     65 |     40     51     58     65
+Communication             263    381    508    613 |    263    381    508    613
+Digital                     2     11     28     54 |      2     10     29     54
+Discretionary              63     91    105    126 |     63     91    105    126
+Energy                   1497   1867   1803   1894 |   1497   1870   1811   1904
+Health Care               231    245    310    359 |    231    245    310    359
+Industrials               270    279    331    382 |    270    279    331    382
+Insurance                  44     52     59     67 |     44     52     59     67
+IT                       1169   1264   1327   1404 |   1042   1131   1191   1263
+Metals                    365    603    628    684 |    365    603    626    682
+NBFC                      405    543    653    807 |    429    578    693    854
+Staples                   361    352    397    440 |    361    352    397    440
+Transport & Logistics      95    171    256    297 |     95    171    256    297
+Utilities                 431    431    449    486 |    431    429    449    486
+TOTAL [8136, 9794, 10998, 12381] [8033, 9692, 10902, 12293]
+missing ADE ['50129', '', '', '']
+----- free float vs full -----
+names used 48
+TOTAL        full  21.4  12.4  12.7 | ff  20.5  14.8  13.9 | gap  -0.9  +2.4  +1.2
+Financials   full   6.6   5.8   5.9 | ff   8.5   7.9   7.7 | gap  +1.9  +2.2  +1.8
+Commodities  full   7.6  -0.4   1.4 | ff   5.6   0.3   1.2 | gap  -2.0  +0.7  -0.1
+Core         full   7.2   7.1   5.4 | ff   6.4   6.6   5.0 | gap  -0.7  -0.4  -0.4
+Financials share full 35.7% ff 47.2%
+Commodities share full 23.4% ff 17.5%
+Core share full 40.9% ff 35.3%
+ONGC Energy ff 20% FY26 356 FY27 564 chg 208
+RELIANCE Energy ff 43% FY26 831 FY27 955 chg 125
+HNDL Metals ff 59% FY26 159 FY27 260 chg 101
+JSTL Metals ff 36% FY26 91 FY27 170 chg 79
+TATA Metals ff 61% FY26 115 FY27 173 chg 58
+COAL Energy ff 29% FY26 310 FY27 348 chg 38
