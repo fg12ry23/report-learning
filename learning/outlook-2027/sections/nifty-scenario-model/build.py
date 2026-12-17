@@ -107,64 +107,84 @@ for c in range(2, 33): ws.column_dimensions[CL(c)].width = 8
 for c in (28, 32): ws.column_dimensions[CL(c)].width = 30
 ws.freeze_panes = "B4"
 
-# ---------------- Scenarios (v2: real-year anchors for big sectors, plain stories for the rest)
+# ---------------- Scenarios (v4: macro bull/bear, pp vs consensus, FY28 and FY29 separately)
 ws = wb.create_sheet("Scenarios")
-ws["A1"] = "FY28 scenarios by sector. Each bull/bear growth rate is something the sector actually did in a past year, or its long-run median/25th percentile. Yellow = inputs."; ws["A1"].font = B
-ws["A2"] = "The scenario is a one-year shift in FY28; FY29 then grows at the baseline rate, so the FY28 gain or loss carries into FY29 EPS."
-R0 = 4
-cols = ["Sector", "Share of Nifty PAT (FY27E)", "Consensus FY28E growth", "Bull FY28 growth", "Bull: what happens", "Base FY28 growth", "Bear FY28 growth", "Bear: what happens",
-        "Bull vs consensus (pp of Nifty growth)", "Bear vs consensus (pp of Nifty growth)", "Bull: Nifty EPS points", "Bear: Nifty EPS points"]
+ws["A1"] = "Macro scenarios and sector adjustments: pp added to (or taken from) each sector's consensus PAT growth. Yellow = inputs. Base = consensus (0)."; ws["A1"].font = B
+MAC = [("Driver", "Bull", "Bear"),
+ ("Crude and input costs", "Fall and stay low", "Rise; costs run ahead of selling prices"),
+ ("Interest rates", "RBI cuts; loans get cheaper", "RBI hikes further"),
+ ("Domestic demand", "Above trend; consumption broadens", "Below trend; urban demand weak"),
+ ("Government capex", "Rises", "Cut to meet fiscal targets"),
+ ("Global demand", "US and China recover", "Global slowdown")]
+for i, row in enumerate(MAC):
+    for j, v in enumerate(row):
+        c = ws.cell(3 + i, 1 + j, v); c.alignment = WR
+        if i == 0: c.font = B; c.fill = HDR
+        elif j: c.font = BLUE; c.fill = INP
+R0 = 10
+cols = ["Sector", "Weight FY28 (FY27E PAT share)", "Weight FY29 (FY28E PAT share)", "Consensus FY28E", "Consensus FY29E",
+        "Bull FY28", "Bull FY29", "Base FY28", "Base FY29", "Bear FY28", "Bear FY29",
+        "Why (bull)", "Why (bear)",
+        "Impact bull FY28", "Impact bull FY29", "Impact base FY28", "Impact base FY29", "Impact bear FY28", "Impact bear FY29"]
 for j, h in enumerate(cols, 1):
     c = ws.cell(R0, j, h); c.font = B; c.fill = HDR; c.alignment = WR
-# (bull growth %, bull story, bear growth %, bear story); None = stays at consensus
+# (bull28, bull29, bear28, bear29, why bull, why bear) in pp vs consensus
 P = {
-"Financials": (30, "Credit grows fast and bad loans stay low, as in FY24, when NSE200 financials' profit rose 30%.",
-               9, "Lending margins stay squeezed and unsecured-loan stress lingers, so growth stays at FY26's pace (9% for NSE200 financials)."),
-"Energy": (10, "Crude stays firm and oil producers hold their profits; the sector grows at its usual rate (long-run median, 10%).",
-           -5, "Crude and refining margins are both weak; growth is at the sector's usual bad-year level (25th percentile, -5%)."),
-"IT": (16, "Clients step up spending, as in FY22, when IT profits rose 16%.",
-       4, "Clients keep holding back, as in FY18, IT's weakest year in the table (4%)."),
-"Metals": (10, "Steel prices hold and coking coal stays cheap, as in FY25 (metals profit +10%).",
-           -10, "Chinese exports push steel prices down, as in FY24 (metals profit -10%)."),
-"Autos": (None, "Consensus already assumes a strong rebound; hard to see more.",
-          7, "The expected rebound does not come through and autos grow at their long-run median (7%)."),
-"Industrials": (None, "Consensus 30% is already above the sector's usual range.",
-                6, "With government capex flat, order execution slows and growth falls to the sector's long-run median (6%)."),
-"Utilities": (None, "A hot summer and strong industrial demand lift power use.", None, "A mild summer and weak demand, as in FY25, when utilities' profit barely moved (-1%)."),
-"Communication": (None, "Another round of tariff increases.", None, "No tariff increase, so growth comes only from more users and more data."),
-"Staples": (None, "Rural demand improves and input costs ease, so volumes and margins rise together.", None, "Demand stays where it is and profits grow 3-10%, as in FY24-26."),
-"Healthcare": (None, "US generics prices hold and the domestic market grows steadily.", None, "US price erosion returns; growth slowed to 7% in FY26."),
-"Cement": (None, "Housing and roads keep demand strong and prices hold.", None, "New capacity leads to a price war."),
-"Discretionary": (None, "Urban spending recovers on the back of income tax cuts.", None, "Urban spending stays weak."),
-"Materials": (None, "Chinese competition in chemicals eases.", None, "Chinese dumping continues."),
-"Digital": (None, "Too small to move the index.", None, ""),
-"Real Estate": (None, "Not in Nifty 50.", None, ""),
+"Financials": (2, 3, -3, -4, "Rate cuts revive loan demand and bad loans stay low; loan growth builds into the second year.",
+               "Hikes slow lending and push up bad loans, mostly in unsecured loans; bad loans usually peak a year later."),
+"Energy": (-2, -2, 2, 2, "Lower crude cuts oil and gas producers' earnings; better refining only partly offsets it.",
+           "Higher crude lifts oil and gas producers' earnings."),
+"IT": (3, 4, -2, -3, "US clients spend again; new deals turn into revenue over the following year.",
+       "A global slowdown makes clients cut discretionary projects, and the hit grows as deals dry up."),
+"Metals": (5, 3, -8, -5, "Stronger China demand lifts prices, though the gain is hard to hold for two years.",
+           "A global slowdown cuts metal prices quickly; profits fall sharply in the first year."),
+"Autos": (2, 3, -5, -4, "Lower fuel prices and cheaper loans help car and two-wheeler demand.",
+          "Higher rates and fuel prices hurt demand; consensus already expects a strong year."),
+"Industrials": (3, 5, -5, -7, "More government capex means more orders, which show up in profits over one to two years.",
+                "Capex cuts slow new orders first and execution after, so the hit grows in FY29."),
+"Utilities": (1, 1, -1, -1, "Stronger demand lifts power use; returns are largely regulated, so the effect is small.",
+              "Weaker demand; again a small effect because returns are regulated."),
+"Communication": (0, 0, -2, -2, "Little link to the cycle; growth comes from tariffs already taken.",
+                  "Weak demand makes another tariff increase harder."),
+"Staples": (2, 2, -2, -3, "Cheaper inputs and better rural demand lift both volumes and margins.",
+            "Costlier inputs and weak demand squeeze margins."),
+"Healthcare": (0, 0, 0, 0, "Driven by US generics, not the Indian cycle.", "Same: little link to Indian macro."),
+"Cement": (4, 4, -5, -5, "Capex and housing lift demand, and lower fuel costs help margins.",
+           "Capex cuts and costlier fuel hit both volumes and margins."),
+"Discretionary": (3, 3, -3, -3, "Urban spending broadens.", "Urban spending stays weak."),
+"Materials": (2, 2, -3, -3, "Cheaper inputs help chemical margins.", "Costlier inputs and weak demand."),
+"Digital": (0, 0, 0, 0, "Too small to matter.", ""),
+"Real Estate": (0, 0, 0, 0, "Not in Nifty 50.", ""),
 }
 order = sorted(SECTORS, key=lambda s: -nifty(s, 4, "n"))
 first = R0 + 1; last = R0 + len(order)
-tot27 = sum(nifty(s, 4, "n") for s in SECTORS)
 for i, s in enumerate(order):
-    r = first + i; hr = NROW[s]; bu, bus, be, bes = P[s]
+    r = first + i; hr = NROW[s]; p = P[s]
     ws.cell(r, 1, s)
-    ws.cell(r, 2, nifty(s, 4, "n") / tot27).number_format = "0.0%"
-    ws.cell(r, 3, f'=IF(History!AD{hr}="",0,History!AD{hr}/100)').number_format = "0.0%"
-    c = ws.cell(r, 4, bu / 100 if bu is not None else f"=C{r}"); c.font = BLUE; c.fill = INP; c.number_format = "0.0%"
-    ws.cell(r, 5, bus).alignment = WR
-    ws.cell(r, 6, f"=C{r}").number_format = "0.0%"
-    c = ws.cell(r, 7, be / 100 if be is not None else f"=C{r}"); c.font = BLUE; c.fill = INP; c.number_format = "0.0%"
-    ws.cell(r, 8, bes).alignment = WR
-    ws.cell(r, 9, f"=B{r}*(D{r}-C{r})").number_format = "+0.0%;-0.0%;0.0%"
-    ws.cell(r, 10, f"=B{r}*(G{r}-C{r})").number_format = "+0.0%;-0.0%;0.0%"
-    ws.cell(r, 11, f"=I{r}*Baseline!$B$15").number_format = "+0;-0;0"
-    ws.cell(r, 12, f"=J{r}*Baseline!$B$15").number_format = "+0;-0;0"
+    ws.cell(r, 2, nifty(s, 4, "n")); ws.cell(r, 3, nifty(s, 5, "n"))
+    ws.cell(r, 4, f'=IF(History!AD{hr}="",0,History!AD{hr}/100)'); ws.cell(r, 5, f'=IF(History!AE{hr}="",0,History!AE{hr}/100)')
+    vals = (p[0], p[1], 0, 0, p[2], p[3])
+    for k, v in enumerate(vals):
+        c = ws.cell(r, 6 + k, v / 100); c.font = BLUE; c.fill = INP; c.number_format = "+0%;-0%;0%"
+    for k in range(2):
+        c = ws.cell(r, 12 + k, p[4 + k]); c.font = BLUE; c.fill = INP; c.alignment = WR
+    for k in range(6):
+        w = "$W" if k % 2 == 0 else "$X"
+        c = ws.cell(r, 14 + k, f"={CL(6+k)}{r}*{'B' if k%2==0 else 'C'}{r}/SUM({'B' if k%2==0 else 'C'}${first}:{'B' if k%2==0 else 'C'}${last})")
+        c.number_format = "+0.00%;-0.00%;0.00%"
+    for c in (4, 5): ws.cell(r, c).number_format = "0.0%"
+    for c in (2, 3): ws.cell(r, c).number_format = "#,##0"
 tr = last + 1; TOT = tr
 ws.cell(tr, 1, "Total").font = B
-for c, f in ((2, "0.0%"), (9, "+0.0%;-0.0%"), (10, "+0.0%;-0.0%"), (11, "+0;-0"), (12, "+0;-0")):
-    x = ws.cell(tr, c, f"=SUM({CL(c)}{first}:{CL(c)}{last})"); x.font = B; x.number_format = f
-ws.cell(tr + 2, 1, "Nifty EPS points = pp of Nifty growth x baseline FY27 EPS. Base = consensus for every sector, so the base case is the 12.2% baseline.")
+for c in (2, 3): ws.cell(tr, c, f"=SUM({CL(c)}{first}:{CL(c)}{last})").number_format = "#,##0"
+for c in range(14, 20):
+    x = ws.cell(tr, c, f"=SUM({CL(c)}{first}:{CL(c)}{last})"); x.font = B; x.number_format = "+0.0%;-0.0%;0.0%"
+ws.cell(tr + 2, 1, "Impact = adjustment x sector's share of Nifty PAT (columns B/C are consensus PAT, INR bn, today's members). Total impact is added to the baseline growth on the Output sheet.")
 ws.column_dimensions["A"].width = 14
-for c in "BCDFGIJKL": ws.column_dimensions[c].width = 10
-ws.column_dimensions["E"].width = 55; ws.column_dimensions["H"].width = 55
+for c in range(2, 12): ws.column_dimensions[CL(c)].width = 9
+ws.column_dimensions["L"].width = 48; ws.column_dimensions["M"].width = 48
+for c in range(14, 20): ws.column_dimensions[CL(c)].width = 9
+ws.column_dimensions["B"].width = 12; ws.column_dimensions["C"].width = 12
 ws.freeze_panes = f"B{first}"
 
 # ---------------- Output
@@ -173,21 +193,22 @@ ws["A1"] = "Nifty 50 EPS by scenario"; ws["A1"].font = B
 for j, h in enumerate(["", "Bull", "Base", "Bear", "Consensus"], 1):
     c = ws.cell(3, j, h); c.font = B; c.fill = HDR
 rows = [("Baseline growth (avg of FY24-28 and FY25-28 CAGR)", ["=Baseline!$B$11"] * 3 + [""]),
-        ("FY27 growth", ["=Baseline!$B$11"] * 3 + ["=Baseline!F7"]),
-        ("FY28 sector shifts vs consensus (Scenarios sheet)", [f"=Scenarios!I{TOT}", 0, f"=Scenarios!J{TOT}", ""]),
+        ("FY27 growth (baseline)", ["=Baseline!$B$11"] * 3 + ["=Baseline!F7"]),
+        ("FY28 sector adjustments", [f"=Scenarios!N{TOT}", f"=Scenarios!P{TOT}", f"=Scenarios!R{TOT}", ""]),
         ("FY28 growth", ["=B4+B6", "=C4+C6", "=D4+D6", "=Baseline!G7"]),
-        ("FY29 growth", ["=B4", "=C4", "=D4", "=Baseline!H7"]),
+        ("FY29 sector adjustments", [f"=Scenarios!O{TOT}", f"=Scenarios!Q{TOT}", f"=Scenarios!S{TOT}", ""]),
+        ("FY29 growth", ["=B4+B8", "=C4+C8", "=D4+D8", "=Baseline!H7"]),
         ("", ["", "", "", ""]),
         ("EPS FY26", ["=Baseline!$B$14"] * 4),
-        ("EPS FY27", ["=B10*(1+B5)", "=C10*(1+C5)", "=D10*(1+D5)", "=E10*(1+E5)"]),
-        ("EPS FY28", ["=B11*(1+B7)", "=C11*(1+C7)", "=D11*(1+D7)", "=E11*(1+E7)"]),
-        ("EPS FY29", ["=B12*(1+B8)", "=C12*(1+C8)", "=D12*(1+D8)", "=E12*(1+E8)"]),
-        ("FY26-29 EPS CAGR", ["=(B13/B10)^(1/3)-1", "=(C13/C10)^(1/3)-1", "=(D13/D10)^(1/3)-1", "=(E13/E10)^(1/3)-1"])]
+        ("EPS FY27", ["=B11*(1+B5)", "=C11*(1+C5)", "=D11*(1+D5)", "=E11*(1+E5)"]),
+        ("EPS FY28", ["=B12*(1+B7)", "=C12*(1+C7)", "=D12*(1+D7)", "=E12*(1+E7)"]),
+        ("EPS FY29", ["=B13*(1+B9)", "=C13*(1+C9)", "=D13*(1+D9)", "=E13*(1+E9)"]),
+        ("FY26-29 EPS CAGR", ["=(B14/B11)^(1/3)-1", "=(C14/C11)^(1/3)-1", "=(D14/D11)^(1/3)-1", "=(E14/E11)^(1/3)-1"])]
 for i, (lbl, f) in enumerate(rows):
     r = 4 + i; ws.cell(r, 1, lbl)
     for j, v in enumerate(f):
-        c = ws.cell(r, 2 + j, v); c.number_format = "#,##0" if 10 <= r <= 13 else "0.0%"
-ws["A16"] = "Consensus column = Nifty consensus PAT growth (today's members) on the same FY26 EPS, for comparison only."
+        c = ws.cell(r, 2 + j, v); c.number_format = "#,##0" if 11 <= r <= 14 else "0.0%"
+ws["A17"] = "Consensus column = Nifty consensus PAT growth (today's members) on the same FY26 EPS, for comparison only."
 ws.column_dimensions["A"].width = 50
 for c in "BCDE": ws.column_dimensions[c].width = 11
 wb.move_sheet("Output", offset=-3)
