@@ -45,7 +45,7 @@ p["A4"] = "Starting FY26 EPS (NSE basis, selected index)"; inp(p["C4"], 1160, BN
 p["D4"] = "[Nifty: 23,865.75 / 20.58, end-June 2026 trailing, NSE]"; p["D4"].font = NOTE
 p["A5"] = "Index level today"; inp(p["C5"], 25935.35, '#,##0')
 p["D5"] = "[Nifty close 8 Dec 2026, NSE]"; p["D5"].font = NOTE
-LEVERS = [("Financials: PAT growth, +/- pp", PCT), ("Commodities: profit change, +/- INR bn", BN),
+LEVERS = [("Financials: PAT growth, +/- pp", PCT), ("Commodities: profit level vs consensus, +/- %", PCT),
           ("Core: sales growth, +/- pp", PCT), ("Core: EBITDA margin, +/- bps", '0'),
           ("Core: below-EBITDA effect, +/- pp", PCT)]
 CASES = ["Base", "Bear", "Bull"]; YR = ["FY27E", "FY28E", "FY29E"]
@@ -128,8 +128,8 @@ for case in CASES:
     prev = lambda c, rr, first: first if c == "C" else f"{chr(ord(c)-1)}{rr}"
     L_ = [
      ("gF", "Financials PAT growth", lambda y, c, pc: f"{REF[('cF',y)]}+{A(0,y)}", PCT, "Consensus + adjustment"),
-     ("dC", "Commodities profit change, INR bn", lambda y, c, pc: f"{REF[('cCd',y)]}+{A(1,y)}", BN, "Consensus + adjustment"),
-     ("gC", "Commodities PAT growth", lambda y, c, pc: f"{c}{s+1}/{REF[('cCb',y)]}", PCT, "Profit change / prior-year base"),
+     ("dC", "Commodities profit level vs consensus", lambda y, c, pc: f"{A(1,y)}", PCT, "Your % above/below consensus profit this year (FY26 actual = 0%)"),
+     ("gC", "Commodities PAT growth", lambda y, c, pc: f"(1+{REF[('cCd',y)]}/{REF[('cCb',y)]})*(1+{c}{s+1})/(1+" + ("0" if c == "C" else f"{chr(ord(c)-1)}{s+1}") + ")-1", PCT, "(1 + consensus growth) x (1 + this year's %) / (1 + last year's %) - 1"),
      ("gS", "Core sales growth", lambda y, c, pc: f"{REF[('cS',y)]}+{A(2,y)}", PCT, "Consensus + adjustment"),
      ("m1", "Core EBITDA margin", lambda y, c, pc: f"{REF[('cM1',y)]}+{A(3,y)}/10000", PCT, "Consensus margin + bps / 10,000"),
      ("gE", "Core EBITDA growth", lambda y, c, pc: f"(1+{c}{s+3})*{c}{s+4}/{REF[('cM0',y)]}-1", PCT, "(1 + sales growth) x new margin / prior margin - 1"),
