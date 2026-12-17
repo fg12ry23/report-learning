@@ -132,7 +132,7 @@ for case in CASES:
      ("gC", "Commodities PAT growth", lambda y, c, pc: f"(1+{REF[('cCd',y)]}/{REF[('cCb',y)]})*(1+{c}{s+1})/(1+" + ("0" if c == "C" else f"{chr(ord(c)-1)}{s+1}") + ")-1", PCT, "(1 + consensus growth) x (1 + this year's %) / (1 + last year's %) - 1"),
      ("gS", "Core sales growth", lambda y, c, pc: f"{REF[('cS',y)]}+{A(2,y)}", PCT, "Consensus + adjustment"),
      ("m1", "Core EBITDA margin", lambda y, c, pc: f"{REF[('cM1',y)]}+{A(3,y)}/10000", PCT, "Consensus margin + bps / 10,000"),
-     ("gE", "Core EBITDA growth", lambda y, c, pc: f"(1+{c}{s+3})*{c}{s+4}/{REF[('cM0',y)]}-1", PCT, "(1 + sales growth) x new margin / prior margin - 1"),
+     ("gE", "Core EBITDA growth", lambda y, c, pc: f"(1+{c}{s+3})*{c}{s+4}/" + (REF[('cM0',y)] if c == "C" else f"{chr(ord(c)-1)}{s+4}") + "-1", PCT, "(1 + sales growth) x this year's margin / this case's prior-year margin - 1 (FY27 uses consensus FY26 margin)"),
      ("gB", "Core below-EBITDA effect", lambda y, c, pc: f"{REF[('cB',y)]}+{A(4,y)}", PCT, "Consensus + adjustment"),
      ("gCo", "Core PAT growth", lambda y, c, pc: f"(1+{c}{s+5})*(1+{c}{s+6})-1", PCT, "(1 + EBITDA growth) x (1 + below-EBITDA) - 1"),
      ("fF", "FF PAT: Financials", lambda y, c, pc: f"{prev(c, s+8, FF26['Financials'])}*(1+{c}{s})", BN, "Prior FF PAT x (1 + growth)"),
