@@ -21,7 +21,7 @@ lines = [
  "What it does: Nifty 50 PAT growth for FY27-29 = a baseline growth rate, plus or minus sector adjustments for bull, base and bear macro scenarios.",
  "1. Baseline: average of the FY24-28 and FY25-28 PAT CAGR (today's Nifty 50 members, consensus for FY27E-28E). Applied to FY26 EPS for FY27, FY28, FY29.",
  "2. History: NSE200 sector PAT growth FY07-FY26 (FY07-22 from Sai's sheet, FY24-26 from our point-in-time constituent sums). Flags sectors whose FY24-26 growth was below (or above) their long-run median in all three years.",
- "3. Scenarios: for each sector, a bull and bear FY28 growth rate with what happens. For the six big sectors the rate is what the sector did in a named past year, or a named company event; the rest stay at consensus with a plain story. Base = consensus.",
+ "3. Scenarios: for each sector, a bull and bear FY28 growth rate with what happens. For the six big sectors the rate is what the sector did in a named past year, or its long-run median/25th percentile; the rest stay at consensus with a plain story. Base = consensus.",
  "   Nifty impact of a sector = its share of FY27E Nifty PAT x (scenario growth - consensus growth), also shown in Nifty EPS points.",
  "4. Output: FY28 growth = baseline + sum of sector impacts; FY29 grows at the baseline; EPS path for each scenario.",
  "",
@@ -109,7 +109,7 @@ ws.freeze_panes = "B4"
 
 # ---------------- Scenarios (v2: real-year anchors for big sectors, plain stories for the rest)
 ws = wb.create_sheet("Scenarios")
-ws["A1"] = "FY28 scenarios by sector. Each bull/bear growth rate is something the sector actually did in a past year, or a named company event. Yellow = inputs."; ws["A1"].font = B
+ws["A1"] = "FY28 scenarios by sector. Each bull/bear growth rate is something the sector actually did in a past year, or its long-run median/25th percentile. Yellow = inputs."; ws["A1"].font = B
 ws["A2"] = "The scenario is a one-year shift in FY28; FY29 then grows at the baseline rate, so the FY28 gain or loss carries into FY29 EPS."
 R0 = 4
 cols = ["Sector", "Share of Nifty PAT (FY27E)", "Consensus FY28E growth", "Bull FY28 growth", "Bull: what happens", "Base FY28 growth", "Bear FY28 growth", "Bear: what happens",
@@ -120,17 +120,17 @@ for j, h in enumerate(cols, 1):
 P = {
 "Financials": (30, "Credit grows fast and bad loans stay low, as in FY24, when NSE200 financials' profit rose 30%.",
                9, "Lending margins stay squeezed and unsecured-loan stress lingers, so growth stays at FY26's pace (9% for NSE200 financials)."),
-"Energy": (3.4, "Crude holds up, so ONGC keeps its FY27 profit (564bn) instead of dropping to 436bn as consensus expects. Reliance and Coal India as consensus.",
-           -6.5, "ONGC falls as expected and Reliance's profit stays flat at its FY27 level, as in FY25, when weak refining margins offset growth in retail and Jio."),
+"Energy": (10, "Crude stays firm and oil producers hold their profits; the sector grows at its usual rate (long-run median, 10%).",
+           -5, "Crude and refining margins are both weak; growth is at the sector's usual bad-year level (25th percentile, -5%)."),
 "IT": (16, "Clients step up spending, as in FY22, when IT profits rose 16%.",
        4, "Clients keep holding back, as in FY18, IT's weakest year in the table (4%)."),
 "Metals": (10, "Steel prices hold and coking coal stays cheap, as in FY25 (metals profit +10%).",
-           -10, "Chinese exports push steel prices down, as in FY24 (metals profit -10%). Base metal prices are already 7-16% below their FY27 average."),
-"Autos": (None, "Consensus already assumes Tata Motors PV (JLR) more than doubles profit (67bn to 146bn); hard to see more.",
-          17, "JLR's recovery takes another year, so Tata Motors PV stays at its FY27 profit; Maruti, M&M, Bajaj and Eicher grow as consensus."),
+           -10, "Chinese exports push steel prices down, as in FY24 (metals profit -10%)."),
+"Autos": (None, "Consensus already assumes a strong rebound; hard to see more.",
+          7, "The expected rebound does not come through and autos grow at their long-run median (7%)."),
 "Industrials": (None, "Consensus 30% is already above the sector's usual range.",
                 6, "With government capex flat, order execution slows and growth falls to the sector's long-run median (6%)."),
-"Utilities": (None, "A hot summer and strong industrial demand lift power use; new NTPC capacity starts on time.", None, "A mild summer and weak demand, as in FY25, when utilities' profit barely moved (-1%)."),
+"Utilities": (None, "A hot summer and strong industrial demand lift power use.", None, "A mild summer and weak demand, as in FY25, when utilities' profit barely moved (-1%)."),
 "Communication": (None, "Another round of tariff increases.", None, "No tariff increase, so growth comes only from more users and more data."),
 "Staples": (None, "Rural demand improves and input costs ease, so volumes and margins rise together.", None, "Demand stays where it is and profits grow 3-10%, as in FY24-26."),
 "Healthcare": (None, "US generics prices hold and the domestic market grows steadily.", None, "US price erosion returns; growth slowed to 7% in FY26."),
