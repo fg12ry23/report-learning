@@ -21,11 +21,11 @@ for j, y in enumerate(YRS):
     if j < 5: ws.append([])
 for col, w in zip("ABCDEFG", (8, 12, 11, 9, 13, 16, 20)): ws.column_dimensions[col].width = w
 ws["I1"] = "Steps"; ws["I1"].font = Font(bold=True)
-steps = ["1. Select A1:E20 (both label columns + three buckets). Insert > Column > Stacked Column.",
+steps = ["1. Select A1:E15 (both label columns + three buckets). Insert > Column > Stacked Column.",
          "2. Excel reads columns A and B as a two-level axis: FY24 with 'At the time' and 'Today's' under it. Blank rows become the gaps between years.",
          "3. Format any bar > Gap Width about 10-20%. Negative values stack below zero automatically.",
-         "4. Totals on top: right-click chart > Select Data > Add series 'Label height' = G2:G20. Change its chart type to Line, set No line and No marker.",
-         "5. Add data labels to that series > Format labels > Label contains: Value From Cells = F2:F20; untick Value; position Above.",
+         "4. Totals on top: right-click chart > Select Data > Add series 'Label height' = G2:G15. Change its chart type to Line, set No line and No marker.",
+         "5. Add data labels to that series > Format labels > Label contains: Value From Cells = F2:F15; untick Value; position Above.",
          "6. Colours: Financials blue, Core green, Commodities orange. Add labels inside bars (Data Labels > Center) if wanted.",
          "7. Divider: Insert > Shapes > line, dashed, between FY26 and FY27E."]
 for i, s in enumerate(steps, 2): ws.cell(i, 9, s)
