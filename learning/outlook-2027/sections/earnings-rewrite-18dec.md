@@ -50,14 +50,10 @@ All three together would take NSE200 profits to about 4.6% of GDP, from the 4.2%
 (e) Nominal GDP: your old text said about 11% for FY28. The profit/GDP line shows both 10% and 11%. Tell me which number the outlook uses.
 (f) "RBI is now raising rates" and "companies are starting to add capacity" are carried over from your draft, and I haven't checked either against data here.
 
-## Part 3: Higher or lower (draft 1, two paragraphs, sector stories)
+## Part 3: The "safe" part (draft 2, replaces the bull/bear paragraphs at Sai's request)
 
-**HIGHER OR LOWER: COSTS AND RATES DECIDE**
+The parts of FY28's growth that look safe are not fully in companies' hands either. Banks, NBFCs and insurers are expected to add close to 6pp in a year when RBI is tightening, which raises funding costs and, with a lag, slows credit growth. The OMCs' 2pp depends mostly on how fuel prices are set. Together that is more than half of FY28's expected growth, and it rests more on the path of rates and fuel policy than on anything these companies can control themselves [financials 5.9pp + OMCs 2.1pp = 8.0pp of 15.0pp = 53%]. Beyond financials the gains are spread thin: autos, industrials and energy add about 1.5pp each, and no other sector adds more than 1pp (Exhibit 20) [Ex 20 FY28E: autos 1.6, energy 1.6 (incl. OMCs), industrials 1.5, communication 1.0, others ≤0.8].
 
-The parts of FY28's growth that look safe depend on the same thing as the core: how inflation and rates behave. If input costs stay high, RBI is likely to keep tightening. For banks and NBFCs that means slower credit growth and higher funding costs, and every 5pp off their profit growth takes about 2pp off the total [5pp × financials' share of FY27E PAT (6,596 ÷ 16,406 = 40%) = 2.0pp]. It also keeps fuel prices a political call, and if OMCs recover only half of what is expected, that is another 1pp [half of the 2.1pp OMC contribution = 1.0pp]. Add core margins simply holding at this year's level instead of rising [−69bps × 0.049pp of core growth per bp × core share of FY27E PAT (6,176 ÷ 16,406 = 38%) = −1.3pp; 0.049 = 3.4pp margin effect ÷ 69bps in Ex 19], and FY28 growth comes down to about 11% [15.0 − 2.0 − 1.0 − 1.3 = 10.7%].
-
-The upside works the same way in reverse. If crude and other commodities fall faster than companies cut their prices, core margins could rise as they did in FY24, adding about 1.5pp [(157 − 69)bps × 0.049 × 38% = +1.6pp]. Lower inflation would also give RBI room to pause, which protects bank growth, eases interest costs and lets OMCs keep more of their recovery. That takes FY28 towards 16 to 17% [15.0 + 1.6 = 16.6%, before any lift from financials or OMCs]. So these are not three separate risks. One cause, costs and the rates path that follows them, moves banks, OMCs and the core in the same direction, which is why the range around 15% is wide.
-
-*Data notes for Sai.* (a) Only one new input: the core margin sensitivity (0.049pp per bp), taken from Ex 19's FY28 margin effect (3.4pp from +69bps). Everything else comes from the Ex 18 contributions. (b) The 5pp cut to financials is a sensitivity for illustration, not a forecast. (c) There's no chart for now, since you asked for short paragraphs. A three-column stacked chart (bear / consensus / bull by financials, core, OMCs, others) can be added if you want one.
+*Data note for Sai.* Ex 20's "Energy" row includes OMCs (1.6 = OMCs +2.1, other energy −0.5). The old draft said "close to half". On the 16 Dec sheet it's 53%, so "more than half".
 
 ## Part 4: Our view (to come)
