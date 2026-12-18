@@ -50,4 +50,14 @@ All three together would take NSE200 profits to about 4.6% of GDP, from the 4.2%
 (e) Nominal GDP: your old text said about 11% for FY28. The profit/GDP line shows both 10% and 11%. Tell me which number the outlook uses.
 (f) "RBI is now raising rates" and "companies are starting to add capacity" are carried over from your draft, and I haven't checked either against data here.
 
-## Part 3: What would make it higher or lower (to come; framework to be agreed first)
+## Part 3: Higher or lower (draft 1, two paragraphs, sector stories)
+
+**HIGHER OR LOWER: COSTS AND RATES DECIDE**
+
+The parts of FY28's growth that look safe depend on the same thing as the core: how inflation and rates behave. If input costs stay high, RBI is likely to keep tightening. For banks and NBFCs that means slower credit growth and higher funding costs, and every 5pp off their profit growth takes about 2pp off the total [5pp × financials' share of FY27E PAT (6,596 ÷ 16,406 = 40%) = 2.0pp]. It also keeps fuel prices a political call, and if OMCs recover only half of what is expected, that is another 1pp [half of the 2.1pp OMC contribution = 1.0pp]. Add core margins simply holding at this year's level instead of rising [−69bps × 0.049pp of core growth per bp × core share of FY27E PAT (6,176 ÷ 16,406 = 38%) = −1.3pp; 0.049 = 3.4pp margin effect ÷ 69bps in Ex 19], and FY28 growth comes down to about 11% [15.0 − 2.0 − 1.0 − 1.3 = 10.7%].
+
+The upside works the same way in reverse. If crude and other commodities fall faster than companies cut their prices, core margins could rise as they did in FY24, adding about 1.5pp [(157 − 69)bps × 0.049 × 38% = +1.6pp]. Lower inflation would also give RBI room to pause, which protects bank growth, eases interest costs and lets OMCs keep more of their recovery. That takes FY28 towards 16 to 17% [15.0 + 1.6 = 16.6%, before any lift from financials or OMCs]. So these are not three separate risks. One cause, costs and the rates path that follows them, moves banks, OMCs and the core in the same direction, which is why the range around 15% is wide.
+
+*Data notes for Sai.* (a) Only one new input: the core margin sensitivity (0.049pp per bp), taken from Ex 19's FY28 margin effect (3.4pp from +69bps). Everything else comes from the Ex 18 contributions. (b) The 5pp cut to financials is a sensitivity for illustration, not a forecast. (c) There's no chart for now, since you asked for short paragraphs. A three-column stacked chart (bear / consensus / bull by financials, core, OMCs, others) can be added if you want one.
+
+## Part 4: Our view (to come)
